@@ -1,0 +1,1923 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <!-- =========================================================================
+       PRIMARY & MULTI-SEARCH-ENGINE SEO (Google, Bing, DuckDuckGo, Yandex, Yahoo)
+       Strictly scoped to `https://tools.velqur.in/ssh-tools`
+       High-intent Linux, SSH, Docker, Kubernetes, PM2, Nginx & Chmod SEO
+       ========================================================================= -->
+  <title>250+ Linux, SSH, Docker, K8s &amp; PM2 Commands Cheat Sheet + Live SSH Builder | Velqur</title>
+  <meta
+    name="description"
+    content="Free searchable cheat sheet with 250+ copy-ready commands across 26 categories (Linux, SSH, Git, Docker, Kubernetes, PM2, Nginx, MySQL, PostgreSQL, MongoDB, Redis, systemd, UFW, Vim) plus a live SSH/SCP/Rsync Command Builder and Chmod Permission Calculator — 100% browser-native by Velqur."
+  />
+  <meta
+    name="keywords"
+    content="SSH commands cheat sheet, Linux terminal commands list, interactive SSH command builder, chmod permission calculator 755 644 600, Docker commands reference, Git commands cheat sheet, Kubernetes kubectl commands, PM2 Node.js production commands, Nginx SSL certbot commands, MySQL PostgreSQL MongoDB Redis CLI, AWS EC2 SSH commands, Velqur SSH Tools, tools.velqur.in"
+  />
+  <meta name="author" content="Ankit Shrivastav, Velqur" />
+  <meta name="publisher" content="Velqur" />
+  <meta name="application-name" content="Velqur Terminal & SSH Command Center" />
+  <meta name="apple-mobile-web-app-title" content="Velqur SSH Center" />
+  <meta name="category" content="Developer Reference, Linux, DevOps, SSH, Cloud Engineering" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="theme-color" content="#08090C" />
+  <meta name="msapplication-TileColor" content="#08090C" />
+
+  <!-- Search Engine Crawler Directives -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <!-- Google Search Console Verification -->
+  <meta name="google-site-verification" content="ULGv8OxTZdZtPdwESNF0vQ2Y-RbnAGsfHjcGxy0bILs" />
+
+  <!-- Canonical & Regional Language Signals -->
+  <link rel="canonical" href="https://tools.velqur.in/ssh-tools" />
+  <link rel="alternate" hreflang="en-IN" href="https://tools.velqur.in/ssh-tools" />
+  <link rel="alternate" hreflang="en" href="https://tools.velqur.in/ssh-tools" />
+  <link rel="alternate" hreflang="x-default" href="https://tools.velqur.in/ssh-tools" />
+
+  <!-- High-Priority Brand Logo Preload -->
+  <link rel="preload" as="image" href="logo.png" fetchpriority="high" />
+
+  <!-- Official Velqur Brand Favicons -->
+  <link rel="icon" type="image/png" sizes="48x48" href="https://tools.velqur.in/logo.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="https://tools.velqur.in/logo.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="https://tools.velqur.in/logo.png" />
+  <link rel="shortcut icon" type="image/png" href="https://tools.velqur.in/logo.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="https://tools.velqur.in/logo.png" />
+
+  <!-- Open Graph / Social Rich Preview -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Velqur Tools Hub" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:url" content="https://tools.velqur.in/ssh-tools" />
+  <meta property="og:title" content="250+ Terminal &amp; SSH Commands + Live SSH/Chmod Builder | Velqur" />
+  <meta
+    property="og:description"
+    content="Instant searchable reference for Linux, SSH, Docker, Kubernetes, PM2, Nginx, Git &amp; SQL — plus an interactive SSH/Rsync builder, Chmod calculator, and local .sh bookmarks."
+  />
+  <meta property="og:image" content="https://tools.velqur.in/logo.png" />
+  <meta property="og:image:alt" content="Velqur Terminal & SSH Command Center Logo" />
+
+  <!-- Twitter / X Rich Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="250+ Linux, SSH, Docker, K8s &amp; PM2 Cheat Sheet + Live Builder | Velqur" />
+  <meta
+    name="twitter:description"
+    content="Build SSH/SCP/Rsync commands, compute chmod permissions, search 250+ DevOps commands with '/', and export your starred .sh toolkit."
+  />
+  <meta name="twitter:image" content="https://tools.velqur.in/logo.png" />
+
+  <!-- =========================================================================
+       JSON-LD STRUCTURED DATA:
+       BreadcrumbList + WebApplication + TechArticle + HowTo + 7-Question FAQPage
+       ========================================================================= -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Velqur", "item": "https://velqur.in/" },
+          { "@type": "ListItem", "position": 2, "name": "Tools Hub", "item": "https://tools.velqur.in/" },
+          { "@type": "ListItem", "position": 3, "name": "Terminal & SSH Command Center", "item": "https://tools.velqur.in/ssh-tools" }
+        ]
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://tools.velqur.in/ssh-tools#app",
+        "name": "Velqur Terminal & SSH Command Center",
+        "alternateName": [
+          "Linux Commands Cheat Sheet",
+          "SSH Command Builder",
+          "Chmod Permission Calculator",
+          "Docker & Kubernetes CLI Reference"
+        ],
+        "url": "https://tools.velqur.in/ssh-tools",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any (Web Browser)",
+        "inLanguage": "en-IN",
+        "description": "Free 100% client-side DevOps command center combining an interactive SSH/SCP/Rsync/Port-Tunnel builder, a visual Chmod octal calculator, and 250+ verified commands across 26 categories including Linux, SSH, Docker, Kubernetes, PM2, Nginx, Git, MySQL, PostgreSQL, MongoDB, Redis, systemd, and UFW.",
+        "featureList": "Interactive SSH/SCP/Rsync/Tunnel command generator, Visual Chmod octal & symbolic calculator (600/644/755), 250+ copy-ready commands across 26 categories, Instant '/' keyboard search, Beginner/Intermediate/Advanced difficulty filtering, Copy entire category scripts, Private local Star bookmarks with 1-click .sh script export",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Velqur",
+          "url": "https://velqur.in/",
+          "logo": "https://velqur.in/logo.png"
+        }
+      },
+      {
+        "@type": "TechArticle",
+        "headline": "250+ Linux, SSH, Docker, Kubernetes, PM2 & Nginx Production Commands Reference",
+        "url": "https://tools.velqur.in/ssh-tools",
+        "dateModified": "2026-12-16",
+        "author": { "@type": "Person", "name": "Ankit Shrivastav" },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Velqur",
+          "url": "https://velqur.in/",
+          "logo": { "@type": "ImageObject", "url": "https://velqur.in/logo.png" }
+        }
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to Connect to a Cloud Linux Server (AWS EC2 / VPS) Safely via SSH",
+        "totalTime": "PT2M",
+        "step": [
+          { "@type": "HowToStep", "position": 1, "name": "Lock Private Key File Permissions", "text": "Run chmod 600 ~/.ssh/your_key.pem so OpenSSH accepts your private key without a permissions error." },
+          { "@type": "HowToStep", "position": 2, "name": "Build and Run the SSH Command", "text": "Use the Live SSH Builder to enter your username, server IP, port, and key path, then copy and run ssh -i ~/.ssh/your_key.pem ubuntu@server-ip." },
+          { "@type": "HowToStep", "position": 3, "name": "Inspect Services, Logs & Firewalls Safely", "text": "Use systemctl status, pm2 logs, nginx -t, and ufw status verbose from the categorized reference below before restarting production services." }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://tools.velqur.in/ssh-tools#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I connect to an AWS EC2 or Linux VPS using a .pem SSH key?",
+            "acceptedAnswer": { "@type": "Answer", "text": "First lock the key permissions with chmod 600 ~/.ssh/your_key.pem, then run ssh -i ~/.ssh/your_key.pem ubuntu@your-server-ip. You can generate the exact command automatically in our Live SSH Builder above." }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I use scp or rsync to transfer files to a remote server?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Use scp for quick single-file transfers. Use rsync -avz -e ssh for folders, deployments, and large files because rsync compresses traffic, resumes interrupted transfers, and only uploads changed blocks." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between chmod 600, 644, and 755 in Linux?",
+            "acceptedAnswer": { "@type": "Answer", "text": "chmod 600 grants read/write strictly to the file owner (mandatory for SSH private keys). chmod 644 lets the owner write while others can read (standard for configs and web HTML). chmod 755 adds execute permission (standard for directories and shell scripts)." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between kill and kill -9?",
+            "acceptedAnswer": { "@type": "Answer", "text": "kill (SIGTERM) politely asks a process to close database connections and flush buffers before exiting. kill -9 (SIGKILL) terminates the process immediately at the kernel level without cleanup — use it only when a process is completely frozen." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I reload Nginx or restart PM2 with updated .env variables without downtime?",
+            "acceptedAnswer": { "@type": "Answer", "text": "For Nginx, always test syntax first with sudo nginx -t, then run sudo systemctl reload nginx for zero-downtime config reload. For PM2 Node.js apps after editing .env, run pm2 restart all --update-env." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I safely back up a MySQL, PostgreSQL, or MongoDB database from the terminal?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Run mysqldump -u root -p dbname > backup.sql for MySQL, pg_dump dbname > backup.sql for PostgreSQL, or mongodump --db dbname --out ./backup for MongoDB. Always copy backups off-server using rsync or scp." }
+          },
+          {
+            "@type": "Question",
+            "name": "Are my server IPs, usernames, or starred commands stored on Velqur servers?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Never. Both the Live SSH/Chmod Builder and your Starred Commands run 100% locally in your browser. Bookmarks are stored privately in localStorage and can be exported anytime as a .sh file." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Prevent Theme Flash Before First Paint (Synced via `hc_theme`) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('hc_theme');
+        var theme = saved === 'light' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (_) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <!-- Google AdSense Verification (0px auto-flexible slot — zero empty gap!) -->
+  <script
+    async
+    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6277909939753506"
+    crossorigin="anonymous"
+  ></script>
+
+  <!-- Typography: Plus Jakarta Sans, Inter & JetBrains Mono + Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: ['selector', '[data-theme="dark"]'],
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* =========================================================================
+       1. DISTINCT COMMAND CENTER THEME: MIDNIGHT SLATE-CARBON & AMBER-COPPER
+          + PHOSPHOR MINT TERMINAL SYNTAX (Zero overlap with other Velqur tools!)
+       ========================================================================= */
+    :root {
+      --accent: #F59E0B;
+      --accent-strong: #D97706;
+      --accent-soft: rgba(245, 158, 11, 0.14);
+      --term-mint: #34D399;
+
+      --bg-page: #08090C;
+      --bg-surface: #11131A;
+      --bg-input: #0B0D12;
+      --bg-nav: rgba(8, 9, 12, 0.88);
+
+      --glass-bg: rgba(17, 19, 26, 0.84);
+      --glass-bg-hover: rgba(24, 27, 37, 0.94);
+      --glass-subtle: rgba(245, 158, 11, 0.07);
+      --glass-border: rgba(226, 232, 240, 0.10);
+      --glass-border-hover: rgba(245, 158, 11, 0.44);
+      --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.07);
+
+      --text-primary: #F8FAFC;
+      --text-secondary: #9CA3AF;
+      --text-muted: #6B7280;
+
+      --term-bg: #0D0F15;
+      --term-header: #151822;
+      --term-code-bg: rgba(0, 0, 0, 0.44);
+      --term-code: #34D399;
+      --term-comment: #6B7280;
+
+      --grid-line: rgba(245, 158, 11, 0.038);
+      --shadow-card: 0 24px 56px -22px rgba(0, 0, 0, 0.92);
+    }
+
+    [data-theme="light"] {
+      --accent: #B45309;
+      --accent-strong: #92400E;
+      --accent-soft: rgba(180, 83, 9, 0.09);
+      --term-mint: #047857;
+
+      --bg-page: #F7F7F5;
+      --bg-surface: #FFFFFF;
+      --bg-input: #EFEFED;
+      --bg-nav: rgba(247, 247, 245, 0.92);
+
+      --glass-bg: rgba(255, 255, 255, 0.90);
+      --glass-bg-hover: rgba(255, 255, 255, 0.98);
+      --glass-subtle: rgba(180, 83, 9, 0.06);
+      --glass-border: rgba(15, 23, 42, 0.10);
+      --glass-border-hover: rgba(180, 83, 9, 0.38);
+      --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.96);
+
+      --text-primary: #111827;
+      --text-secondary: #4B5563;
+      --text-muted: #6B7280;
+
+      --term-bg: #FFFFFF;
+      --term-header: #F3F4F6;
+      --term-code-bg: #F8FAFC;
+      --term-code: #047857;
+      --term-comment: #64748B;
+
+      --grid-line: rgba(180, 83, 9, 0.045);
+      --shadow-card: 0 18px 40px -20px rgba(15, 23, 42, 0.12);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      transition: background-color 0.32s ease, color 0.32s ease;
+      -webkit-font-smoothing: antialiased;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .ops-grid-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background-image:
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 54px 54px;
+      mask-image: radial-gradient(ellipse 85% 60% at 50% 0%, #000 30%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 85% 60% at 50% 0%, #000 30%, transparent 100%);
+    }
+
+    .ambient-orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(130px);
+      z-index: -1;
+      pointer-events: none;
+      opacity: 0.30;
+    }
+    .orb-1 { width: min(540px, 90vw); height: min(540px, 90vw); top: -210px; left: 50%; transform: translateX(-50%); background: rgba(245, 158, 11, 0.28); }
+    .orb-2 { width: min(420px, 85vw); height: min(420px, 85vw); bottom: -160px; right: -100px; background: rgba(52, 211, 153, 0.20); }
+
+    #scrollProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      width: 0%;
+      z-index: 60;
+      background: linear-gradient(90deg, var(--accent-strong), var(--accent), var(--term-mint));
+      pointer-events: none;
+      transition: width 0.08s linear;
+    }
+
+    .glass-header {
+      background: var(--bg-nav);
+      backdrop-filter: blur(22px) saturate(155%);
+      -webkit-backdrop-filter: blur(22px) saturate(155%);
+      border-bottom: 1px solid var(--glass-border);
+    }
+
+    .ops-panel {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--shadow-card), var(--glass-highlight);
+      backdrop-filter: blur(22px) saturate(150%);
+      -webkit-backdrop-filter: blur(22px) saturate(150%);
+      border-radius: 22px;
+    }
+
+    .amber-gradient-text {
+      background: linear-gradient(135deg, #FDE68A 0%, #F59E0B 52%, #34D399 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    [data-theme="light"] .amber-gradient-text {
+      background: linear-gradient(135deg, #92400E 0%, #B45309 55%, #047857 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Strict Brand Image Lock */
+    .brand-img-shell { position: relative; overflow: hidden; flex-shrink: 0; }
+    .brand-img-fallback {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.22s ease;
+    }
+    .brand-img-live {
+      position: relative;
+      z-index: 1;
+      max-width: 100%;
+      max-height: 100%;
+      opacity: 0;
+      transition: opacity 0.22s ease;
+    }
+    .brand-img-live.is-loaded { opacity: 1; }
+    .brand-img-live.is-loaded + .brand-img-fallback { opacity: 0; pointer-events: none; }
+
+    /* Inputs, Filter Chips & Terminal Window Cards */
+    .field-input {
+      width: 100%;
+      background: var(--bg-input);
+      border: 1px solid var(--glass-border);
+      border-radius: 11px;
+      padding: 9px 12px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12.5px;
+      color: var(--text-primary);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .field-input:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .filter-chip {
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid var(--glass-border);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .filter-chip:hover { border-color: var(--accent); color: var(--text-primary); }
+    .filter-chip.active {
+      background: linear-gradient(135deg, #D97706, #F59E0B);
+      color: #08090C;
+      border-color: transparent;
+      box-shadow: 0 8px 18px -6px rgba(245, 158, 11, 0.50);
+    }
+
+    .toc-pill {
+      font-size: 11px;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--glass-border);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .toc-pill:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .terminal-window {
+      background-color: var(--term-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: 18px;
+      overflow: hidden;
+      scroll-margin-top: 86px;
+      box-shadow: var(--shadow-card);
+      transition: border-color 0.22s ease;
+    }
+    .terminal-window:hover { border-color: var(--glass-border-hover); }
+
+    .terminal-header {
+      background-color: var(--term-header);
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border-bottom: 1px solid var(--glass-border);
+    }
+    .terminal-dots { display: flex; gap: 5px; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; }
+    .dot-red { background-color: #EF4444; }
+    .dot-yellow { background-color: #F59E0B; }
+    .dot-green { background-color: #10B981; }
+
+    .terminal-body::-webkit-scrollbar { width: 5px; }
+    .terminal-body::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.28); border-radius: 4px; }
+
+    .cmd-code-box {
+      background: var(--term-code-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .cmd-code-text { color: var(--term-code); }
+    .cmd-comment-text { color: var(--term-comment); }
+
+    .level-badge {
+      font-size: 9.5px;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .level-Beginner { background: rgba(16, 185, 129, 0.14); color: #34D399; border: 1px solid rgba(16, 185, 129, 0.30); }
+    .level-Intermediate { background: rgba(245, 158, 11, 0.14); color: #FBBF24; border: 1px solid rgba(245, 158, 11, 0.30); }
+    .level-Advanced { background: rgba(244, 63, 94, 0.14); color: #FB7185; border: 1px solid rgba(244, 63, 94, 0.30); }
+
+    .cursor-blink { animation: blink 1s step-end infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    input[type="checkbox"] { accent-color: #F59E0B; }
+
+    /* Auto-Flexible 0px Sponsor Slot */
+    .sponsor-slot {
+      max-height: 0;
+      opacity: 0;
+      margin-top: 0;
+      padding: 0;
+      border: 0 solid transparent;
+      overflow: hidden;
+      pointer-events: none;
+      transition: max-height 0.45s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease, margin-top 0.35s ease, padding 0.35s ease;
+    }
+    .sponsor-slot.is-filled {
+      max-height: 420px;
+      opacity: 1;
+      margin-top: 2.5rem;
+      padding: 1rem;
+      border: 1px solid var(--glass-border);
+      pointer-events: auto;
+    }
+
+    .mobile-drawer {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.28s ease, opacity 0.22s ease;
+    }
+    .mobile-drawer.open { max-height: 440px; opacity: 1; }
+
+    details summary::-webkit-details-marker { display: none; }
+    details[open] .faq-chevron { transform: rotate(180deg); }
+    .faq-chevron { transition: transform 0.24s ease; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cursor-blink { animation: none !important; }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Reading Progress & Subtle Slate-Amber Ops Backdrop -->
+  <div id="scrollProgress" aria-hidden="true"></div>
+  <div class="ops-grid-bg" aria-hidden="true"></div>
+  <div class="ambient-orb orb-1" aria-hidden="true"></div>
+  <div class="ambient-orb orb-2" aria-hidden="true"></div>
+
+  <!-- =========================================================================
+       1. OFFICIAL STICKY HEADER (Distinct Slate-Carbon & Amber-Copper)
+       ========================================================================= -->
+  <header class="glass-header sticky top-0 z-50 w-full">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Brand Lockup (`logo.png` with strict 40x40 lock) -->
+      <a href="https://tools.velqur.in/" class="flex items-center gap-2.5 sm:gap-3 shrink-0 group">
+        <span
+          class="brand-img-shell w-10 h-10 rounded-xl border flex items-center justify-center transition-transform group-hover:scale-105"
+          style="width:40px;height:40px;background: var(--glass-subtle); border-color: var(--glass-border);"
+        >
+          <img
+            src="logo.png"
+            width="40"
+            height="40"
+            alt="Velqur Official Logo"
+            decoding="async"
+            fetchpriority="high"
+            class="brand-img-live w-full h-full object-contain p-1"
+            onload="this.classList.add('is-loaded')"
+            onerror="this.style.display='none'"
+          />
+          <span class="brand-img-fallback font-display font-extrabold text-sm" style="color: var(--accent);">V</span>
+        </span>
+        <span class="leading-tight">
+          <span class="font-display font-bold text-[17px] tracking-tight block" style="color: var(--text-primary);">SSH &amp; Terminal</span>
+          <span class="font-mono text-[10px] tracking-[0.18em] uppercase block" style="color: var(--accent);">By Velqur</span>
+        </span>
+      </a>
+
+      <!-- Desktop Nav (Clean Hashless Smooth Scroll) -->
+      <nav class="hidden lg:flex items-center gap-6 text-[13.5px] font-medium" style="color: var(--text-secondary);" aria-label="SSH Command Center Navigation">
+        <a href="#builders" data-scroll-target="builders" class="font-semibold" style="color: var(--accent);">SSH &amp; Chmod Builders</a>
+        <a href="#terminal-grid" data-scroll-target="terminal-grid" class="hover:opacity-100 opacity-85 transition">250+ Commands</a>
+        <a href="#ops-guide" data-scroll-target="ops-guide" class="hover:opacity-100 opacity-85 transition">Ops Safety Matrix</a>
+        <a href="#faq" data-scroll-target="faq" class="hover:opacity-100 opacity-85 transition">FAQ</a>
+        <a href="https://tools.velqur.in/" class="hover:opacity-100 opacity-85 transition">All Tools ↗</a>
+        <a href="https://velqur.in/" class="hover:opacity-100 opacity-85 transition">velqur.in ↗</a>
+      </nav>
+
+      <!-- Right Controls -->
+      <div class="flex items-center gap-2">
+        <a
+          href="https://tools.velqur.in/"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border font-mono text-[11px] font-semibold transition"
+          style="background: var(--glass-subtle); border-color: var(--glass-border); color: var(--text-primary);"
+        >
+          <i class="fas fa-arrow-left text-[10px]" style="color: var(--accent);"></i>
+          <span>Tools Hub</span>
+        </a>
+
+        <button
+          id="themeToggleBtn"
+          type="button"
+          aria-label="Toggle Light and Dark Theme"
+          class="w-10 h-10 rounded-xl border flex items-center justify-center cursor-pointer transition-colors"
+          style="background: var(--glass-bg); border-color: var(--glass-border); color: var(--text-primary);"
+        >
+          <i class="fas fa-sun text-sm" id="themeIcon"></i>
+        </button>
+
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          aria-label="Toggle Navigation Menu"
+          aria-expanded="false"
+          class="lg:hidden w-10 h-10 rounded-xl border flex items-center justify-center cursor-pointer"
+          style="background: var(--glass-bg); border-color: var(--glass-border); color: var(--text-primary);"
+        >
+          <i class="fas fa-bars text-sm" id="mobileMenuIcon"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileDrawer" class="mobile-drawer lg:hidden border-t" style="border-color: var(--glass-border); background: var(--bg-surface);">
+      <nav class="px-4 py-3 flex flex-col gap-1 text-sm font-medium" aria-label="Mobile Navigation">
+        <a href="#builders" data-scroll-target="builders" class="px-3.5 py-2.5 rounded-xl font-semibold" style="color: var(--accent);">Live SSH &amp; Chmod Builders</a>
+        <a href="#terminal-grid" data-scroll-target="terminal-grid" class="px-3.5 py-2.5 rounded-xl" style="color: var(--text-secondary);">250+ Command Reference</a>
+        <a href="#ops-guide" data-scroll-target="ops-guide" class="px-3.5 py-2.5 rounded-xl" style="color: var(--text-secondary);">Production Ops Safety Guide</a>
+        <a href="#faq" data-scroll-target="faq" class="px-3.5 py-2.5 rounded-xl" style="color: var(--text-secondary);">FAQ</a>
+        <div class="my-1.5 border-t" style="border-color: var(--glass-border);"></div>
+        <div class="grid grid-cols-2 gap-2 pt-1">
+          <a href="https://tools.velqur.in/" class="text-center py-2.5 rounded-xl border text-xs font-semibold" style="background: var(--glass-subtle); border-color: var(--glass-border); color: var(--text-primary);">Tools Hub ↗</a>
+          <a href="https://velqur.in/" class="text-center py-2.5 rounded-xl border text-xs font-semibold" style="background: var(--glass-subtle); border-color: var(--glass-border); color: var(--text-primary);">velqur.in ↗</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 sm:py-11">
+
+    <!-- Floating Copy Toast -->
+    <div id="copyToast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5 rounded-full bg-emerald-600 text-white font-mono text-xs font-bold shadow-2xl"></div>
+
+    <!-- =========================================================================
+         2. HERO HEADER
+         ========================================================================= -->
+    <section id="top" class="text-center max-w-3xl mx-auto mb-9">
+      <div
+        class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border mb-4 font-mono text-[10.5px] font-bold uppercase tracking-widest"
+        style="background: var(--accent-soft); border-color: var(--glass-border-hover); color: var(--accent);"
+      >
+        <i class="fas fa-terminal"></i>
+        <span>26 Production Categories · Live SSH &amp; Chmod Builders · Press "/" to Search</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl font-extrabold font-mono tracking-tight mb-3.5">
+        <span style="color: var(--text-muted);">&gt;</span> <span id="typewriter" class="amber-gradient-text"></span><span class="cursor-blink" style="color: var(--accent);">_</span>
+      </h1>
+
+      <p class="text-sm sm:text-base leading-relaxed" style="color: var(--text-secondary);">
+        <strong id="cmd-count" class="font-mono" style="color: var(--term-mint);">250+</strong> production-verified commands across Linux, SSH, Docker, Kubernetes, PM2, Nginx, Git, MySQL, PostgreSQL, MongoDB, Redis &amp; UFW — paired with a <strong style="color: var(--text-primary);">Live SSH/Rsync Builder</strong>, <strong style="color: var(--text-primary);">Chmod Calculator</strong>, and exportable <code class="font-mono text-xs">.sh</code> bookmarks.
+      </p>
+    </section>
+
+    <!-- =========================================================================
+         3. INTERACTIVE DEVOPS UTILITIES: LIVE SSH BUILDER + CHMOD CALCULATOR
+         ========================================================================= -->
+    <section id="builders" class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-10">
+
+      <!-- LEFT (7 COLS): LIVE SSH, SCP, RSYNC & TUNNEL BUILDER -->
+      <div class="lg:col-span-7 ops-panel p-5 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="font-display font-bold text-lg flex items-center gap-2">
+              <i class="fas fa-key" style="color: var(--accent);"></i>
+              <span>Live SSH, SCP, Rsync &amp; Tunnel Builder</span>
+            </h2>
+            <p class="text-xs mt-0.5" style="color: var(--text-muted);">Type your server details once — copy ready-to-run commands locally (zero upload)</p>
+          </div>
+          <span class="font-mono text-[10px] font-bold px-2.5 py-1 rounded-full border" style="background: var(--glass-subtle); border-color: var(--glass-border); color: var(--accent);">EC2 / VPS READY</span>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          <div>
+            <label for="sshUser" class="block font-mono text-[10px] uppercase mb-1" style="color: var(--text-muted);">User</label>
+            <input id="sshUser" type="text" value="ubuntu" class="field-input" />
+          </div>
+          <div class="col-span-2 sm:col-span-2">
+            <label for="sshHost" class="block font-mono text-[10px] uppercase mb-1" style="color: var(--text-muted);">Server IP / Domain</label>
+            <input id="sshHost" type="text" value="13.235.81.16" class="field-input" />
+          </div>
+          <div>
+            <label for="sshPort" class="block font-mono text-[10px] uppercase mb-1" style="color: var(--text-muted);">Port</label>
+            <input id="sshPort" type="text" value="22" class="field-input" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+          <div>
+            <label for="sshKey" class="block font-mono text-[10px] uppercase mb-1" style="color: var(--text-muted);">Private Key (.pem)</label>
+            <input id="sshKey" type="text" value="~/.ssh/server-key.pem" class="field-input" />
+          </div>
+          <div>
+            <label for="sshRemotePath" class="block font-mono text-[10px] uppercase mb-1" style="color: var(--text-muted);">Remote Path</label>
+            <input id="sshRemotePath" type="text" value="/var/www/app/" class="field-input" />
+          </div>
+          <div>
+            <label for="sshTunnelPort" class="block font-mono text-[10px] uppercase mb-1" style="color: var(--text-muted);">Tunnel Local:Remote</label>
+            <input id="sshTunnelPort" type="text" value="8080:5000" class="field-input" />
+          </div>
+        </div>
+
+        <!-- Live Generated Commands -->
+        <div class="space-y-2 pt-1">
+          <div class="cmd-code-box">
+            <div class="min-w-0 flex-1">
+              <span class="font-mono text-[9.5px] uppercase block" style="color: var(--text-muted);">SSH Connect</span>
+              <code id="outSshConnect" class="cmd-code-text font-mono text-xs break-all select-all"></code>
+            </div>
+            <button type="button" data-copy-el="outSshConnect" class="copy-el-btn p-1.5 rounded-lg hover:bg-amber-500/15 cursor-pointer shrink-0" style="color: var(--text-secondary);" title="Copy SSH command"><i class="fas fa-copy text-xs"></i></button>
+          </div>
+
+          <div class="cmd-code-box">
+            <div class="min-w-0 flex-1">
+              <span class="font-mono text-[9.5px] uppercase block" style="color: var(--text-muted);">Rsync Folder Deploy (Compressed &amp; Resumable)</span>
+              <code id="outSshRsync" class="cmd-code-text font-mono text-xs break-all select-all"></code>
+            </div>
+            <button type="button" data-copy-el="outSshRsync" class="copy-el-btn p-1.5 rounded-lg hover:bg-amber-500/15 cursor-pointer shrink-0" style="color: var(--text-secondary);" title="Copy Rsync command"><i class="fas fa-copy text-xs"></i></button>
+          </div>
+
+          <div class="cmd-code-box">
+            <div class="min-w-0 flex-1">
+              <span class="font-mono text-[9.5px] uppercase block" style="color: var(--text-muted);">Local Port Forward Tunnel</span>
+              <code id="outSshTunnel" class="cmd-code-text font-mono text-xs break-all select-all"></code>
+            </div>
+            <button type="button" data-copy-el="outSshTunnel" class="copy-el-btn p-1.5 rounded-lg hover:bg-amber-500/15 cursor-pointer shrink-0" style="color: var(--text-secondary);" title="Copy Tunnel command"><i class="fas fa-copy text-xs"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT (5 COLS): VISUAL CHMOD PERMISSION CALCULATOR -->
+      <div class="lg:col-span-5 ops-panel p-5 sm:p-6 flex flex-col justify-between space-y-4">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <div>
+              <h2 class="font-display font-bold text-lg flex items-center gap-2">
+                <i class="fas fa-lock text-emerald-400"></i>
+                <span>Chmod Calculator</span>
+              </h2>
+              <p class="text-xs mt-0.5" style="color: var(--text-muted);">Visual Unix octal &amp; symbolic permission builder</p>
+            </div>
+            <div class="flex gap-1">
+              <button type="button" data-chmod="600" class="chmod-preset toc-pill !py-1 !px-2 !text-[10px]">600</button>
+              <button type="button" data-chmod="644" class="chmod-preset toc-pill !py-1 !px-2 !text-[10px]">644</button>
+              <button type="button" data-chmod="755" class="chmod-preset toc-pill !py-1 !px-2 !text-[10px]">755</button>
+            </div>
+          </div>
+
+          <!-- Owner / Group / Public Grid -->
+          <div class="grid grid-cols-3 gap-2.5 text-xs font-mono">
+            <div class="p-3 rounded-xl border space-y-2" style="background: var(--bg-input); border-color: var(--glass-border);">
+              <div class="font-bold text-[11px]" style="color: var(--accent);">Owner</div>
+              <label class="flex items-center gap-1.5 cursor-pointer"><input type="checkbox" class="cm-bit" data-g="0" data-v="4" checked /> Read (4)</label>
+              <label class="flex items-center gap-1.5 cursor-pointer"><input type="checkbox" class="cm-bit" data-g="0" data-v="2" checked /> Write (2)</label>
+              <label class="flex items-center gap-1.5 cursor-pointer"><input type="checkbox" class="cm-bit" data-g="0" data-v="1" checked /> Exec (1)</label>
+            </div>
+            <div class="p-3 rounded-xl border space-y-2" style="background: var(--bg-input); border-color: var(--glass-border);">
+              <div class="font-bold text-[11px] text-sky-400">Group</div>
+              <label class="flex items-center gap-1.5 cursor-pointer"><input type="checkbox" class="cm-bit" data-g="1" data-v="4" checked /> Read (4)</label>
+              <label class="flex items-center gap-1.5 cursor-pointer"><input type="checkbox" class="cm-bit" data-g="1" data-v="2" /> Write (2)</label>
+              <label class="flex items-center gap-1.5 cursor-pointer"><input type="checkbox" class="cm-bit" data-g="1" data-v="1" checked /> Exec (1)</label>
+            </div>
+            <div class="p-3 rounded-xl border space-y-2" style="background: var(--bg-input); border-color: var(--glass-border);">
+              <div class="font-bold text-[11px] text-emerald-400">Public</div>
+              <label class="flex items-center gap-1.5 cursor-pointer"><input type="checkbox" class="cm-bit" data-g="2" data-v="4" checked /> Read (4)</label>
+              <label class="flex items-center gap-1.5 cursor-pointer"><input type="checkbox" class="cm-bit" data-g="2" data-v="2" /> Write (2)</label>
+              <label class="flex items-center gap-1.5 cursor-pointer"><input type="checkbox" class="cm-bit" data-g="2" data-v="1" checked /> Exec (1)</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="space-y-2.5">
+          <div class="flex items-center justify-between px-3.5 py-2.5 rounded-xl border font-mono" style="background: var(--bg-input); border-color: var(--glass-border);">
+            <div>
+              <span class="text-[10px] uppercase block" style="color: var(--text-muted);">Octal</span>
+              <span id="chmodOctal" class="text-xl font-extrabold" style="color: var(--accent);">755</span>
+            </div>
+            <div class="text-right">
+              <span class="text-[10px] uppercase block" style="color: var(--text-muted);">Symbolic</span>
+              <span id="chmodSymbolic" class="text-sm font-bold text-emerald-400">-rwxr-xr-x</span>
+            </div>
+          </div>
+
+          <div class="cmd-code-box">
+            <code id="outChmodCmd" class="cmd-code-text font-mono text-xs break-all select-all">chmod 755 deploy.sh</code>
+            <button type="button" data-copy-el="outChmodCmd" class="copy-el-btn p-1.5 rounded-lg hover:bg-amber-500/15 cursor-pointer shrink-0" style="color: var(--text-secondary);" title="Copy chmod command"><i class="fas fa-copy text-xs"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         4. SEARCH BAR, DIFFICULTY FILTERS, EXPORT .SH & HASHLESS CATEGORY TOC
+         ========================================================================= -->
+    <section class="max-w-4xl mx-auto mb-8 space-y-4">
+      <div class="relative">
+        <i class="fas fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-sm" style="color: var(--text-muted);"></i>
+        <input
+          id="cmd-search"
+          type="text"
+          placeholder="Search 250+ commands... e.g. 'docker', 'pm2', 'nginx', 'ssh key', 'postgres', 'ufw'"
+          class="w-full rounded-2xl border py-3.5 pl-11 pr-20 font-mono text-sm focus:outline-none shadow-lg transition"
+          style="background: var(--bg-surface); border-color: var(--glass-border); color: var(--text-primary);"
+        />
+        <div class="absolute right-3 top-1/2 -translate-y-1/2 flex items-center gap-1.5">
+          <button id="clearSearchBtn" type="button" class="hidden p-1 cursor-pointer" style="color: var(--text-muted);" aria-label="Clear search">
+            <i class="fas fa-times-circle"></i>
+          </button>
+          <kbd class="hidden sm:inline-block px-2 py-0.5 text-[10px] font-mono font-bold rounded-md border" style="background: var(--bg-input); border-color: var(--glass-border); color: var(--text-muted);">/</kbd>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-2" id="levelFilterBar" role="tablist" aria-label="Filter commands by difficulty">
+        <button type="button" class="filter-chip active" data-level="all">All Levels</button>
+        <button type="button" class="filter-chip" data-level="Beginner">Beginner</button>
+        <button type="button" class="filter-chip" data-level="Intermediate">Intermediate</button>
+        <button type="button" class="filter-chip" data-level="Advanced">Advanced</button>
+        <button type="button" class="filter-chip" data-level="saved">
+          <i class="fas fa-star text-amber-400 mr-1"></i>Saved (<span id="savedCountBadge">0</span>)
+        </button>
+        <button type="button" id="exportSavedShBtn" class="hidden filter-chip !border-emerald-500/40 !text-emerald-400">
+          <i class="fas fa-file-arrow-down mr-1"></i>Export .sh
+        </button>
+      </div>
+
+      <p id="search-result-count" class="text-center text-xs font-mono min-h-[16px]" style="color: var(--text-muted);"></p>
+    </section>
+
+    <!-- Category Jump Pills (Hashless Smooth Scroll) -->
+    <nav id="toc" aria-label="Command categories" class="max-w-6xl mx-auto mb-10 flex flex-wrap gap-1.5 justify-center"></nav>
+
+    <!-- =========================================================================
+         5. 26-CATEGORY TERMINAL COMMAND GRID (250+ COMMANDS)
+         ========================================================================= -->
+    <section id="terminal-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-6"></section>
+
+    <!-- No Results State -->
+    <div id="no-results" class="hidden text-center py-14 ops-panel my-6">
+      <i class="fas fa-terminal text-3xl mb-3" style="color: var(--accent);"></i>
+      <p id="no-results-msg" class="font-mono text-sm mb-4" style="color: var(--text-secondary);">No commands match your filter.</p>
+      <button type="button" id="resetFiltersBtn" class="filter-chip active">Reset Filters</button>
+    </div>
+
+    <!-- =========================================================================
+         6. PRODUCTION OPS SAFETY MATRIX & EDITORIAL GUIDE (High-Authority SEO)
+         ========================================================================= -->
+    <section id="ops-guide" class="mt-16 pt-12 border-t space-y-8" style="border-color: var(--glass-border);">
+      <div class="ops-panel overflow-hidden">
+        <div class="p-6 sm:p-7 border-b" style="border-color: var(--glass-border);">
+          <div class="font-mono text-[11px] font-bold uppercase tracking-[0.2em] mb-1.5" style="color: var(--accent);">01 // Production Operations Safety Matrix</div>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight">Safe vs Risky Commands Every Backend Engineer Should Know</h2>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <thead class="border-b font-mono text-[11px] uppercase" style="background: var(--bg-input); border-color: var(--glass-border); color: var(--text-primary);">
+              <tr>
+                <th class="px-5 py-3.5">Task</th>
+                <th class="px-5 py-3.5">Safer Production Choice</th>
+                <th class="px-5 py-3.5">Riskier / Force Option</th>
+                <th class="px-5 py-3.5">Why It Matters</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y" style="border-color: var(--glass-border); color: var(--text-secondary);">
+              <tr>
+                <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);">Stop a Process</td>
+                <td class="px-5 py-3.5 font-mono text-xs text-emerald-400">kill &lt;PID&gt; (SIGTERM)</td>
+                <td class="px-5 py-3.5 font-mono text-xs text-rose-400">kill -9 &lt;PID&gt; (SIGKILL)</td>
+                <td class="px-5 py-3.5">SIGTERM lets Node/DB flush buffers &amp; close sockets cleanly</td>
+              </tr>
+              <tr>
+                <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);">Apply Nginx Config</td>
+                <td class="px-5 py-3.5 font-mono text-xs text-emerald-400">nginx -t &amp;&amp; systemctl reload nginx</td>
+                <td class="px-5 py-3.5 font-mono text-xs text-rose-400">systemctl restart nginx</td>
+                <td class="px-5 py-3.5">Reload validates syntax &amp; avoids dropping live WebSocket clients</td>
+              </tr>
+              <tr>
+                <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);">Sync Server Folders</td>
+                <td class="px-5 py-3.5 font-mono text-xs text-emerald-400">rsync -avz -e ssh</td>
+                <td class="px-5 py-3.5 font-mono text-xs text-amber-400">scp -r</td>
+                <td class="px-5 py-3.5">Rsync resumes dropped mobile uploads &amp; skips unchanged files</td>
+              </tr>
+              <tr>
+                <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);">Lock SSH Private Key</td>
+                <td class="px-5 py-3.5 font-mono text-xs text-emerald-400">chmod 600 key.pem</td>
+                <td class="px-5 py-3.5 font-mono text-xs text-rose-400">chmod 777 key.pem</td>
+                <td class="px-5 py-3.5">OpenSSH immediately refuses keys readable by other users</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Long-Form Original SysAdmin & Cloud Ops Guide -->
+      <article class="ops-panel p-6 sm:p-10 space-y-5">
+        <div>
+          <div class="font-mono text-[11px] font-bold uppercase tracking-[0.2em] mb-2" style="color: var(--accent);">02 // Cloud &amp; Linux Engineering Field Guide</div>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight">
+            Built for 2 AM Server Debugging, AWS EC2 Deployments &amp; Daily DevOps Speed
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-7 text-sm sm:text-[15px] leading-relaxed" style="color: var(--text-secondary);">
+          <div class="space-y-4">
+            <p>
+              Whether you are managing an Ubuntu AWS EC2 instance running <strong style="color: var(--text-primary);">Node.js, PM2, and Nginx</strong>, inspecting crashing <strong style="color: var(--text-primary);">Docker</strong> containers or <strong style="color: var(--text-primary);">Kubernetes</strong> pods, or running an urgent <strong style="color: var(--text-primary);">PostgreSQL / MongoDB</strong> dump before a schema migration, digging through bloated forums for one exact flag wastes critical time. The <strong style="color: var(--text-primary);">Velqur Terminal &amp; SSH Command Center (<code class="font-mono text-xs" style="color: var(--accent);">tools.velqur.in/ssh-tools</code>)</strong> puts over <strong style="color: var(--text-primary);">250 battle-tested commands</strong> into one fast, keyboard-searchable terminal dashboard.
+            </p>
+            <p>
+              <strong style="color: var(--text-primary);">Zero-Typo SSH, Rsync &amp; Port-Forwarding:</strong> Typing long <code class="font-mono text-xs">ssh -i</code>, <code class="font-mono text-xs">rsync -avz -e "ssh -i ..."</code>, or database tunnel flags by hand on a laptop or mobile SSH client invites syntax mistakes. Fill in your username, host IP, port, and key path once in our <strong style="color: var(--text-primary);">Live SSH Builder</strong> above to generate clean, copy-ready commands strictly inside your browser — zero server IPs or paths ever leave your device.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <p>
+              <strong style="color: var(--text-primary);">Mastering Permissions &amp; Personal Shell Toolkits:</strong> Linux permission bits trip up even experienced developers when switching between SSH keys (`600`), Nginx configs (`644`), and executable deploy scripts (`755`). Toggle Owner, Group, and Public checkboxes in our visual <strong style="color: var(--text-primary);">Chmod Calculator</strong> to verify both octal (`755`) and symbolic (`-rwxr-xr-x`) output instantaneously.
+            </p>
+            <p>
+              As you browse the 26 terminal windows below, tap the <strong style="color: var(--text-primary);">Star (★)</strong> icon beside the commands you reach for every week. They persist privately in your browser, filter cleanly under the <strong>Saved</strong> pill, and can be downloaded anytime as a ready-to-reference <strong style="color: var(--text-primary);">`.sh` cheat-sheet script</strong>. Press <kbd class="px-1.5 py-0.5 text-xs font-mono rounded border" style="background: var(--bg-input); border-color: var(--glass-border);">/</kbd> anywhere on the page to jump straight into instant search.
+            </p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- =========================================================================
+         7. 7-QUESTION FAQ ACCORDION (1:1 Synced with JSON-LD FAQPage)
+         ========================================================================= -->
+    <section id="faq" class="mt-14 pt-12 border-t max-w-4xl mx-auto" style="border-color: var(--glass-border);">
+      <div class="text-center mb-8">
+        <div class="font-mono text-[11px] font-bold uppercase tracking-[0.2em] mb-2" style="color: var(--accent);">03 // Frequently Asked Questions</div>
+        <h2 class="font-display font-extrabold text-2xl sm:text-4xl tracking-tight">
+          Terminal &amp; SSH Center — Quick Answers
+        </h2>
+      </div>
+
+      <div class="space-y-3">
+        <details class="ops-panel p-5 group">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-semibold text-sm sm:text-base">
+            <span>How do I connect to an AWS EC2 or Linux VPS using a .pem SSH key?</span>
+            <i class="fas fa-chevron-down faq-chevron text-xs shrink-0" style="color: var(--accent);"></i>
+          </summary>
+          <p class="mt-3 pt-3 border-t text-sm leading-relaxed" style="border-color: var(--glass-border); color: var(--text-secondary);">
+            First lock permissions with <code class="font-mono text-xs text-emerald-400">chmod 600 ~/.ssh/key.pem</code>, then run <code class="font-mono text-xs text-emerald-400">ssh -i ~/.ssh/key.pem ubuntu@server-ip</code>. Use the Live SSH Builder at the top to generate it without typos.
+          </p>
+        </details>
+
+        <details class="ops-panel p-5 group">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-semibold text-sm sm:text-base">
+            <span>Should I use scp or rsync to transfer files to a remote server?</span>
+            <i class="fas fa-chevron-down faq-chevron text-xs shrink-0" style="color: var(--accent);"></i>
+          </summary>
+          <p class="mt-3 pt-3 border-t text-sm leading-relaxed" style="border-color: var(--glass-border); color: var(--text-secondary);">
+            Use <code class="font-mono text-xs">scp</code> for single quick files, and <code class="font-mono text-xs text-emerald-400">rsync -avz -e ssh</code> for folders or deployments since rsync compresses data, resumes interrupted transfers, and transfers only diffs.
+          </p>
+        </details>
+
+        <details class="ops-panel p-5 group">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-semibold text-sm sm:text-base">
+            <span>What is the difference between chmod 600, 644, and 755?</span>
+            <i class="fas fa-chevron-down faq-chevron text-xs shrink-0" style="color: var(--accent);"></i>
+          </summary>
+          <p class="mt-3 pt-3 border-t text-sm leading-relaxed" style="border-color: var(--glass-border); color: var(--text-secondary);">
+            <code class="font-mono text-xs">600</code> is owner read/write only (required for SSH keys); <code class="font-mono text-xs">644</code> allows others to read (configs &amp; static files); <code class="font-mono text-xs">755</code> adds execute permission for directories and scripts.
+          </p>
+        </details>
+
+        <details class="ops-panel p-5 group">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-semibold text-sm sm:text-base">
+            <span>What is the difference between kill and kill -9?</span>
+            <i class="fas fa-chevron-down faq-chevron text-xs shrink-0" style="color: var(--accent);"></i>
+          </summary>
+          <p class="mt-3 pt-3 border-t text-sm leading-relaxed" style="border-color: var(--glass-border); color: var(--text-secondary);">
+            <code class="font-mono text-xs">kill</code> sends SIGTERM so services shut down cleanly; <code class="font-mono text-xs">kill -9</code> sends SIGKILL to force-terminate frozen processes immediately with zero cleanup.
+          </p>
+        </details>
+
+        <details class="ops-panel p-5 group">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-semibold text-sm sm:text-base">
+            <span>How do I reload Nginx or restart PM2 with updated .env variables?</span>
+            <i class="fas fa-chevron-down faq-chevron text-xs shrink-0" style="color: var(--accent);"></i>
+          </summary>
+          <p class="mt-3 pt-3 border-t text-sm leading-relaxed" style="border-color: var(--glass-border); color: var(--text-secondary);">
+            Test Nginx first with <code class="font-mono text-xs text-emerald-400">sudo nginx -t</code> then run <code class="font-mono text-xs text-emerald-400">sudo systemctl reload nginx</code>. For PM2 after editing <code class="font-mono text-xs">.env</code>, run <code class="font-mono text-xs text-emerald-400">pm2 restart all --update-env</code>.
+          </p>
+        </details>
+
+        <details class="ops-panel p-5 group">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-semibold text-sm sm:text-base">
+            <span>How do I safely back up MySQL, PostgreSQL, or MongoDB from CLI?</span>
+            <i class="fas fa-chevron-down faq-chevron text-xs shrink-0" style="color: var(--accent);"></i>
+          </summary>
+          <p class="mt-3 pt-3 border-t text-sm leading-relaxed" style="border-color: var(--glass-border); color: var(--text-secondary);">
+            Use <code class="font-mono text-xs">mysqldump -u root -p dbname &gt; backup.sql</code> for MySQL, <code class="font-mono text-xs">pg_dump dbname &gt; backup.sql</code> for PostgreSQL, or <code class="font-mono text-xs">mongodump --db dbname --out ./backup</code> for MongoDB.
+          </p>
+        </details>
+
+        <details class="ops-panel p-5 group">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-semibold text-sm sm:text-base">
+            <span>Are my server IPs or bookmarked commands stored on Velqur servers?</span>
+            <i class="fas fa-chevron-down faq-chevron text-xs shrink-0" style="color: var(--accent);"></i>
+          </summary>
+          <p class="mt-3 pt-3 border-t text-sm leading-relaxed" style="border-color: var(--glass-border); color: var(--text-secondary);">
+            Never. Everything runs 100% locally in your browser. Starred commands live privately in your local storage and can be exported anytime as a <code class="font-mono text-xs">.sh</code> file.
+          </p>
+        </details>
+      </div>
+
+      <!-- AUTO-SYNCED "MORE VELQUR TOOLS" ECOSYSTEM STRIP -->
+      <div class="mt-12 ops-panel p-5 sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <span class="font-mono text-[11px] font-bold uppercase tracking-wider" style="color: var(--accent);">
+            More Free Tools in Velqur Suite
+          </span>
+          <a href="https://tools.velqur.in/" class="font-mono text-[11px] font-semibold hover:underline" style="color: var(--text-secondary);">
+            View All Tools Hub ↗
+          </a>
+        </div>
+        <div id="moreVelqurToolsGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-2.5 text-xs">
+          <a href="qr-studio.html" class="p-3 rounded-xl border transition hover:border-amber-400/50" style="background: var(--bg-input); border-color: var(--glass-border);">
+            <div class="font-display font-bold truncate">QR Studio</div>
+            <div class="text-[10.5px] truncate mt-0.5" style="color: var(--text-muted);">UPI · Logo · Wi-Fi</div>
+          </a>
+          <a href="dev-utils.html" class="p-3 rounded-xl border transition hover:border-amber-400/50" style="background: var(--bg-input); border-color: var(--glass-border);">
+            <div class="font-display font-bold truncate">Dev Workbench</div>
+            <div class="text-[10.5px] truncate mt-0.5" style="color: var(--text-muted);">6-in-1 Crypto &amp; JSON</div>
+          </a>
+          <a href="ai-prompts.html" class="p-3 rounded-xl border transition hover:border-amber-400/50" style="background: var(--bg-input); border-color: var(--glass-border);">
+            <div class="font-display font-bold truncate">AI Prompt Lab</div>
+            <div class="text-[10.5px] truncate mt-0.5" style="color: var(--text-muted);">6 Production Engines</div>
+          </a>
+          <a href="crypto-calculator.html" class="p-3 rounded-xl border transition hover:border-amber-400/50" style="background: var(--bg-input); border-color: var(--glass-border);">
+            <div class="font-display font-bold truncate">Crypto &amp; SIP</div>
+            <div class="text-[10.5px] truncate mt-0.5" style="color: var(--text-muted);">Binance · INR SWP</div>
+          </a>
+          <a href="speedcube.html" class="p-3 rounded-xl border transition hover:border-amber-400/50" style="background: var(--bg-input); border-color: var(--glass-border);">
+            <div class="font-display font-bold truncate">3D Cube</div>
+            <div class="text-[10.5px] truncate mt-0.5" style="color: var(--text-muted);">Camera + Kociemba</div>
+          </a>
+        </div>
+      </div>
+
+      <!-- AUTO-FLEXIBLE 0PX SPONSOR SLOT (Invisible & 0px when empty; expands ONLY when filled) -->
+      <div
+        id="sshSponsorSlot"
+        class="sponsor-slot ops-panel text-center flex flex-col items-center justify-center"
+        aria-label="Sponsored Advertisement"
+        aria-hidden="true"
+      >
+        <span class="font-mono text-[10px] tracking-widest uppercase mb-2" style="color: var(--text-muted);">Sponsored</span>
+        <ins
+          class="adsbygoogle w-full"
+          style="display:block"
+          data-ad-client="ca-pub-6277909939753506"
+          data-ad-slot="auto"
+          data-ad-format="auto"
+          data-full-width-responsive="true"
+        ></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Back-to-Top Button -->
+  <button
+    type="button"
+    id="backToTop"
+    class="fixed bottom-6 right-5 z-40 hidden w-11 h-11 rounded-full bg-amber-500 text-slate-950 shadow-xl hover:bg-amber-400 transition flex items-center justify-center cursor-pointer"
+    aria-label="Scroll back to top"
+  >
+    <i class="fas fa-arrow-up text-sm"></i>
+  </button>
+
+  <!-- =========================================================================
+       8. OFFICIAL STUDIO FOOTER
+       ========================================================================= -->
+  <footer class="border-t mt-14" style="border-color: var(--glass-border); background: var(--bg-nav);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-6 border-b" style="border-color: var(--glass-border);">
+        <div class="flex items-center gap-3 text-center md:text-left">
+          <span
+            class="brand-img-shell w-10 h-10 rounded-xl border flex items-center justify-center shrink-0"
+            style="width:40px;height:40px;background: var(--glass-subtle); border-color: var(--glass-border);"
+          >
+            <img
+              src="logo.png"
+              width="40"
+              height="40"
+              alt="Velqur Logo"
+              decoding="async"
+              class="brand-img-live w-full h-full object-contain p-1"
+              onload="this.classList.add('is-loaded')"
+              onerror="this.style.display='none'"
+            />
+            <span class="brand-img-fallback font-display font-extrabold text-sm" style="color: var(--accent);">V</span>
+          </span>
+          <div>
+            <p class="font-display font-bold text-sm sm:text-base" style="color: var(--text-primary);">Velqur Terminal &amp; SSH Command Center</p>
+            <p class="text-xs mt-0.5" style="color: var(--text-secondary);">Crafted in India by <a href="https://velqur.in/" class="font-semibold hover:underline" style="color: var(--accent);">Velqur</a> · Founded by Ankit Shrivastav</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-5 text-xs sm:text-sm font-semibold" style="color: var(--text-secondary);">
+          <a href="https://tools.velqur.in/" class="hover:opacity-100 opacity-80 transition">Tools Hub</a>
+          <a href="https://velqur.in/" class="hover:opacity-100 opacity-80 transition">Velqur HQ</a>
+          <a href="https://haalchaal.velqur.in/" class="hover:opacity-100 opacity-80 transition">Haal Chaal App</a>
+          <a href="https://velqur.in/privacy.html" class="hover:opacity-100 opacity-80 transition">Privacy</a>
+          <a href="mailto:customerservice@velqur.in" class="font-mono text-xs hover:opacity-100 opacity-80 transition">customerservice@velqur.in</a>
+        </div>
+      </div>
+
+      <div class="pt-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs" style="color: var(--text-muted);">
+        <p>© 2026 Velqur. Built in India.</p>
+        <p class="font-mono">tools.velqur.in/ssh-tools</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* 1. CLEAN HASHLESS SMOOTH SCROLLING */
+      function smoothScrollToId(id) {
+        const el = id ? document.getElementById(id) : null;
+        if (!el) return;
+        window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - 78), behavior: 'smooth' });
+        try {
+          if (window.location.hash) window.history.replaceState(null, '', window.location.pathname + window.location.search);
+        } catch (_) {}
+      }
+
+      document.querySelectorAll('a[data-scroll-target]').forEach((a) => {
+        a.addEventListener('click', (e) => {
+          const id = a.getAttribute('data-scroll-target');
+          if (!id) return;
+          e.preventDefault();
+          smoothScrollToId(id);
+          setDrawer(false);
+        });
+      });
+
+      /* 2. INSTANT IMAGE HYDRATION & SCROLL PROGRESS */
+      document.querySelectorAll('.brand-img-live').forEach((img) => {
+        if (img.complete && img.naturalWidth > 0) img.classList.add('is-loaded');
+      });
+
+      const progressBar = document.getElementById('scrollProgress');
+      const backToTopBtn = document.getElementById('backToTop');
+      window.addEventListener('scroll', () => {
+        const st = window.scrollY || document.documentElement.scrollTop;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        if (progressBar) progressBar.style.width = `${max > 0 ? Math.min(100, (st / max) * 100).toFixed(1) : 0}%`;
+        backToTopBtn?.classList.toggle('hidden', st < 450);
+      }, { passive: true });
+      backToTopBtn?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+      /* 3. DUAL THEME ENGINE (Synced via `hc_theme`) */
+      const htmlEl = document.documentElement;
+      const themeBtn = document.getElementById('themeToggleBtn');
+      const themeIcon = document.getElementById('themeIcon');
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]');
+
+      function applyTheme(theme) {
+        const isDark = theme !== 'light';
+        const resolved = isDark ? 'dark' : 'light';
+        htmlEl.setAttribute('data-theme', resolved);
+        if (themeIcon) themeIcon.className = isDark ? 'fas fa-sun text-sm' : 'fas fa-moon text-sm';
+        if (metaThemeColor) metaThemeColor.setAttribute('content', isDark ? '#08090C' : '#F7F7F5');
+        try { localStorage.setItem('hc_theme', resolved); } catch (_) {}
+      }
+      applyTheme(htmlEl.getAttribute('data-theme') || 'dark');
+      themeBtn?.addEventListener('click', () => {
+        applyTheme(htmlEl.getAttribute('data-theme') === 'light' ? 'dark' : 'light');
+      });
+
+      /* 4. MOBILE DRAWER */
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const mobileIcon = document.getElementById('mobileMenuIcon');
+      function setDrawer(open) {
+        mobileDrawer?.classList.toggle('open', open);
+        mobileBtn?.setAttribute('aria-expanded', String(open));
+        if (mobileIcon) mobileIcon.className = open ? 'fas fa-times text-sm' : 'fas fa-bars text-sm';
+      }
+      mobileBtn?.addEventListener('click', () => setDrawer(!mobileDrawer?.classList.contains('open')));
+
+      /* 5. AUTO-FLEXIBLE 0PX SPONSOR SLOT OBSERVER */
+      const sponsorSlot = document.getElementById('sshSponsorSlot');
+      if (sponsorSlot) {
+        const adIns = sponsorSlot.querySelector('ins.adsbygoogle');
+        const checkFill = () => {
+          if (!adIns) return;
+          const status = adIns.getAttribute('data-ad-status');
+          const iframe = adIns.querySelector('iframe');
+          const hasH = iframe && iframe.getBoundingClientRect().height > 12;
+          const filled = status === 'filled' || (status !== 'unfilled' && hasH);
+          sponsorSlot.classList.toggle('is-filled', Boolean(filled));
+          sponsorSlot.setAttribute('aria-hidden', String(!filled));
+        };
+        if (adIns && 'MutationObserver' in window) {
+          new MutationObserver(checkFill).observe(adIns, { attributes: true, attributeFilter: ['data-ad-status', 'style'], childList: true, subtree: true });
+        }
+        window.setTimeout(checkFill, 1800);
+        window.setTimeout(checkFill, 4500);
+      }
+
+      /* 6. SAFE CLIPBOARD & TOAST HELPER */
+      let toastTimer = null;
+      function showToast(msg = 'Command copied to clipboard!') {
+        const toast = document.getElementById('copyToast');
+        if (!toast) return;
+        toast.innerHTML = `<i class="fas fa-check mr-1.5"></i>${msg}`;
+        toast.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = window.setTimeout(() => toast.classList.add('hidden'), 1750);
+      }
+
+      function copySafe(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          return navigator.clipboard.writeText(text).catch(() => legacyCopy(text));
+        }
+        return legacyCopy(text);
+      }
+      function legacyCopy(text) {
+        return new Promise((resolve) => {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); } catch (_) {}
+          document.body.removeChild(ta);
+          resolve();
+        });
+      }
+
+      document.querySelectorAll('.copy-el-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-copy-el');
+          const target = id ? document.getElementById(id) : null;
+          if (!target) return;
+          copySafe(target.textContent || '').then(() => showToast('Copied command!'));
+        });
+      });
+
+      /* 7. LIVE SSH / RSYNC / TUNNEL BUILDER */
+      function updateSshBuilder() {
+        const user = (document.getElementById('sshUser')?.value || 'ubuntu').trim() || 'ubuntu';
+        const host = (document.getElementById('sshHost')?.value || '13.235.81.16').trim() || 'server-ip';
+        const port = (document.getElementById('sshPort')?.value || '22').replace(/\D/g, '') || '22';
+        const key = (document.getElementById('sshKey')?.value || '').trim();
+        const remote = (document.getElementById('sshRemotePath')?.value || '/var/www/app/').trim() || '/var/www/';
+        const tunnelRaw = (document.getElementById('sshTunnelPort')?.value || '8080:5000').trim();
+        const [locP = '8080', remP = '5000'] = tunnelRaw.split(':').map((s) => s.replace(/\D/g, '') || '8080');
+
+        const keyFlag = key ? `-i ${key} ` : '';
+        const portFlag = port !== '22' ? `-p ${port} ` : '';
+        const rsyncSsh = `ssh ${keyFlag}${portFlag}`.trim();
+
+        document.getElementById('outSshConnect').textContent = `ssh ${keyFlag}${portFlag}${user}@${host}`.replace(/\s+/g, ' ');
+        document.getElementById('outSshRsync').textContent = `rsync -avz -e "${rsyncSsh}" ./dist/ ${user}@${host}:${remote}`;
+        document.getElementById('outSshTunnel').textContent = `ssh -N -f ${keyFlag}${portFlag}-L ${locP}:localhost:${remP} ${user}@${host}`.replace(/\s+/g, ' ');
+      }
+      ['sshUser', 'sshHost', 'sshPort', 'sshKey', 'sshRemotePath', 'sshTunnelPort'].forEach((id) => {
+        document.getElementById(id)?.addEventListener('input', updateSshBuilder);
+      });
+
+      /* 8. LIVE CHMOD PERMISSION CALCULATOR */
+      function updateChmod() {
+        const vals = [0, 0, 0];
+        document.querySelectorAll('.cm-bit').forEach((cb) => {
+          if (cb.checked) vals[Number(cb.dataset.g)] += Number(cb.dataset.v);
+        });
+        const octal = vals.join('');
+        const symPart = (n) => `${n & 4 ? 'r' : '-'}${n & 2 ? 'w' : '-'}${n & 1 ? 'x' : '-'}`;
+        const symbolic = `-${vals.map(symPart).join('')}`;
+        document.getElementById('chmodOctal').textContent = octal;
+        document.getElementById('chmodSymbolic').textContent = symbolic;
+        const target = octal === '600' ? '~/.ssh/server-key.pem' : (octal === '644' ? 'nginx.conf' : 'deploy.sh');
+        document.getElementById('outChmodCmd').textContent = `chmod ${octal} ${target}`;
+      }
+      document.querySelectorAll('.cm-bit').forEach((cb) => cb.addEventListener('change', updateChmod));
+      document.querySelectorAll('.chmod-preset').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const digits = (btn.dataset.chmod || '755').split('').map(Number);
+          document.querySelectorAll('.cm-bit').forEach((cb) => {
+            const g = Number(cb.dataset.g);
+            const v = Number(cb.dataset.v);
+            cb.checked = Boolean(digits[g] & v);
+          });
+          updateChmod();
+        });
+      });
+
+      /* 9. COMPLETE 26-CATEGORY, 250+ VERIFIED COMMANDS DATASET */
+      const categories = [
+        { id:"basic-nav", title:"Basic Navigation", icon:"fas fa-compass", level:"Beginner", prompt:"user@local:~",
+          commands:[
+            ["Print current working directory","pwd"],
+            ["List files with details, hidden included","ls -la"],
+            ["List with human-readable sizes, colorized","ls -lh --color=auto"],
+            ["Go up one directory","cd .."],
+            ["Jump to home directory","cd ~"],
+            ["Show directory tree, 2 levels deep","tree -L 2"],
+            ["Find all JS files recursively","find . -name \"*.js\""],
+            ["Locate a file by indexed name","locate filename"],
+            ["Check where a binary lives","which node"],
+            ["Show last 20 commands run","history | tail -20"]
+          ]},
+        { id:"file-ops", title:"File Operations", icon:"fas fa-folder-tree", level:"Beginner", prompt:"user@local:~",
+          commands:[
+            ["Create an empty file","touch newfile.txt"],
+            ["Create nested folders in one go","mkdir -p project/src/components"],
+            ["Copy a directory recursively","cp -r src/ backup/"],
+            ["Rename or move a file","mv old.txt new.txt"],
+            ["Force-delete a directory","rm -rf node_modules"],
+            ["Sync a folder to a remote server","rsync -avz ./dist/ user@server:/var/www/"],
+            ["Create a symbolic link","ln -s /path/to/file symlink"],
+            ["Merge multiple files into one","cat file1 file2 > merged.txt"],
+            ["Show detailed file metadata","stat filename"],
+            ["Compare two files line by line","diff file1.txt file2.txt"]
+          ]},
+        { id:"permissions", title:"Permissions & Ownership", icon:"fas fa-lock", level:"Beginner", prompt:"root@server:~",
+          commands:[
+            ["Lock SSH private key permissions (mandatory)","chmod 600 ~/.ssh/key.pem"],
+            ["Make a script executable","chmod 755 script.sh"],
+            ["Set read/write on all config files","chmod -R 644 *.conf"],
+            ["Change owner recursively","chown -R www-data:www-data /var/www"],
+            ["Change group ownership","chgrp developers project/"],
+            ["Set default permission mask","umask 022"],
+            ["Edit sudoers file safely","sudo visudo"],
+            ["List your sudo privileges","sudo -l"],
+            ["View access control list","getfacl file.txt"],
+            ["Grant a specific user rwx via ACL","setfacl -m u:john:rwx file.txt"]
+          ]},
+        { id:"ssh-remote", title:"SSH & Remote Access", icon:"fas fa-key", level:"Intermediate", prompt:"user@cloud-ec2:~",
+          commands:[
+            ["Connect to a remote server","ssh user@host"],
+            ["Connect with a specific key and port","ssh -i ~/.ssh/cloud_key.pem ubuntu@13.235.81.16 -p 22"],
+            ["Generate a modern Ed25519 key pair","ssh-keygen -t ed25519 -C \"you@velqur.in\""],
+            ["Push your public key to a server","ssh-copy-id user@host"],
+            ["Copy a single file to a remote host","scp file.txt user@host:/remote/path/"],
+            ["Copy a whole folder to a remote host","scp -r ./dist user@host:/var/www/"],
+            ["Sync over SSH, compressed & resumable","rsync -avz -e ssh ./local/ user@host:/remote/"],
+            ["Forward a remote port to localhost","ssh -L 8080:localhost:80 user@host"],
+            ["Background tunnel for a remote database","ssh -N -f -L 3306:localhost:3306 user@host"],
+            ["Start a persistent terminal session","tmux new -s work"],
+            ["Alternative persistent session manager","screen -S session"]
+          ]},
+        { id:"pm2-production", title:"PM2 & Node Production", icon:"fas fa-bolt", level:"Intermediate", prompt:"ubuntu@api-server:~",
+          commands:[
+            ["Start Node app under PM2 with custom name","pm2 start server.js --name haalchaal"],
+            ["List all running PM2 processes & memory","pm2 list"],
+            ["Stream live stdout & stderr logs","pm2 logs --lines 100"],
+            ["Stream only error logs (non-blocking)","pm2 logs haalchaal --err --lines 50 --nostream"],
+            ["Restart all apps & reload new .env variables","pm2 restart all --update-env"],
+            ["Zero-downtime cluster reload","pm2 reload all"],
+            ["Real-time CPU & RAM dashboard","pm2 monit"],
+            ["Freeze process list for reboot auto-start","pm2 save && pm2 startup"],
+            ["Flush old PM2 log files","pm2 flush"],
+            ["Inspect full process metadata & uptime","pm2 show haalchaal"]
+          ]},
+        { id:"nginx-ssl", title:"Nginx & SSL Reverse Proxy", icon:"fas fa-globe", level:"Intermediate", prompt:"root@edge-proxy:~",
+          commands:[
+            ["Test Nginx config syntax before applying","sudo nginx -t"],
+            ["Zero-downtime Nginx configuration reload","sudo systemctl reload nginx"],
+            ["Check active Nginx service status","sudo systemctl status nginx"],
+            ["Stream live Nginx error logs","sudo tail -f /var/log/nginx/error.log"],
+            ["Stream live Nginx access logs","sudo tail -f /var/log/nginx/access.log"],
+            ["Enable a site config via symlink","sudo ln -s /etc/nginx/sites-available/api /etc/nginx/sites-enabled/"],
+            ["Issue free Let's Encrypt HTTPS certificate","sudo certbot --nginx -d api.velqur.in"],
+            ["Test automatic SSL certificate renewal","sudo certbot renew --dry-run"],
+            ["Inspect live SSL certificate expiry date","openssl s_client -connect velqur.in:443 </dev/null 2>/dev/null | openssl x509 -noout -dates"]
+          ]},
+        { id:"process-mgmt", title:"Process Management", icon:"fas fa-microchip", level:"Intermediate", prompt:"user@local:~",
+          commands:[
+            ["Find running Node processes","ps aux | grep node"],
+            ["Live process viewer","top"],
+            ["Better interactive process viewer","htop"],
+            ["Graceful process shutdown (SIGTERM)","kill 1234"],
+            ["Force-kill a frozen process by PID (SIGKILL)","kill -9 1234"],
+            ["Kill all processes by name","killall node"],
+            ["Kill process matching a command pattern","pkill -f \"npm start\""],
+            ["Run a process immune to hangups, in background","nohup node server.js &"],
+            ["List background jobs with PIDs","jobs -l"],
+            ["Bring job 1 to foreground / background","fg %1  /  bg %1"],
+            ["Run with lower CPU priority","nice -n 10 ./heavy-script.sh"]
+          ]},
+        { id:"networking", title:"Networking & Connectivity", icon:"fas fa-network-wired", level:"Intermediate", prompt:"user@local:~",
+          commands:[
+            ["Check host reachability, 4 packets","ping -c 4 velqur.in"],
+            ["Fetch response headers only","curl -I https://velqur.in"],
+            ["Download a file from the web","wget https://example.com/file.zip"],
+            ["Show listening ports and PIDs (modern)","ss -tulnp"],
+            ["Show listening ports (legacy netstat)","netstat -tulnp"],
+            ["Trace the network path to a host","traceroute google.com"],
+            ["Resolve a domain's DNS records","nslookup velqur.in"],
+            ["Short-form DNS A/CNAME/TXT lookup","dig velqur.in +short"],
+            ["Show IP addresses & interfaces","ip addr show"],
+            ["Test a raw TCP port connection","nc -zv 13.235.81.16 3478"],
+            ["Check which process holds port 5000","sudo lsof -i :5000"]
+          ]},
+        { id:"sys-monitoring", title:"System Monitoring", icon:"fas fa-heart-pulse", level:"Intermediate", prompt:"root@backend:~",
+          commands:[
+            ["Show disk usage per mounted volume","df -h"],
+            ["Show folder sizes in current directory","du -sh * | sort -h"],
+            ["Show memory usage in MB","free -m"],
+            ["Sample CPU/memory/IO stats 5 times","vmstat 1 5"],
+            ["Show extended disk I/O stats","iostat -x 1"],
+            ["Show system load averages & uptime","uptime"],
+            ["Show recent kernel messages","dmesg | tail -30"],
+            ["Show recent systemd journal errors","journalctl -xe"],
+            ["Live-refresh disk usage every second","watch -n 1 \"df -h\""],
+            ["Sample CPU utilization over time","sar -u 1 5"]
+          ]},
+        { id:"disk-storage", title:"Disk & Storage", icon:"fas fa-hard-drive", level:"Intermediate", prompt:"root@server:~",
+          commands:[
+            ["List block devices as a tree","lsblk"],
+            ["List partition tables","sudo fdisk -l"],
+            ["Mount a device to a folder","sudo mount /dev/sdb1 /mnt/data"],
+            ["Unmount a device","sudo umount /mnt/data"],
+            ["Format a partition as ext4","sudo mkfs.ext4 /dev/sdb1"],
+            ["Check and repair a filesystem","sudo fsck /dev/sdb1"],
+            ["Create a 100MB test image file","dd if=/dev/zero of=test.img bs=1M count=100"],
+            ["Interactive partition editor","sudo parted /dev/sdb print"],
+            ["Show UUIDs and filesystem types","sudo blkid"],
+            ["Show active swap usage","swapon -s"]
+          ]},
+        { id:"apt-pkg", title:"Package Management (APT)", icon:"fas fa-box-open", level:"Beginner", prompt:"root@server:~",
+          commands:[
+            ["Update package lists and upgrade all","sudo apt update && sudo apt upgrade -y"],
+            ["Install a package","sudo apt install nginx -y"],
+            ["Remove a package and its configs","sudo apt remove --purge package-name"],
+            ["Clean up unused dependencies","sudo apt autoremove -y"],
+            ["List all installed packages","apt list --installed"],
+            ["Search the package cache","apt-cache search coturn"],
+            ["Install a local .deb file","sudo dpkg -i package.deb"],
+            ["Add a third-party PPA repository","sudo add-apt-repository ppa:name/ppa"],
+            ["Show detailed info on a package","apt show nginx"]
+          ]},
+        { id:"npm-node", title:"NPM & Node.js", icon:"fab fa-node-js", level:"Beginner", prompt:"user@local:~/project",
+          commands:[
+            ["Scaffold a new package.json","npm init -y"],
+            ["Install exact lockfile versions (CI/Prod)","npm ci --omit=dev"],
+            ["Install and save a dependency","npm install express --save"],
+            ["Install a dev-only dependency","npm install -D nodemon"],
+            ["Remove a package","npm uninstall package-name"],
+            ["Run the build script","npm run build"],
+            ["List outdated dependencies","npm outdated"],
+            ["Audit vulnerabilities cleanly","npm audit --omit=dev"],
+            ["Check syntax of a JS file without running","node --check server.js"],
+            ["Check installed Node & npm versions","node -v && npm -v"]
+          ]},
+        { id:"pip-python", title:"Python & pip", icon:"fab fa-python", level:"Beginner", prompt:"user@local:~/project",
+          commands:[
+            ["Create an isolated virtual environment","python3 -m venv venv"],
+            ["Activate the virtual environment","source venv/bin/activate"],
+            ["Install all dependencies from a file","pip install -r requirements.txt"],
+            ["Freeze current packages to a file","pip freeze > requirements.txt"],
+            ["Upgrade pip itself","pip install --upgrade pip"],
+            ["Remove a package","pip uninstall package-name"],
+            ["Serve current folder over local HTTP","python3 -m http.server 8000"],
+            ["Run a FastAPI app with Uvicorn","uvicorn main:app --reload --port 8000"],
+            ["List packages with newer versions available","pip list --outdated"]
+          ]},
+        { id:"git-vcs", title:"Git & Version Control", icon:"fas fa-code-branch", level:"Intermediate", prompt:"user@local:~/repo",
+          commands:[
+            ["Initialize a new repository","git init"],
+            ["Clone a remote repository","git clone https://github.com/Velqur/haalchaal-apk.git"],
+            ["Check current status","git status"],
+            ["Stage and commit all changes","git add . && git commit -m \"feat: update\""],
+            ["Push to the main branch","git push origin main"],
+            ["Pull and rebase cleanly on remote","git pull --rebase origin main"],
+            ["Delete a merged local branch","git branch -d feature-branch"],
+            ["Create and switch to a new branch","git checkout -b new-feature"],
+            ["Merge a feature branch in","git merge feature-branch"],
+            ["View compact visual commit graph","git log --oneline --graph --all -20"],
+            ["Stash changes, then reapply later","git stash && git stash pop"],
+            ["Undo last commit while keeping staged changes","git reset --soft HEAD~1"]
+          ]},
+        { id:"docker-cmds", title:"Docker", icon:"fab fa-docker", level:"Advanced", prompt:"user@local:~/project",
+          commands:[
+            ["Build an image from the current folder","docker build -t myapp:latest ."],
+            ["Run a container, detached, port-mapped","docker run -d -p 3000:3000 myapp"],
+            ["List all containers, running or not","docker ps -a"],
+            ["Open a shell inside a running container","docker exec -it container_id bash"],
+            ["Stream a container's logs live","docker logs -f --tail 100 container_id"],
+            ["Stop every running container","docker stop $(docker ps -aq)"],
+            ["Remove every stopped container","docker rm $(docker ps -aq)"],
+            ["Remove every unused image","docker rmi $(docker images -q)"],
+            ["Start a multi-container stack (v2)","docker compose up -d --build"],
+            ["Reclaim disk space from unused data","docker system prune -af"]
+          ]},
+        { id:"kubernetes", title:"Kubernetes", icon:"fas fa-dharmachakra", level:"Advanced", prompt:"user@local:~",
+          commands:[
+            ["List all pods across all namespaces","kubectl get pods -A"],
+            ["List all cluster nodes","kubectl get nodes -o wide"],
+            ["Apply a manifest file","kubectl apply -f deployment.yaml"],
+            ["Delete a pod","kubectl delete pod pod-name"],
+            ["Stream a pod's logs live","kubectl logs -f pod-name"],
+            ["Open a shell inside a pod","kubectl exec -it pod-name -- sh"],
+            ["Scale a deployment to 3 replicas","kubectl scale deployment myapp --replicas=3"],
+            ["Show detailed pod diagnostics & events","kubectl describe pod pod-name"],
+            ["List all services & endpoints","kubectl get svc,ep"]
+          ]},
+        { id:"mysql-db", title:"MySQL", icon:"fas fa-database", level:"Intermediate", prompt:"admin@db:~",
+          commands:[
+            ["Log into the MySQL shell","mysql -u root -p"],
+            ["Create a new database","CREATE DATABASE myapp;"],
+            ["List all databases","SHOW DATABASES;"],
+            ["Switch to a database","USE myapp;"],
+            ["List tables in current database","SHOW TABLES;"],
+            ["Dump a database to a SQL file","mysqldump -u root -p myapp > backup.sql"],
+            ["Restore a database from a SQL file","mysql -u root -p myapp < backup.sql"],
+            ["Grant full privileges to a user","GRANT ALL PRIVILEGES ON myapp.* TO 'user'@'localhost';"],
+            ["Reload the grant tables","FLUSH PRIVILEGES;"]
+          ]},
+        { id:"postgres-db", title:"PostgreSQL", icon:"fas fa-database", level:"Intermediate", prompt:"admin@db:~",
+          commands:[
+            ["Log into the psql shell","sudo -u postgres psql"],
+            ["Create a new database","CREATE DATABASE myapp;"],
+            ["List all databases","\\l"],
+            ["Connect to a specific database","\\c myapp"],
+            ["List tables in current database","\\dt"],
+            ["Dump a database to a SQL file","pg_dump myapp > backup.sql"],
+            ["Restore a database from a SQL file","psql myapp < backup.sql"],
+            ["Create a new role with a password","CREATE USER dev WITH PASSWORD 'pass';"],
+            ["Grant full privileges to a role","GRANT ALL PRIVILEGES ON DATABASE myapp TO dev;"]
+          ]},
+        { id:"nosql-db", title:"MongoDB & Redis", icon:"fas fa-layer-group", level:"Intermediate", prompt:"admin@db:~",
+          commands:[
+            ["Open the MongoDB shell","mongosh"],
+            ["Switch to (or create) a database","use haalchaal"],
+            ["Query a collection, formatted output","db.users.find().limit(5).pretty()"],
+            ["Export a MongoDB database backup","mongodump --db myapp --out ./backup"],
+            ["Restore a MongoDB database backup","mongorestore --db myapp ./backup/myapp"],
+            ["Open the Redis CLI","redis-cli"],
+            ["Check the Redis server is alive","redis-cli ping"],
+            ["Set a key's value with 60s TTL","redis-cli SETEX key 60 value"],
+            ["Read a key's value","redis-cli GET key"],
+            ["Monitor live Redis commands","redis-cli MONITOR"]
+          ]},
+        { id:"text-processing", title:"Text Processing", icon:"fas fa-filter", level:"Advanced", prompt:"root@backend:~",
+          commands:[
+            ["Recursively search for a string","grep -rn \"TODO\" ./src"],
+            ["Case-insensitive search in one file","grep -i \"error\" logfile.txt"],
+            ["Count matching lines","grep -c \"pattern\" file.txt"],
+            ["Replace text in-place across a file","sed -i 's/old/new/g' file.txt"],
+            ["Print only lines 10 through 20","sed -n '10,20p' file.txt"],
+            ["Print the first column of each line","awk '{print $1}' file.txt"],
+            ["Print the 2nd comma-separated field","awk -F, '{print $2}' data.csv"],
+            ["Sort and count unique lines","sort file.txt | uniq -c | sort -nr"],
+            ["Count lines in a file","wc -l file.txt"],
+            ["Extract specific CSV columns","cut -d, -f1,3 data.csv"]
+          ]},
+        { id:"compression", title:"Compression & Archives", icon:"fas fa-file-zipper", level:"Beginner", prompt:"user@local:~",
+          commands:[
+            ["Create a gzipped tarball","tar -czvf archive.tar.gz folder/"],
+            ["Extract a gzipped tarball","tar -xzvf archive.tar.gz"],
+            ["Create a zip archive","zip -r archive.zip folder/"],
+            ["Extract a zip archive","unzip archive.zip"],
+            ["Compress a single file","gzip file.txt"],
+            ["Decompress a gzipped file","gunzip file.txt.gz"],
+            ["Create a high-ratio 7z archive","7z a archive.7z folder/"],
+            ["Compress with maximum xz compression","xz -9 file.txt"]
+          ]},
+        { id:"cron-scheduling", title:"Cron & Task Scheduling", icon:"fas fa-clock", level:"Intermediate", prompt:"root@server:~",
+          commands:[
+            ["Edit your crontab","crontab -e"],
+            ["List your current cron jobs","crontab -l"],
+            ["Run a backup script every day at 2 AM","0 2 * * * /path/to/backup.sh"],
+            ["Ping an endpoint every 15 minutes","*/15 * * * * curl -s https://api.velqur.in/health/live"],
+            ["Schedule a one-off job for tomorrow","at 10:00 tomorrow"],
+            ["List all active systemd timers","systemctl list-timers"],
+            ["Remove all your cron jobs","crontab -r"]
+          ]},
+        { id:"systemd-services", title:"Systemd & Services", icon:"fas fa-gears", level:"Intermediate", prompt:"root@server:~",
+          commands:[
+            ["Start a service","sudo systemctl start coturn"],
+            ["Stop a service","sudo systemctl stop coturn"],
+            ["Restart a service","sudo systemctl restart coturn"],
+            ["Check a service's status","sudo systemctl status coturn --no-pager"],
+            ["Enable a service on boot","sudo systemctl enable coturn"],
+            ["Disable a service from boot","sudo systemctl disable coturn"],
+            ["Reload unit files after editing them","sudo systemctl daemon-reload"],
+            ["Stream a service's live journal logs","sudo journalctl -u coturn -f"]
+          ]},
+        { id:"user-mgmt", title:"User Management", icon:"fas fa-users-gear", level:"Intermediate", prompt:"root@server:~",
+          commands:[
+            ["Create a new user","sudo adduser newuser"],
+            ["Grant a user sudo access","sudo usermod -aG sudo newuser"],
+            ["Delete a user","sudo deluser newuser"],
+            ["Set a user's password","sudo passwd newuser"],
+            ["Show the current user","whoami"],
+            ["Show a user's ID and groups","id username"],
+            ["List currently logged-in users","who"],
+            ["Show recent login history","last -10"],
+            ["Switch to another user","su - username"]
+          ]},
+        { id:"firewall-security", title:"Firewall & Security", icon:"fas fa-shield-halved", level:"Advanced", prompt:"root@server:~",
+          commands:[
+            ["Enable UFW firewall","sudo ufw enable"],
+            ["Allow SSH through the firewall","sudo ufw allow 22/tcp"],
+            ["Allow HTTPS & HTTP traffic","sudo ufw allow 'Nginx Full'"],
+            ["Allow Coturn STUN/TURN ports","sudo ufw allow 3478/udp && sudo ufw allow 3478/tcp"],
+            ["Show detailed firewall status","sudo ufw status verbose"],
+            ["List low-level iptables rules","sudo iptables -L -n"],
+            ["Check fail2ban banned-IP status","sudo fail2ban-client status"],
+            ["Generate a self-signed TLS certificate","sudo openssl req -x509 -newkey rsa:4096 -keyout key.pem -out cert.pem -days 365"]
+          ]},
+        { id:"vim-essentials", title:"Vim Essentials", icon:"fas fa-keyboard", level:"Intermediate", prompt:"user@local:~",
+          commands:[
+            ["Open a file in Vim","vim filename"],
+            ["Enter insert mode","i"],
+            ["Save and quit",":wq"],
+            ["Quit without saving",":q!"],
+            ["Delete the current line","dd"],
+            ["Copy (yank) the current line","yy"],
+            ["Paste after the cursor","p"],
+            ["Search forward for a term","/searchterm"],
+            ["Replace all matches on every line",":%s/old/new/g"],
+            ["Jump to top / bottom of file","gg / G"]
+          ]}
+      ];
+
+      /* 10. BOOKMARKS, RENDERING & SEARCH */
+      const SAVED_KEY = 'velqur_ssh_saved_cmds_v1';
+      let savedCmds = new Set();
+      try {
+        const raw = localStorage.getItem(SAVED_KEY);
+        if (raw) savedCmds = new Set(JSON.parse(raw) || []);
+      } catch (_) {}
+
+      let activeLevel = 'all';
+
+      const grid = document.getElementById('terminal-grid');
+      const toc = document.getElementById('toc');
+      const searchInput = document.getElementById('cmd-search');
+      const clearSearchBtn = document.getElementById('clearSearchBtn');
+      const resultCount = document.getElementById('search-result-count');
+      const noResults = document.getElementById('no-results');
+      const noResultsMsg = document.getElementById('no-results-msg');
+      const savedCountBadge = document.getElementById('savedCountBadge');
+      const exportSavedShBtn = document.getElementById('exportSavedShBtn');
+
+      const totalCmds = categories.reduce((n, c) => n + c.commands.length, 0);
+      document.getElementById('cmd-count').textContent = `${totalCmds}+`;
+
+      function esc(str) {
+        return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+
+      function updateSavedUI() {
+        if (savedCountBadge) savedCountBadge.textContent = String(savedCmds.size);
+        exportSavedShBtn?.classList.toggle('hidden', savedCmds.size === 0);
+      }
+
+      function persistSaved() {
+        try { localStorage.setItem(SAVED_KEY, JSON.stringify([...savedCmds])); } catch (_) {}
+        updateSavedUI();
+      }
+
+      function renderAll() {
+        toc.innerHTML = '';
+        grid.innerHTML = '';
+
+        categories.forEach((cat, idx) => {
+          const pill = document.createElement('button');
+          pill.type = 'button';
+          pill.className = 'toc-pill';
+          pill.textContent = `${cat.title} (${cat.commands.length})`;
+          pill.addEventListener('click', () => smoothScrollToId(cat.id));
+          toc.appendChild(pill);
+
+          const card = document.createElement('article');
+          card.id = cat.id;
+          card.className = 'terminal-window category-card' + (idx % 5 === 0 ? ' lg:col-span-2' : '');
+          card.dataset.category = cat.id;
+          card.dataset.catTitle = cat.title.toLowerCase();
+          card.dataset.level = cat.level;
+
+          const allBlock = cat.commands.map(([c, cmd]) => `# ${c}\n${cmd}`).join('\n\n');
+          const cmdRows = cat.commands.map(([comment, cmd]) => {
+            const starred = savedCmds.has(cmd);
+            return `
+              <div class="cmd-row mb-3.5 last:mb-0" data-comment="${esc(comment.toLowerCase())}" data-cmd="${esc(cmd.toLowerCase())}" data-raw="${esc(cmd)}">
+                <p class="cmd-comment-text mb-1 text-[11px] font-mono">/* ${esc(comment)} */</p>
+                <div class="cmd-code-box">
+                  <code class="cmd-code-text break-all text-xs sm:text-[13px] font-mono font-medium select-all">${esc(cmd)}</code>
+                  <div class="flex items-center gap-1 shrink-0">
+                    <button type="button" class="star-btn p-1.5 rounded-lg hover:bg-amber-500/15 transition cursor-pointer ${starred ? 'text-amber-400' : ''}" style="${starred ? '' : 'color:var(--text-muted)'}" data-cmd="${esc(cmd)}" title="Star command" aria-label="Star command">
+                      <i class="${starred ? 'fas' : 'far'} fa-star text-xs"></i>
+                    </button>
+                    <button type="button" class="copy-btn p-1.5 rounded-lg hover:bg-amber-500/15 transition cursor-pointer" style="color:var(--text-secondary)" data-clip="${esc(cmd)}" title="Copy command" aria-label="Copy command">
+                      <i class="fas fa-copy text-xs"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            `;
+          }).join('');
+
+          card.innerHTML = `
+            <div class="terminal-header">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <div class="terminal-dots shrink-0">
+                  <div class="dot dot-red"></div>
+                  <div class="dot dot-yellow"></div>
+                  <div class="dot dot-green"></div>
+                </div>
+                <h2 class="text-xs sm:text-sm font-bold font-mono truncate">${esc(cat.title)}</h2>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <span class="level-badge level-${cat.level}">${cat.level}</span>
+                <button type="button" class="copy-cat-btn text-[11px] font-mono px-2 py-0.5 rounded-md border hover:border-amber-400/50 cursor-pointer transition" style="background:var(--bg-input);border-color:var(--glass-border);color:var(--text-secondary)" data-clip="${esc(allBlock)}" title="Copy all commands in ${esc(cat.title)}">
+                  <i class="fas fa-clone mr-1"></i>All
+                </button>
+              </div>
+            </div>
+            <div class="terminal-body p-4 sm:p-5 max-h-80 overflow-y-auto">${cmdRows}</div>
+          `;
+          grid.appendChild(card);
+        });
+
+        updateSavedUI();
+      }
+
+      function applyFilters() {
+        const q = (searchInput?.value || '').trim().toLowerCase();
+        clearSearchBtn?.classList.toggle('hidden', !q);
+
+        let visibleCmds = 0;
+        let visibleCats = 0;
+
+        document.querySelectorAll('.category-card').forEach((card) => {
+          const levelOk = activeLevel === 'all' || activeLevel === 'saved' || card.dataset.level === activeLevel;
+          const catMatch = Boolean(q && card.dataset.catTitle.includes(q));
+          let anyRow = false;
+
+          card.querySelectorAll('.cmd-row').forEach((row) => {
+            const textMatch = !q || catMatch || row.dataset.comment.includes(q) || row.dataset.cmd.includes(q);
+            const savedMatch = activeLevel !== 'saved' || savedCmds.has(row.dataset.raw);
+            const show = levelOk && textMatch && savedMatch;
+            row.style.display = show ? '' : 'none';
+            if (show) { anyRow = true; visibleCmds++; }
+          });
+
+          card.style.display = anyRow ? '' : 'none';
+          if (anyRow) visibleCats++;
+        });
+
+        if (q || activeLevel !== 'all') {
+          resultCount.textContent = `Showing ${visibleCmds} command${visibleCmds === 1 ? '' : 's'} across ${visibleCats} categor${visibleCats === 1 ? 'y' : 'ies'}`;
+        } else {
+          resultCount.textContent = '';
+        }
+
+        if (visibleCmds === 0) {
+          noResultsMsg.textContent = activeLevel === 'saved' && !q
+            ? 'No starred commands yet — tap the ★ icon beside any command to save your personal toolkit!'
+            : 'No commands match your search or filter. Try another keyword.';
+          noResults.classList.remove('hidden');
+        } else {
+          noResults.classList.add('hidden');
+        }
+      }
+
+      function resetAllFilters() {
+        if (searchInput) searchInput.value = '';
+        activeLevel = 'all';
+        document.querySelectorAll('#levelFilterBar .filter-chip[data-level]').forEach((b) => {
+          b.classList.toggle('active', b.dataset.level === 'all');
+        });
+        applyFilters();
+      }
+
+      searchInput?.addEventListener('input', applyFilters);
+      clearSearchBtn?.addEventListener('click', () => { searchInput.value = ''; applyFilters(); searchInput.focus(); });
+      document.getElementById('resetFiltersBtn')?.addEventListener('click', resetAllFilters);
+
+      document.querySelectorAll('#levelFilterBar .filter-chip[data-level]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#levelFilterBar .filter-chip[data-level]').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          activeLevel = btn.dataset.level;
+          applyFilters();
+        });
+      });
+
+      // Export Starred Commands as .sh script
+      exportSavedShBtn?.addEventListener('click', () => {
+        if (!savedCmds.size) return;
+        const script = [
+          '#!/usr/bin/env bash',
+          '# Personal Bookmarked Commands — Exported from tools.velqur.in/ssh-tools',
+          '',
+          ...[...savedCmds],
+          '',
+        ].join('\n');
+        const blob = new Blob([script], { type: 'text/x-shellscript;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'velqur-saved-commands.sh';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        window.setTimeout(() => URL.revokeObjectURL(url), 800);
+        showToast('Exported starred commands as .sh script!');
+      });
+
+      // Keyboard shortcut '/' to focus search
+      document.addEventListener('keydown', (e) => {
+        const tag = (document.activeElement?.tagName || '').toLowerCase();
+        if (e.key === '/' && tag !== 'input' && tag !== 'textarea' && !e.metaKey && !e.ctrlKey) {
+          e.preventDefault();
+          searchInput?.focus();
+        } else if (e.key === 'Escape' && document.activeElement === searchInput) {
+          searchInput.blur();
+        }
+      });
+
+      // Delegated Copy & Star Click Handlers
+      document.addEventListener('click', (e) => {
+        const copyBtn = e.target.closest('.copy-btn, .copy-cat-btn');
+        if (copyBtn) {
+          copySafe(copyBtn.dataset.clip || '').then(() => {
+            const prev = copyBtn.innerHTML;
+            copyBtn.innerHTML = '<i class="fas fa-check text-emerald-400 text-xs"></i>';
+            showToast(copyBtn.classList.contains('copy-cat-btn') ? 'Copied all category commands!' : 'Command copied!');
+            window.setTimeout(() => { copyBtn.innerHTML = prev; }, 1350);
+          });
+          return;
+        }
+
+        const starBtn = e.target.closest('.star-btn');
+        if (starBtn) {
+          const cmd = starBtn.dataset.cmd;
+          const icon = starBtn.querySelector('i');
+          if (savedCmds.has(cmd)) {
+            savedCmds.delete(cmd);
+            starBtn.classList.remove('text-amber-400');
+            starBtn.style.color = 'var(--text-muted)';
+            if (icon) icon.className = 'far fa-star text-xs';
+          } else {
+            savedCmds.add(cmd);
+            starBtn.classList.add('text-amber-400');
+            starBtn.style.color = '';
+            if (icon) icon.className = 'fas fa-star text-xs';
+          }
+          persistSaved();
+          if (activeLevel === 'saved') applyFilters();
+        }
+      });
+
+      /* 11. TYPEWRITER HERO */
+      const titleStr = 'Server Commands & SSH';
+      let charIdx = 0;
+      function typeWriter() {
+        const target = document.getElementById('typewriter');
+        if (!target) return;
+        if (charIdx < titleStr.length) {
+          target.textContent += titleStr.charAt(charIdx++);
+          window.setTimeout(typeWriter, 62);
+        }
+      }
+
+      /* 12. AUTO-SYNC "MORE VELQUR TOOLS" FROM MASTER `tools-registry.json` */
+      (async function syncMoreTools() {
+        const urls = ['tools-registry.json', 'https://tools.velqur.in/tools-registry.json'];
+        let reg = null;
+        for (const u of urls) {
+          try {
+            const res = await fetch(u, { cache: 'no-cache' });
+            if (res.ok) { reg = await res.json(); break; }
+          } catch (_) {}
+        }
+        if (!reg || !Array.isArray(reg.tools)) return;
+        const mGrid = document.getElementById('moreVelqurToolsGrid');
+        if (!mGrid) return;
+        const others = reg.tools.filter((t) => t && t.id !== 'ssh-tools');
+        if (!others.length) return;
+        mGrid.innerHTML = others.map((t) => {
+          const href = esc(t.file || t.url || `/${t.slug}`);
+          return `
+            <a href="${href}" class="p-3 rounded-xl border transition hover:border-amber-400/50" style="background:var(--bg-input);border-color:var(--glass-border)">
+              <div class="font-display font-bold truncate">${esc(t.shortName || t.name)}</div>
+              <div class="text-[10.5px] truncate mt-0.5" style="color:var(--text-muted)">${esc(t.badge || t.categoryLabel || 'Free Tool')}</div>
+            </a>
+          `;
+        }).join('');
+      })();
+
+      updateSshBuilder();
+      updateChmod();
+      renderAll();
+      window.setTimeout(typeWriter, 220);
+    })();
+  </script>
+</body>
+</html>
