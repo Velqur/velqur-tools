@@ -141,7 +141,7 @@
             { "@type": "ListItem", "position": 4, "name": "250+ Terminal & SSH Command Center", "url": "https://tools.velqur.in/ssh-tools" },
             { "@type": "ListItem", "position": 5, "name": "AI Prompt Dispenser & Lab (6 Engines)", "url": "https://tools.velqur.in/ai-prompts" },
             { "@type": "ListItem", "position": 6, "name": "Crypto Futures & Indian SIP / SWP ROI Terminal", "url": "https://tools.velqur.in/crypto-calculator" },
-            { "@type": "ListItem", "position": 7, "name": "3D Rubik's Cube Camera Solver", "url": "https://tools.velqur.in/speedcube" }
+            { "@type": "ListItem", "position": 7, "name": "3D Rubik's Cube Camera Solver", "url": "https://tools.velqur.in/rubikqube" }
           ]
         }
       },
@@ -826,7 +826,7 @@
         <a href="/ssh-tools" class="hover:text-[#22D3EE] transition-colors">SSH Center</a>
         <a href="/ai-prompts" class="hover:text-[#C084FC] transition-colors">AI Prompts</a>
         <a href="/crypto-calculator" class="hover:text-[#FBBF24] transition-colors">Crypto &amp; SIP</a>
-        <a href="/speedcube" class="hover:text-[#FB923C] transition-colors">3D Cube</a>
+        <a href="/rubikqube" class="hover:text-[#FB923C] transition-colors">3D Cube</a>
       </nav>
 
       <!-- Right Controls -->
@@ -881,7 +881,7 @@
         <a href="/ssh-tools" class="px-3 py-2.5 rounded-xl border flex items-center gap-2" style="border-color: var(--border-soft); color: var(--text-primary);"><span class="w-2 h-2 rounded-full bg-cyan-500 shrink-0"></span>250+ SSH Center</a>
         <a href="/ai-prompts" class="px-3 py-2.5 rounded-xl border flex items-center gap-2" style="border-color: var(--border-soft); color: var(--text-primary);"><span class="w-2 h-2 rounded-full bg-purple-500 shrink-0"></span>AI Prompt Lab</a>
         <a href="/crypto-calculator" class="px-3 py-2.5 rounded-xl border flex items-center gap-2" style="border-color: var(--border-soft); color: var(--text-primary);"><span class="w-2 h-2 rounded-full bg-amber-500 shrink-0"></span>Crypto &amp; SIP</a>
-        <a href="/speedcube" class="px-3 py-2.5 rounded-xl border flex items-center gap-2" style="border-color: var(--border-soft); color: var(--text-primary);"><span class="w-2 h-2 rounded-full bg-orange-500 shrink-0"></span>3D Cube Solver</a>
+        <a href="/rubikqube" class="px-3 py-2.5 rounded-xl border flex items-center gap-2" style="border-color: var(--border-soft); color: var(--text-primary);"><span class="w-2 h-2 rounded-full bg-orange-500 shrink-0"></span>3D Cube Solver</a>
         <a href="https://haalchaal.velqur.in/" class="px-3 py-2.5 rounded-xl text-center font-extrabold btn-emerald-cta">Haal Chaal App ↗</a>
       </nav>
     </div>
@@ -1128,13 +1128,13 @@
 
           <!-- TOOL 7: 3D RUBIK'S CUBE CAMERA SOLVER (Cobalt Sapphire Blue) -->
           <a
-            href="/speedcube"
+            href="/rubikqube"
             class="tool-tile group"
-            data-tool-id="speedcube"
+            data-tool-id="rubikqube"
             data-tool-theme="blue"
             style="--card-i: 6;"
             data-cat="puzzle"
-            data-keywords="rubik cube rubic qube rubix cube 3d solver camera scanner kociemba cfop f2l oll pll speedcube timer ao5 scramble"
+            data-keywords="rubik cube rubic qube rubix cube rubikqube 3d solver camera scanner kociemba cfop f2l oll pll speedcube timer ao5 scramble"
           >
             <div class="relative z-10">
               <div class="flex items-start justify-between gap-3 mb-4">
@@ -1151,7 +1151,7 @@
               </p>
             </div>
             <div class="relative z-10 mt-5 pt-3 border-t flex items-center justify-between font-mono text-[11px]" style="border-color: var(--border-soft);">
-              <span style="color: var(--text-muted);" data-field="slug">/speedcube</span>
+              <span style="color: var(--text-muted);" data-field="slug">/rubikqube</span>
               <span class="tool-cta font-bold group-hover:translate-x-1">Open Tool →</span>
             </div>
           </a>
@@ -1310,8 +1310,8 @@
                   <td class="px-5 py-3.5 font-mono text-xs font-semibold text-emerald-500">Zero (Inputs Stay Local)</td>
                   <td class="px-5 py-3.5">Trade Plan, Donut &amp; `.csv` Export</td>
                 </tr>
-                <tr data-row-id="speedcube">
-                  <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="/speedcube" class="hover:text-[#FB923C] transition-colors">3D Rubik's Cube Solver</a></td>
+                <tr data-row-id="rubikqube">
+                  <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="/rubikqube" class="hover:text-[#FB923C] transition-colors">3D Rubik's Cube Solver</a></td>
                   <td class="px-5 py-3.5">Camera 3×3 scanning, 3D solving, CFOP &amp; Ao5 Timer</td>
                   <td class="px-5 py-3.5 font-mono text-xs">Three.js WebGL + Web Worker</td>
                   <td class="px-5 py-3.5 font-mono text-xs font-semibold text-emerald-500">Zero (Frames Stay Local)</td>
@@ -1472,7 +1472,7 @@
             <li data-footer-id="ssh-tools"><a href="/ssh-tools" class="hover:opacity-100 opacity-85 transition">SSH Center</a></li>
             <li data-footer-id="ai-prompts"><a href="/ai-prompts" class="hover:opacity-100 opacity-85 transition">AI Prompt Lab</a></li>
             <li data-footer-id="crypto-calculator"><a href="/crypto-calculator" class="hover:opacity-100 opacity-85 transition">Crypto &amp; SIP</a></li>
-            <li data-footer-id="speedcube"><a href="/speedcube" class="hover:opacity-100 opacity-85 transition">3D Cube Solver</a></li>
+            <li data-footer-id="rubikqube"><a href="/rubikqube" class="hover:opacity-100 opacity-85 transition">3D Cube Solver</a></li>
           </ul>
         </div>
 
