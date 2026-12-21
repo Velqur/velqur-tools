@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth" data-theme="light">
+<html lang="en" class="scroll-smooth" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -23,8 +23,8 @@
   <meta name="apple-mobile-web-app-title" content="Velqur Tools" />
   <meta name="category" content="Web Utilities, PDF &amp; Image Tools, Developer Tools, Finance Calculators" />
   <meta name="format-detection" content="telephone=no" />
-  <meta name="theme-color" content="#050506" />
-  <meta name="msapplication-TileColor" content="#050506" />
+  <meta name="theme-color" content="#0B1120" />
+  <meta name="msapplication-TileColor" content="#0B1120" />
   <meta name="google-adsense-account" content="ca-pub-6277909939753506" />
 
   <!-- Search Engine Crawler Directives -->
@@ -200,7 +200,7 @@
     (function () {
       try {
         var saved = localStorage.getItem('hc_theme');
-        var theme = saved === 'dark' ? 'dark' : (saved === 'light' ? 'light' : 'dark');
+        var theme = saved === 'light' ? 'light' : 'dark';
         document.documentElement.setAttribute('data-theme', theme);
       } catch (_) {
         document.documentElement.setAttribute('data-theme', 'dark');
@@ -243,44 +243,46 @@
 
   <style>
     /* =========================================================================
-       SHINING 24K METALLIC GOLD, PURE WHITE & JET BLACK LUXURY THEME
-       Based on Real Metallic Rich Gold (#EFBF04 / #ECBE07 / #FFF2A6 / #D4AF37)
+       SHINING 24K METALLIC GOLD THEME + SOFT WHITE-SHADE DARK BACKDROP
+       + DISTINCT PER-TOOL COLOR PALETTES (Full PC & Mobile Responsive)
        ========================================================================= */
     :root {
-      --bg-page: #050506;
-      --bg-surface: #0D0D10;
-      --bg-card: rgba(14, 14, 17, 0.92);
-      --bg-card-hover: rgba(20, 20, 24, 0.98);
-      --bg-nav: rgba(5, 5, 6, 0.90);
-      --bg-subtle: rgba(239, 191, 4, 0.08);
+      --bg-page: #0B0D12;
+      --bg-surface: #131620;
+      --bg-card: rgba(24, 27, 37, 0.84);
+      --bg-card-hover: rgba(31, 35, 48, 0.94);
+      --bg-nav: rgba(11, 13, 18, 0.88);
+      --bg-subtle: rgba(239, 191, 4, 0.10);
 
-      --border-soft: rgba(255, 255, 255, 0.10);
-      --border-strong: rgba(239, 191, 4, 0.48);
-      --inner-glow: inset 0 1px 0 rgba(255, 244, 184, 0.14);
+      --border-soft: rgba(255, 255, 255, 0.13);
+      --border-strong: rgba(239, 191, 4, 0.52);
+      --inner-glow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
 
       --text-primary: #FFFFFF;
-      --text-secondary: #E4E4E7;
-      --text-muted: #A1A1AA;
+      --text-secondary: #E4E7EE;
+      --text-muted: #A6AEBD;
 
       --brand-gold: #EFBF04;
       --brand-gold-bright: #FFD700;
       --brand-gold-highlight: #FFF3B0;
       --brand-gold-deep: #B8860B;
       --brand-gold-text: #F7D138;
+      --brand-accent-text: #F7D138;
 
-      --gold-foil: linear-gradient(115deg, #B8860B 0%, #EFBF04 28%, #FFF3B0 52%, #ECBE07 74%, #C99700 100%);
+      --gold-foil: linear-gradient(115deg, #C99700 0%, #EFBF04 28%, #FFF5BD 52%, #ECBE07 74%, #D4AF37 100%);
       --btn-active-bg: linear-gradient(125deg, #C99700 0%, #EFBF04 36%, #FFF2A6 60%, #D4AF37 100%);
       --btn-active-fg: #050506;
 
-      --grid-line: rgba(239, 191, 4, 0.045);
-      --shadow-card: 0 24px 56px -26px rgba(0, 0, 0, 0.96);
-      --orb-gold-1: rgba(239, 191, 4, 0.20);
-      --orb-gold-2: rgba(255, 243, 176, 0.11);
+      --grid-line: rgba(255, 255, 255, 0.055);
+      --shadow-card: 0 22px 52px -24px rgba(0, 0, 0, 0.82);
+      --orb-gold-1: rgba(239, 191, 4, 0.17);
+      --orb-white-1: rgba(255, 255, 255, 0.12);
+      --orb-white-2: rgba(226, 232, 240, 0.09);
     }
 
     [data-theme="light"] {
-      --bg-page: #FFFFFF;
-      --bg-surface: #FAFAFB;
+      --bg-page: #F9FAFC;
+      --bg-surface: #FFFFFF;
       --bg-card: #FFFFFF;
       --bg-card-hover: #FFFFFF;
       --bg-nav: rgba(255, 255, 255, 0.94);
@@ -299,6 +301,7 @@
       --brand-gold-highlight: #FFF2A6;
       --brand-gold-deep: #8F6800;
       --brand-gold-text: #9A7200;
+      --brand-accent-text: #9A7200;
 
       --gold-foil: linear-gradient(115deg, #8F6800 0%, #C99700 28%, #EFBF04 52%, #B8860B 78%, #7A5800 100%);
       --btn-active-bg: linear-gradient(125deg, #D4A000 0%, #EFBF04 38%, #FFF2A6 62%, #D4AF37 100%);
@@ -306,8 +309,9 @@
 
       --grid-line: rgba(9, 9, 11, 0.042);
       --shadow-card: 0 16px 38px -22px rgba(9, 9, 11, 0.14);
-      --orb-gold-1: rgba(239, 191, 4, 0.16);
-      --orb-gold-2: rgba(255, 243, 176, 0.22);
+      --orb-gold-1: rgba(239, 191, 4, 0.15);
+      --orb-white-1: rgba(255, 255, 255, 0.65);
+      --orb-white-2: rgba(239, 191, 4, 0.08);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -315,6 +319,11 @@
 
     body {
       background-color: var(--bg-page);
+      background-image:
+        radial-gradient(ellipse 85% 55% at 50% -8%, var(--orb-white-1) 0%, transparent 65%),
+        radial-gradient(circle at 12% 38%, var(--orb-white-2) 0%, transparent 45%),
+        radial-gradient(circle at 88% 72%, var(--orb-white-2) 0%, transparent 48%);
+      background-attachment: fixed;
       color: var(--text-primary);
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
       transition: background-color 0.28s ease, color 0.28s ease;
@@ -322,7 +331,7 @@
       -webkit-tap-highlight-color: transparent;
     }
 
-    /* Top Gleaming 24K Gold Progress Bar + Silk-Gold Ambient Backdrop */
+    /* Top Gleaming 24K Gold Progress Bar + White-Shade & Silk-Gold Backdrop */
     #scrollProgress {
       position: fixed;
       top: 0;
@@ -345,20 +354,34 @@
         linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
         linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
       background-size: 60px 60px;
-      mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, #000 32%, transparent 100%);
-      -webkit-mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, #000 32%, transparent 100%);
+      mask-image: radial-gradient(ellipse 92% 68% at 50% 10%, #000 34%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 92% 68% at 50% 10%, #000 34%, transparent 100%);
     }
 
     .luxe-glow-top {
       position: fixed;
-      top: -175px;
+      top: -155px;
       left: 50%;
       transform: translateX(-50%);
-      width: min(940px, 100vw);
-      height: 360px;
+      width: min(1080px, 100vw);
+      height: 390px;
       border-radius: 9999px;
-      background: radial-gradient(ellipse at 50% 45%, var(--orb-gold-1) 0%, var(--orb-gold-2) 45%, transparent 72%);
-      filter: blur(84px);
+      background: radial-gradient(ellipse at 50% 45%, var(--orb-white-1) 0%, var(--orb-gold-1) 46%, transparent 74%);
+      filter: blur(86px);
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .luxe-shade-bottom {
+      position: fixed;
+      bottom: -210px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(1160px, 100vw);
+      height: 340px;
+      border-radius: 9999px;
+      background: radial-gradient(ellipse at 50% 50%, var(--orb-white-2) 0%, transparent 72%);
+      filter: blur(95px);
       pointer-events: none;
       z-index: -1;
     }
@@ -366,13 +389,14 @@
     /* Sticky Full-Width Header */
     .glass-header {
       background: var(--bg-nav);
-      backdrop-filter: blur(20px) saturate(160%);
-      -webkit-backdrop-filter: blur(20px) saturate(160%);
+      backdrop-filter: blur(22px) saturate(165%);
+      -webkit-backdrop-filter: blur(22px) saturate(165%);
       border-bottom: 1px solid var(--border-soft);
     }
 
     /* Chamkdaar (Shining) 24K Metallic Gold Foil Text with Specular Sweep */
-    .gold-foil-gradient {
+    .gold-foil-gradient,
+    .hero-spectrum {
       background: var(--gold-foil);
       background-size: 220% auto;
       -webkit-background-clip: text;
@@ -383,6 +407,20 @@
     @keyframes goldShimmer {
       0% { background-position: 0% center; }
       100% { background-position: 220% center; }
+    }
+
+    /* Emerald Flagship CTA Button (Haal Chaal App & Reset Actions) */
+    .btn-emerald-cta {
+      background: linear-gradient(135deg, #059669 0%, #10B981 55%, #34D399 100%);
+      color: #031912;
+      border: 1px solid rgba(110, 231, 183, 0.55);
+      box-shadow: 0 10px 24px -8px rgba(16, 185, 129, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn-emerald-cta:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.06);
+      box-shadow: 0 14px 30px -8px rgba(16, 185, 129, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.65);
     }
 
     /* Shining Gold Metallic CTA Button (Jet Black Text for Maximum Luxury Contrast) */
@@ -399,11 +437,18 @@
       box-shadow: 0 14px 32px -8px rgba(239, 191, 4, 0.68), inset 0 1px 0 rgba(255, 255, 255, 0.80);
     }
 
-    /* Black / White + Gleaming Gold Tool Tile */
+    /* =========================================================================
+       DISTINCT PER-TOOL COLOR TOKENS (Vibrant on Dark & Crisp on Light)
+       ========================================================================= */
     .tool-tile {
       --t-accent: #EFBF04;
-      --t-soft: rgba(239, 191, 4, 0.13);
-      --t-border: rgba(239, 191, 4, 0.45);
+      --t-text: #F7D138;
+      --t-soft: rgba(239, 191, 4, 0.14);
+      --t-border: rgba(239, 191, 4, 0.52);
+      --t-glow: rgba(239, 191, 4, 0.24);
+      --t-icon-bg: linear-gradient(135deg, #FFF3B0 0%, #EFBF04 45%, #C99700 100%);
+      --t-icon-fg: #09090B;
+      --t-bar: linear-gradient(90deg, transparent 0%, #B8860B 16%, #EFBF04 50%, #FFF3B0 74%, transparent 100%);
 
       position: relative;
       display: flex;
@@ -414,29 +459,143 @@
       border-radius: 20px;
       padding: 1.35rem 1.35rem 1.15rem;
       box-shadow: var(--shadow-card), var(--inner-glow);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
+      backdrop-filter: blur(20px) saturate(145%);
+      -webkit-backdrop-filter: blur(20px) saturate(145%);
       overflow: hidden;
-      transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1),
-                  border-color 0.24s ease,
-                  box-shadow 0.24s ease,
-                  background-color 0.24s ease;
+      opacity: 0;
+      transform: translateY(16px) scale(0.985);
+      animation: toolCardEnter 0.58s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      animation-delay: calc(var(--card-i, 0) * 55ms);
+      transition: transform 0.26s cubic-bezier(0.16, 1, 0.3, 1),
+                  border-color 0.26s ease,
+                  box-shadow 0.26s ease,
+                  background-color 0.26s ease;
     }
 
-    /* Lustrous Metallic Gold Top Accent Bar */
+    @keyframes toolCardEnter {
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    /* Tool 1: Compress PDF & Photo — Crimson Coral Rose */
+    .tool-tile[data-tool-theme="coral"] {
+      --t-accent: #FB7185;
+      --t-text: #FDA4AF;
+      --t-soft: rgba(244, 63, 94, 0.14);
+      --t-border: rgba(251, 113, 133, 0.55);
+      --t-glow: rgba(244, 63, 94, 0.26);
+      --t-icon-bg: linear-gradient(135deg, #FDA4AF 0%, #F43F5E 52%, #BE123C 100%);
+      --t-icon-fg: #FFFFFF;
+      --t-bar: linear-gradient(90deg, transparent 0%, #BE123C 15%, #F43F5E 50%, #FDA4AF 76%, transparent 100%);
+    }
+    [data-theme="light"] .tool-tile[data-tool-theme="coral"] { --t-text: #BE123C; }
+
+    /* Tool 2: UPI & Branded QR Studio — Electric Cyan Teal */
+    .tool-tile[data-tool-theme="cyan"] {
+      --t-accent: #22D3EE;
+      --t-text: #67E8F9;
+      --t-soft: rgba(6, 182, 212, 0.14);
+      --t-border: rgba(34, 211, 238, 0.55);
+      --t-glow: rgba(6, 182, 212, 0.26);
+      --t-icon-bg: linear-gradient(135deg, #67E8F9 0%, #06B6D4 52%, #0E7490 100%);
+      --t-icon-fg: #04151B;
+      --t-bar: linear-gradient(90deg, transparent 0%, #0E7490 15%, #06B6D4 50%, #67E8F9 76%, transparent 100%);
+    }
+    [data-theme="light"] .tool-tile[data-tool-theme="cyan"] { --t-text: #0E7490; }
+
+    /* Tool 3: Dev & Security Workbench — Royal Indigo Violet */
+    .tool-tile[data-tool-theme="indigo"] {
+      --t-accent: #818CF8;
+      --t-text: #A5B4FC;
+      --t-soft: rgba(99, 102, 241, 0.15);
+      --t-border: rgba(129, 140, 248, 0.55);
+      --t-glow: rgba(99, 102, 241, 0.28);
+      --t-icon-bg: linear-gradient(135deg, #A5B4FC 0%, #6366F1 52%, #4338CA 100%);
+      --t-icon-fg: #FFFFFF;
+      --t-bar: linear-gradient(90deg, transparent 0%, #4338CA 15%, #6366F1 50%, #A5B4FC 76%, transparent 100%);
+    }
+    [data-theme="light"] .tool-tile[data-tool-theme="indigo"] { --t-text: #4338CA; }
+
+    /* Tool 4: Terminal & SSH Center — Vibrant Emerald Green */
+    .tool-tile[data-tool-theme="emerald"] {
+      --t-accent: #34D399;
+      --t-text: #6EE7B7;
+      --t-soft: rgba(16, 185, 129, 0.14);
+      --t-border: rgba(52, 211, 153, 0.55);
+      --t-glow: rgba(16, 185, 129, 0.26);
+      --t-icon-bg: linear-gradient(135deg, #6EE7B7 0%, #10B981 52%, #047857 100%);
+      --t-icon-fg: #031912;
+      --t-bar: linear-gradient(90deg, transparent 0%, #047857 15%, #10B981 50%, #6EE7B7 76%, transparent 100%);
+    }
+    [data-theme="light"] .tool-tile[data-tool-theme="emerald"] { --t-text: #047857; }
+
+    /* Tool 5: AI Prompt Dispenser & Lab — Luminous Magenta Fuchsia */
+    .tool-tile[data-tool-theme="fuchsia"] {
+      --t-accent: #E879F9;
+      --t-text: #F0ABFC;
+      --t-soft: rgba(217, 70, 239, 0.14);
+      --t-border: rgba(232, 121, 249, 0.55);
+      --t-glow: rgba(217, 70, 239, 0.26);
+      --t-icon-bg: linear-gradient(135deg, #F5D0FE 0%, #D946EF 52%, #A21CAF 100%);
+      --t-icon-fg: #FFFFFF;
+      --t-bar: linear-gradient(90deg, transparent 0%, #A21CAF 15%, #D946EF 50%, #F0ABFC 76%, transparent 100%);
+    }
+    [data-theme="light"] .tool-tile[data-tool-theme="fuchsia"] { --t-text: #A21CAF; }
+
+    /* Tool 6: Crypto Futures & SIP / SWP — Rich Amber Solar Orange */
+    .tool-tile[data-tool-theme="amber"] {
+      --t-accent: #FBBF24;
+      --t-text: #FCD34D;
+      --t-soft: rgba(245, 158, 11, 0.15);
+      --t-border: rgba(251, 191, 36, 0.55);
+      --t-glow: rgba(245, 158, 11, 0.28);
+      --t-icon-bg: linear-gradient(135deg, #FDE68A 0%, #F59E0B 52%, #B45309 100%);
+      --t-icon-fg: #09090B;
+      --t-bar: linear-gradient(90deg, transparent 0%, #B45309 15%, #F59E0B 50%, #FDE68A 76%, transparent 100%);
+    }
+    [data-theme="light"] .tool-tile[data-tool-theme="amber"] { --t-text: #B45309; }
+
+    /* Tool 7: 3D Rubik's Cube Solver — Cobalt Sapphire Blue */
+    .tool-tile[data-tool-theme="blue"] {
+      --t-accent: #60A5FA;
+      --t-text: #93C5FD;
+      --t-soft: rgba(59, 130, 246, 0.15);
+      --t-border: rgba(96, 165, 250, 0.55);
+      --t-glow: rgba(59, 130, 246, 0.28);
+      --t-icon-bg: linear-gradient(135deg, #93C5FD 0%, #3B82F6 52%, #1D4ED8 100%);
+      --t-icon-fg: #FFFFFF;
+      --t-bar: linear-gradient(90deg, transparent 0%, #1D4ED8 15%, #3B82F6 50%, #93C5FD 76%, transparent 100%);
+    }
+    [data-theme="light"] .tool-tile[data-tool-theme="blue"] { --t-text: #1D4ED8; }
+
+    /* Card 8: Haal Chaal App — Signature Emerald + Gold Bridge */
+    .tool-tile[data-tool-theme="haalchaal"] {
+      --t-accent: #00E676;
+      --t-text: #4ADE80;
+      --t-soft: rgba(0, 200, 117, 0.14);
+      --t-border: rgba(0, 230, 118, 0.52);
+      --t-glow: rgba(0, 200, 117, 0.26);
+      --t-bar: linear-gradient(90deg, transparent 0%, #059669 16%, #00E676 50%, #EFBF04 82%, transparent 100%);
+    }
+    [data-theme="light"] .tool-tile[data-tool-theme="haalchaal"] { --t-text: #047857; }
+
+    /* Animated Per-Tool Top Accent Bar */
     .tool-tile::before {
       content: '';
       position: absolute;
       top: 0;
       left: 0;
       right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, transparent 0%, #B8860B 15%, #EFBF04 45%, #FFF3B0 65%, #D4AF37 88%, transparent 100%);
-      opacity: 0.78;
-      transition: opacity 0.24s ease;
+      height: 3.5px;
+      background: var(--t-bar);
+      background-size: 200% 100%;
+      opacity: 0.88;
+      transition: opacity 0.25s ease;
     }
 
-    /* Interactive Specular Gold Spotlight Glow */
+    /* Interactive Per-Tool Pointer Spotlight Glow */
     .tool-tile::after {
       content: '';
       position: absolute;
@@ -444,25 +603,38 @@
       pointer-events: none;
       opacity: 0;
       transition: opacity 0.28s ease;
-      background: radial-gradient(300px circle at var(--mx, 50%) var(--my, 20%), rgba(239, 191, 4, 0.14), transparent 65%);
+      background: radial-gradient(310px circle at var(--mx, 50%) var(--my, 20%), var(--t-glow), transparent 64%);
+    }
+
+    @keyframes barGlide {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 200% 50%; }
+    }
+
+    @keyframes iconBob {
+      0%, 100% { transform: translateY(0) scale(1.08) rotate(-2deg); }
+      50% { transform: translateY(-3px) scale(1.10) rotate(2deg); }
     }
 
     @media (hover: hover) {
       .tool-tile:hover {
-        transform: translateY(-4px);
+        transform: translateY(-6px);
         background: var(--bg-card-hover);
-        border-color: var(--border-strong);
-        box-shadow: 0 24px 48px -22px rgba(239, 191, 4, 0.30), var(--shadow-card);
+        border-color: var(--t-border);
+        box-shadow: 0 26px 52px -20px var(--t-glow), var(--shadow-card);
       }
-      .tool-tile:hover::before { opacity: 1; }
+      .tool-tile:hover::before {
+        opacity: 1;
+        animation: barGlide 2.2s linear infinite;
+      }
       .tool-tile:hover::after { opacity: 1; }
       .tool-tile:hover .tool-icon-box {
-        transform: scale(1.07);
-        box-shadow: 0 12px 26px -6px rgba(239, 191, 4, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.75);
+        animation: iconBob 1.8s ease-in-out infinite;
+        box-shadow: 0 14px 28px -6px var(--t-glow), inset 0 1px 0 rgba(255, 255, 255, 0.72);
       }
     }
 
-    /* Polished 24K Gold Icon Emblem */
+    /* Vibrant Per-Tool Icon Emblem */
     .tool-icon-box {
       width: 52px;
       height: 52px;
@@ -470,11 +642,11 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      background: linear-gradient(135deg, #FFF3B0 0%, #EFBF04 42%, #C99700 100%);
-      color: #050506;
-      border: 1px solid rgba(255, 243, 176, 0.65);
-      box-shadow: 0 10px 22px -8px rgba(239, 191, 4, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.75);
-      transition: transform 0.24s ease, box-shadow 0.24s ease;
+      background: var(--t-icon-bg);
+      color: var(--t-icon-fg);
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      box-shadow: 0 10px 24px -8px var(--t-glow), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+      transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.24s ease;
       flex-shrink: 0;
     }
 
@@ -486,12 +658,17 @@
       text-transform: uppercase;
       padding: 4px 9px;
       border-radius: 999px;
-      background: var(--bg-subtle);
-      color: var(--brand-gold-text);
-      border: 1px solid var(--border-strong);
+      background: var(--t-soft);
+      color: var(--t-text);
+      border: 1px solid var(--t-border);
     }
 
-    /* Filter Pills (Shining 24K Gold Active Pill with Jet Black Text) */
+    .tool-cta {
+      color: var(--t-text);
+      transition: transform 0.22s ease;
+    }
+
+    /* Filter Pills (Overall 24K Gold Active Theme Kept Intact!) */
     .filter-pill {
       padding: 7px 14px;
       border-radius: 999px;
@@ -522,8 +699,8 @@
       border: 1px solid var(--border-soft);
       border-radius: 22px;
       box-shadow: var(--shadow-card), var(--inner-glow);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
     }
 
     /* Brand Image Lock */
@@ -547,7 +724,7 @@
     .brand-img-live.is-loaded { opacity: 1; }
     .brand-img-live.is-loaded + .brand-img-fallback { opacity: 0; pointer-events: none; }
 
-    /* WCAG-Safe Auto-Flexible 0px Sponsor Slot */
+    /* WCAG-Safe Auto-Flexible 0px Sponsor Slot (Auto-Adjusts Space Only When Filled!) */
     .sponsor-slot {
       max-height: 0;
       opacity: 0;
@@ -559,7 +736,8 @@
       transition: opacity 0.28s ease;
     }
     .sponsor-slot.is-filled {
-      max-height: 420px;
+      max-height: none;
+      min-height: 90px;
       opacity: 1;
       margin-top: 2rem;
       padding: 1rem;
@@ -583,23 +761,37 @@
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
+    .is-crawler .tool-tile {
+      opacity: 1 !important;
+      transform: none !important;
+      animation: none !important;
+    }
+
     @media (prefers-reduced-motion: reduce) {
-      .gold-foil-gradient { animation: none !important; }
+      .gold-foil-gradient,
+      .tool-tile,
+      .tool-tile::before,
+      .tool-icon-box {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
     }
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
 
-  <!-- Top Reading Progress + Subtle Shining Gold Ambient Backdrop -->
+  <!-- Top Reading Progress + Subtle White-Shade & Gold Ambient Backdrop -->
   <div id="scrollProgress" aria-hidden="true"></div>
   <div class="luxe-grid" aria-hidden="true"></div>
   <div class="luxe-glow-top" aria-hidden="true"></div>
+  <div class="luxe-shade-bottom" aria-hidden="true"></div>
 
   <!-- =========================================================================
-       1. ULTRA-WIDE STICKY NAVBAR (Shining 24K Gold, White & Jet Black)
+       1. FULL-WIDTH STICKY NAVBAR (PC & Mobile Responsive)
        ========================================================================= -->
   <header class="glass-header sticky top-0 z-50 w-full">
-    <div class="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-10 h-16 flex items-center justify-between gap-4">
+    <div class="w-full max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12 h-16 flex items-center justify-between gap-4">
       <!-- Brand Lockup -->
       <a href="#top" data-scroll-target="top" class="flex items-center gap-2.5 shrink-0 group">
         <span
@@ -617,31 +809,31 @@
             onload="this.classList.add('is-loaded')"
             onerror="this.style.display='none'"
           />
-          <span class="brand-img-fallback font-display font-extrabold text-sm gold-foil-gradient">V</span>
+          <span class="brand-img-fallback font-display font-extrabold text-sm hero-spectrum">V</span>
         </span>
         <span class="leading-tight">
           <span class="font-display font-extrabold text-[18px] tracking-tight block" style="color: var(--text-primary);">
-            Velqur <span class="gold-foil-gradient">Tools</span>
+            Velqur <span class="hero-spectrum">Tools</span>
           </span>
         </span>
       </a>
 
-      <!-- Wide Desktop Quick-Launch Tool Shortcuts -->
-      <nav class="hidden xl:flex items-center gap-6 text-[13px] font-bold tracking-wide uppercase" style="color: var(--text-secondary);" aria-label="Quick Tool Links">
-        <a href="/compress-pdf-photo" class="hover:text-[#EFBF04] transition-colors">Compress PDF &amp; Photo</a>
-        <a href="/qr-studio" class="hover:text-[#EFBF04] transition-colors">UPI QR Studio</a>
-        <a href="/dev-utils" class="hover:text-[#EFBF04] transition-colors">Dev Workbench</a>
-        <a href="/ssh-tools" class="hover:text-[#EFBF04] transition-colors">SSH Center</a>
-        <a href="/ai-prompts" class="hover:text-[#EFBF04] transition-colors">AI Prompts</a>
-        <a href="/crypto-calculator" class="hover:text-[#EFBF04] transition-colors">Crypto &amp; SIP</a>
-        <a href="/speedcube" class="hover:text-[#EFBF04] transition-colors">3D Cube</a>
+      <!-- Wide Desktop Quick-Launch Tool Shortcuts (Color-Matched Hovers) -->
+      <nav class="hidden xl:flex items-center gap-6 text-[12.5px] font-bold tracking-wide uppercase" style="color: var(--text-secondary);" aria-label="Quick Tool Links">
+        <a href="/compress-pdf-photo" class="hover:text-[#FB7185] transition-colors">Compress PDF &amp; Photo</a>
+        <a href="/qr-studio" class="hover:text-[#34D399] transition-colors">UPI QR Studio</a>
+        <a href="/dev-utils" class="hover:text-[#818CF8] transition-colors">Dev Workbench</a>
+        <a href="/ssh-tools" class="hover:text-[#22D3EE] transition-colors">SSH Center</a>
+        <a href="/ai-prompts" class="hover:text-[#C084FC] transition-colors">AI Prompts</a>
+        <a href="/crypto-calculator" class="hover:text-[#FBBF24] transition-colors">Crypto &amp; SIP</a>
+        <a href="/speedcube" class="hover:text-[#FB923C] transition-colors">3D Cube</a>
       </nav>
 
       <!-- Right Controls -->
       <div class="flex items-center gap-2.5">
         <a
           href="https://velqur.in/"
-          class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border text-xs font-semibold transition hover:border-[#EFBF04]"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border text-xs font-semibold transition hover:border-indigo-400"
           style="background: var(--bg-card); border-color: var(--border-soft); color: var(--text-primary);"
         >
           <span>Velqur HQ</span>
@@ -650,7 +842,7 @@
 
         <a
           href="https://haalchaal.velqur.in/"
-          class="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-extrabold btn-gold-shine"
+          class="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-extrabold btn-emerald-cta"
         >
           <span>Haal Chaal App</span>
         </a>
@@ -659,8 +851,8 @@
           id="themeToggleBtn"
           type="button"
           aria-label="Toggle Light and Dark Theme"
-          class="w-10 h-10 rounded-xl border flex items-center justify-center cursor-pointer transition hover:border-[#EFBF04]"
-          style="background: var(--bg-card); border-color: var(--border-soft); color: var(--brand-gold);"
+          class="w-10 h-10 rounded-xl border flex items-center justify-center cursor-pointer transition hover:border-indigo-400"
+          style="background: var(--bg-card); border-color: var(--border-soft); color: var(--brand-accent-text);"
         >
           <span id="themeIcon" class="inline-flex items-center justify-center" aria-hidden="true"></span>
         </button>
@@ -682,15 +874,15 @@
 
     <!-- Mobile / Tablet Drawer -->
     <div id="mobileDrawer" class="mobile-drawer xl:hidden border-t" style="border-color: var(--border-soft); background: var(--bg-surface);">
-      <nav class="px-4 py-3 grid grid-cols-2 gap-2 text-xs font-semibold" aria-label="Mobile Tool Navigation">
-        <a href="/compress-pdf-photo" class="px-3 py-2.5 rounded-xl border" style="border-color: var(--border-soft); color: var(--text-primary);">Compress PDF &amp; Photo</a>
-        <a href="/qr-studio" class="px-3 py-2.5 rounded-xl border" style="border-color: var(--border-soft); color: var(--text-primary);">UPI QR Studio</a>
-        <a href="/dev-utils" class="px-3 py-2.5 rounded-xl border" style="border-color: var(--border-soft); color: var(--text-primary);">Dev Workbench</a>
-        <a href="/ssh-tools" class="px-3 py-2.5 rounded-xl border" style="border-color: var(--border-soft); color: var(--text-primary);">250+ SSH Center</a>
-        <a href="/ai-prompts" class="px-3 py-2.5 rounded-xl border" style="border-color: var(--border-soft); color: var(--text-primary);">AI Prompt Lab</a>
-        <a href="/crypto-calculator" class="px-3 py-2.5 rounded-xl border" style="border-color: var(--border-soft); color: var(--text-primary);">Crypto &amp; SIP</a>
-        <a href="/speedcube" class="px-3 py-2.5 rounded-xl border" style="border-color: var(--border-soft); color: var(--text-primary);">3D Cube Solver</a>
-        <a href="https://haalchaal.velqur.in/" class="px-3 py-2.5 rounded-xl text-center font-extrabold btn-gold-shine">Haal Chaal App ↗</a>
+      <nav class="px-4 py-3.5 grid grid-cols-2 gap-2 text-xs font-semibold" aria-label="Mobile Tool Navigation">
+        <a href="/compress-pdf-photo" class="px-3 py-2.5 rounded-xl border flex items-center gap-2" style="border-color: var(--border-soft); color: var(--text-primary);"><span class="w-2 h-2 rounded-full bg-rose-500 shrink-0"></span>Compress PDF/Photo</a>
+        <a href="/qr-studio" class="px-3 py-2.5 rounded-xl border flex items-center gap-2" style="border-color: var(--border-soft); color: var(--text-primary);"><span class="w-2 h-2 rounded-full bg-emerald-500 shrink-0"></span>UPI QR Studio</a>
+        <a href="/dev-utils" class="px-3 py-2.5 rounded-xl border flex items-center gap-2" style="border-color: var(--border-soft); color: var(--text-primary);"><span class="w-2 h-2 rounded-full bg-indigo-500 shrink-0"></span>Dev Workbench</a>
+        <a href="/ssh-tools" class="px-3 py-2.5 rounded-xl border flex items-center gap-2" style="border-color: var(--border-soft); color: var(--text-primary);"><span class="w-2 h-2 rounded-full bg-cyan-500 shrink-0"></span>250+ SSH Center</a>
+        <a href="/ai-prompts" class="px-3 py-2.5 rounded-xl border flex items-center gap-2" style="border-color: var(--border-soft); color: var(--text-primary);"><span class="w-2 h-2 rounded-full bg-purple-500 shrink-0"></span>AI Prompt Lab</a>
+        <a href="/crypto-calculator" class="px-3 py-2.5 rounded-xl border flex items-center gap-2" style="border-color: var(--border-soft); color: var(--text-primary);"><span class="w-2 h-2 rounded-full bg-amber-500 shrink-0"></span>Crypto &amp; SIP</a>
+        <a href="/speedcube" class="px-3 py-2.5 rounded-xl border flex items-center gap-2" style="border-color: var(--border-soft); color: var(--text-primary);"><span class="w-2 h-2 rounded-full bg-orange-500 shrink-0"></span>3D Cube Solver</a>
+        <a href="https://haalchaal.velqur.in/" class="px-3 py-2.5 rounded-xl text-center font-extrabold btn-emerald-cta">Haal Chaal App ↗</a>
       </nav>
     </div>
   </header>
@@ -698,22 +890,21 @@
   <main id="top" class="flex-1 w-full">
 
     <!-- =========================================================================
-         2. COMPACT HERO HEADER + WIDE SEARCH & FILTER BAR (Minimal Top Text!)
+         2. COMPACT FULL-WIDTH HERO + SINGLE-ROW FILTER & SEARCH BAR
          ========================================================================= -->
-    <section class="pt-7 pb-5 sm:pt-9 sm:pb-6 px-4 sm:px-6 lg:px-10">
-      <div class="max-w-[1560px] mx-auto">
-        <div class="text-center max-w-4xl mx-auto mb-5">
-          <h1 class="font-display font-extrabold text-2xl sm:text-4xl lg:text-[2.65rem] tracking-tight leading-[1.12]">
-            Every Free Tool You Need, <span class="gold-foil-gradient">100% Private &amp; Instant</span>
+    <section class="pt-7 pb-5 sm:pt-9 sm:pb-6 px-4 sm:px-6 lg:px-10 xl:px-12">
+      <div class="w-full max-w-[1720px] mx-auto">
+        <div class="text-center max-w-5xl mx-auto mb-6">
+          <h1 class="font-display font-extrabold text-2xl sm:text-4xl lg:text-[2.65rem] tracking-tight leading-[1.14] text-balance">
+            Every Free Tool You Need — <span class="hero-spectrum">100% Private &amp; Instant</span>
           </h1>
-          <p class="mt-2 text-xs sm:text-[15px] leading-relaxed" style="color: var(--text-secondary);">
+          <p class="mt-2 text-xs sm:text-[15px] leading-relaxed max-w-3xl mx-auto" style="color: var(--text-secondary);">
             Zero signups, zero uploads, zero watermarks — run PDF, Photo, UPI QR, Dev, SSH, AI &amp; Finance tools directly in your browser.
           </p>
         </div>
 
-        <!-- Compact Single-Row Filter & Search Controls on Wide PC Screens -->
+        <!-- Single-Row Category Pills & Search Input on Desktop, Smooth Scroll on Mobile -->
         <div class="flex flex-col lg:flex-row items-center justify-between gap-3">
-          <!-- Category Filter Pills -->
           <div id="filterBar" class="w-full lg:w-auto flex items-center lg:justify-start justify-start sm:justify-center gap-2 overflow-x-auto no-scrollbar py-0.5" role="tablist" aria-label="Filter Velqur tools by category">
             <button type="button" class="filter-pill active" data-cat="all">All Tools (<span id="allCatCount">7</span>)</button>
             <button type="button" class="filter-pill" data-cat="utility">PDF, Photo &amp; QR</button>
@@ -723,19 +914,19 @@
             <button type="button" class="filter-pill" data-cat="puzzle">3D &amp; Puzzles</button>
           </div>
 
-          <!-- Compact Search Input (`/` shortcut) -->
+          <!-- Instant Search Box (`/` keyboard shortcut) -->
           <div class="relative w-full lg:w-80 xl:w-96 shrink-0">
-            <svg class="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--brand-gold-text);" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <svg class="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--brand-accent-text);" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
             <input
               id="hubSearch"
               type="text"
               placeholder="Search tools... (PDF, Photo, UPI, JWT, SSH)"
-              class="w-full pl-10 pr-16 py-2.5 rounded-xl border text-xs sm:text-sm focus:outline-none transition focus:border-[#EFBF04]"
+              class="w-full pl-10 pr-16 py-2.5 rounded-xl border text-xs sm:text-sm focus:outline-none transition focus:border-indigo-400"
               style="background: var(--bg-surface); border-color: var(--border-soft); color: var(--text-primary);"
             />
             <div class="absolute right-2.5 top-1/2 -translate-y-1/2 flex items-center gap-1">
-              <button id="clearSearchBtn" type="button" class="hidden p-1 cursor-pointer text-xs font-bold" style="color: var(--brand-gold-text);" aria-label="Clear search">✕</button>
-              <kbd class="hidden sm:inline-block px-1.5 py-0.5 text-[10px] font-mono font-bold rounded border" style="background: var(--bg-subtle); border-color: var(--border-strong); color: var(--brand-gold-text);">/</kbd>
+              <button id="clearSearchBtn" type="button" class="hidden p-1 cursor-pointer text-xs font-bold" style="color: var(--brand-accent-text);" aria-label="Clear search">✕</button>
+              <kbd class="hidden sm:inline-block px-1.5 py-0.5 text-[10px] font-mono font-bold rounded border" style="background: var(--bg-subtle); border-color: var(--border-strong); color: var(--brand-accent-text);">/</kbd>
             </div>
           </div>
         </div>
@@ -743,17 +934,19 @@
     </section>
 
     <!-- =========================================================================
-         3. ULTRA-WIDE 4-COLUMN TOOLS GRID (Pure Gold, White & Black Luxury)
+         3. ULTRA-WIDE 4-COLUMN TOOLS GRID (Gold Site Theme + Vibrant Per-Tool Colors)
          ========================================================================= -->
     <section id="tools-catalog" class="pb-14 sm:pb-20 px-4 sm:px-6 lg:px-10">
       <div class="max-w-[1560px] mx-auto">
         <div id="toolsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5">
 
-          <!-- TOOL 1: COMPRESS PDF, PHOTO & IMAGE -->
+          <!-- TOOL 1: COMPRESS PDF, PHOTO & IMAGE (Coral Rose) -->
           <a
             href="/compress-pdf-photo"
             class="tool-tile group"
             data-tool-id="compress-pdf-photo"
+            data-tool-theme="coral"
+            style="--card-i: 0;"
             data-cat="utility"
             data-keywords="compress pdf compress photo compress image kb mb pixels jpg png webp ssc upsc up police uppsc pan signature resizer reduce file size"
           >
@@ -776,15 +969,17 @@
             </div>
             <div class="relative z-10 mt-5 pt-3 border-t flex items-center justify-between font-mono text-[11px]" style="border-color: var(--border-soft);">
               <span style="color: var(--text-muted);" data-field="slug">/compress-pdf-photo</span>
-              <span class="font-bold group-hover:translate-x-1 transition-transform" style="color: var(--brand-gold-text);">Open Tool →</span>
+              <span class="tool-cta font-bold group-hover:translate-x-1">Open Tool →</span>
             </div>
           </a>
 
-          <!-- TOOL 2: UPI & BRANDED QR STUDIO -->
+          <!-- TOOL 2: UPI & BRANDED QR STUDIO (Electric Cyan) -->
           <a
             href="/qr-studio"
             class="tool-tile group"
             data-tool-id="qr-studio"
+            data-tool-theme="cyan"
+            style="--card-i: 1;"
             data-cat="utility"
             data-keywords="upi qr code generator payment gpay phonepe paytm bhim shop logo wifi whatsapp vcard link png svg standee branded"
           >
@@ -804,15 +999,17 @@
             </div>
             <div class="relative z-10 mt-5 pt-3 border-t flex items-center justify-between font-mono text-[11px]" style="border-color: var(--border-soft);">
               <span style="color: var(--text-muted);" data-field="slug">/qr-studio</span>
-              <span class="font-bold group-hover:translate-x-1 transition-transform" style="color: var(--brand-gold-text);">Open Tool →</span>
+              <span class="tool-cta font-bold group-hover:translate-x-1">Open Tool →</span>
             </div>
           </a>
 
-          <!-- TOOL 3: DEV & SECURITY WORKBENCH -->
+          <!-- TOOL 3: DEV & SECURITY WORKBENCH (Royal Indigo) -->
           <a
             href="/dev-utils"
             class="tool-tile group"
             data-tool-id="dev-utils"
+            data-tool-theme="indigo"
+            style="--card-i: 2;"
             data-cat="dev utility"
             data-keywords="password generator csprng uuid api key passphrase json formatter validator jwt decoder offline base64 sha256 sha512 epoch timestamp regex tester word counter"
           >
@@ -832,15 +1029,17 @@
             </div>
             <div class="relative z-10 mt-5 pt-3 border-t flex items-center justify-between font-mono text-[11px]" style="border-color: var(--border-soft);">
               <span style="color: var(--text-muted);" data-field="slug">/dev-utils</span>
-              <span class="font-bold group-hover:translate-x-1 transition-transform" style="color: var(--brand-gold-text);">Open Tool →</span>
+              <span class="tool-cta font-bold group-hover:translate-x-1">Open Tool →</span>
             </div>
           </a>
 
-          <!-- TOOL 4: TERMINAL & SSH COMMAND CENTER -->
+          <!-- TOOL 4: TERMINAL & SSH COMMAND CENTER (Vibrant Emerald) -->
           <a
             href="/ssh-tools"
             class="tool-tile group"
             data-tool-id="ssh-tools"
+            data-tool-theme="emerald"
+            style="--card-i: 3;"
             data-cat="dev"
             data-keywords="ssh terminal linux commands docker git kubernetes kubectl pm2 nginx ssl chmod calculator mysql postgres mongodb redis systemd ufw firewall cheat sheet"
           >
@@ -860,15 +1059,17 @@
             </div>
             <div class="relative z-10 mt-5 pt-3 border-t flex items-center justify-between font-mono text-[11px]" style="border-color: var(--border-soft);">
               <span style="color: var(--text-muted);" data-field="slug">/ssh-tools</span>
-              <span class="font-bold group-hover:translate-x-1 transition-transform" style="color: var(--brand-gold-text);">Open Tool →</span>
+              <span class="tool-cta font-bold group-hover:translate-x-1">Open Tool →</span>
             </div>
           </a>
 
-          <!-- TOOL 5: AI PROMPT DISPENSER & LAB -->
+          <!-- TOOL 5: AI PROMPT DISPENSER & LAB (Luminous Fuchsia) -->
           <a
             href="/ai-prompts"
             class="tool-tile group"
             data-tool-id="ai-prompts"
+            data-tool-theme="fuchsia"
+            style="--card-i: 4;"
             data-cat="ai"
             data-keywords="ai prompt generator xml markdown davinci midjourney fliki reels script canva pro chatgpt gemini claude code architect seo youtube negative prompt"
           >
@@ -888,15 +1089,17 @@
             </div>
             <div class="relative z-10 mt-5 pt-3 border-t flex items-center justify-between font-mono text-[11px]" style="border-color: var(--border-soft);">
               <span style="color: var(--text-muted);" data-field="slug">/ai-prompts</span>
-              <span class="font-bold group-hover:translate-x-1 transition-transform" style="color: var(--brand-gold-text);">Open Tool →</span>
+              <span class="tool-cta font-bold group-hover:translate-x-1">Open Tool →</span>
             </div>
           </a>
 
-          <!-- TOOL 6: CRYPTO FUTURES & INDIAN SIP / SWP -->
+          <!-- TOOL 6: CRYPTO FUTURES & INDIAN SIP / SWP (Rich Solar Amber) -->
           <a
             href="/crypto-calculator"
             class="tool-tile group"
             data-tool-id="crypto-calculator"
+            data-tool-theme="amber"
+            style="--card-i: 5;"
             data-cat="finance"
             data-keywords="crypto bitcoin btc binance futures leverage pnl liquidation breakeven risk reward indian sip step up swp mutual fund lumpsum inr roi ltcg vda"
           >
@@ -919,15 +1122,17 @@
             </div>
             <div class="relative z-10 mt-5 pt-3 border-t flex items-center justify-between font-mono text-[11px]" style="border-color: var(--border-soft);">
               <span style="color: var(--text-muted);" data-field="slug">/crypto-calculator</span>
-              <span class="font-bold group-hover:translate-x-1 transition-transform" style="color: var(--brand-gold-text);">Open Tool →</span>
+              <span class="tool-cta font-bold group-hover:translate-x-1">Open Tool →</span>
             </div>
           </a>
 
-          <!-- TOOL 7: 3D RUBIK'S CUBE CAMERA SOLVER -->
+          <!-- TOOL 7: 3D RUBIK'S CUBE CAMERA SOLVER (Cobalt Sapphire Blue) -->
           <a
             href="/speedcube"
             class="tool-tile group"
             data-tool-id="speedcube"
+            data-tool-theme="blue"
+            style="--card-i: 6;"
             data-cat="puzzle"
             data-keywords="rubik cube rubic qube rubix cube 3d solver camera scanner kociemba cfop f2l oll pll speedcube timer ao5 scramble"
           >
@@ -947,7 +1152,7 @@
             </div>
             <div class="relative z-10 mt-5 pt-3 border-t flex items-center justify-between font-mono text-[11px]" style="border-color: var(--border-soft);">
               <span style="color: var(--text-muted);" data-field="slug">/speedcube</span>
-              <span class="font-bold group-hover:translate-x-1 transition-transform" style="color: var(--brand-gold-text);">Open Tool →</span>
+              <span class="tool-cta font-bold group-hover:translate-x-1">Open Tool →</span>
             </div>
           </a>
 
@@ -956,13 +1161,15 @@
             href="https://haalchaal.velqur.in/"
             class="tool-tile group"
             data-tool-id="haalchaal-featured"
+            data-tool-theme="haalchaal"
+            style="--card-i: 7;"
             data-cat="all"
             data-is-ecosystem="true"
             data-keywords="haal chaal android app messaging voice video call status apk download velqur"
           >
             <div class="relative z-10">
               <div class="flex items-start justify-between gap-3 mb-4">
-                <span class="brand-img-shell w-[52px] h-[52px] rounded-[15px] border flex items-center justify-center shadow-md" style="width:52px;height:52px;background: var(--bg-surface); border-color: var(--border-strong);">
+                <span class="brand-img-shell w-[52px] h-[52px] rounded-[15px] border flex items-center justify-center shadow-md" style="width:52px;height:52px;background: var(--bg-surface); border-color: var(--t-border);">
                   <img
                     src="icon.png"
                     width="52"
@@ -987,7 +1194,7 @@
             </div>
             <div class="relative z-10 mt-5 pt-3 border-t flex items-center justify-between font-mono text-[11px]" style="border-color: var(--border-soft);">
               <span style="color: var(--text-muted);">haalchaal.velqur.in</span>
-              <span class="font-bold gold-foil-gradient group-hover:translate-x-1 transition-transform">Download ↗</span>
+              <span class="tool-cta font-bold group-hover:translate-x-1">Download ↗</span>
             </div>
           </a>
 
@@ -997,13 +1204,36 @@
         <div id="emptyState" class="hidden glass-panel p-10 text-center mt-6">
           <h3 class="font-display font-bold text-lg mb-1">No matching tools found</h3>
           <p class="text-xs sm:text-sm mb-4" style="color: var(--text-secondary);">Try searching for "Compress PDF", "Photo KB", "UPI QR", "JWT", "SSH", "AI", "SIP", or "Cube".</p>
-          <button type="button" id="resetFiltersBtn" class="px-5 py-2.5 rounded-xl text-xs font-extrabold cursor-pointer btn-gold-shine">Show All Tools</button>
+          <button type="button" id="resetFiltersBtn" class="px-5 py-2.5 rounded-xl text-xs font-extrabold cursor-pointer btn-emerald-cta">Show All Tools</button>
         </div>
 
         <!-- Subtle Live Sync Confirmation Strip -->
         <div class="mt-5 flex flex-wrap items-center justify-between gap-2 px-1 font-mono text-[11px]" style="color: var(--text-muted);">
-          <span id="registrySyncStatus">● Live Registry Sync Ready (<code style="color: var(--brand-gold-text);">tools-registry.json</code>)</span>
+          <span id="registrySyncStatus" class="inline-flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            Live Registry Sync Ready (<code style="color: var(--brand-accent-text);">tools-registry.json</code>)
+          </span>
           <span>100% Client-Side Execution · Zero File Uploads · Free Forever</span>
+        </div>
+
+        <!-- AUTO-ADJUSTING SPONSOR SLOT #1 (0px when unfilled, auto-fits any responsive ad size) -->
+        <div
+          id="toolsSponsorTop"
+          data-sponsor-slot
+          class="sponsor-slot glass-panel text-center flex flex-col items-center justify-center w-full"
+          role="region"
+          aria-label="Sponsored Advertisement"
+          inert
+        >
+          <span class="font-mono text-[10px] tracking-widest uppercase mb-2" style="color: var(--text-muted);">Sponsored</span>
+          <ins
+            class="adsbygoogle w-full"
+            style="display:block"
+            data-ad-client="ca-pub-6277909939753506"
+            data-ad-slot="auto"
+            data-ad-format="auto"
+            data-full-width-responsive="true"
+          ></ins>
         </div>
       </div>
     </section>
@@ -1011,11 +1241,11 @@
     <!-- =========================================================================
          4. BOTTOM DETAILED CONTENT (Specs Table, Architecture Guide & FAQ)
          ========================================================================= -->
-    <section id="comparison" class="py-14 px-4 sm:px-6 lg:px-10 border-t" style="border-color: var(--border-soft);">
-      <div class="max-w-[1560px] mx-auto">
+    <section id="comparison" class="py-14 px-4 sm:px-6 lg:px-10 xl:px-12 border-t" style="border-color: var(--border-soft);">
+      <div class="w-full max-w-[1720px] mx-auto">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
           <div>
-            <span class="font-mono text-[11px] font-bold uppercase tracking-[0.2em]" style="color: var(--brand-gold-text);">01 // Technical Specifications</span>
+            <span class="font-mono text-[11px] font-bold uppercase tracking-[0.2em]" style="color: var(--brand-accent-text);">01 // Technical Specifications</span>
             <h2 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight mt-1">
               Every Velqur Tool at a Glance
             </h2>
@@ -1039,52 +1269,52 @@
               </thead>
               <tbody id="comparisonTableBody" class="divide-y" style="border-color: var(--border-soft); color: var(--text-secondary);">
                 <tr data-row-id="compress-pdf-photo">
-                  <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="/compress-pdf-photo" class="hover:text-[#EFBF04]">Compress PDF &amp; Photo</a></td>
+                  <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="/compress-pdf-photo" class="hover:text-[#FB7185] transition-colors">Compress PDF &amp; Photo</a></td>
                   <td class="px-5 py-3.5">Exact KB/MB &amp; pixel compression + SSC/UPSC/UP exam presets</td>
                   <td class="px-5 py-3.5 font-mono text-xs">Canvas 2D + pdf-lib + PDF.js + UPNG</td>
-                  <td class="px-5 py-3.5 font-mono text-xs font-semibold" style="color: var(--brand-gold-text);">Zero (100% Local)</td>
+                  <td class="px-5 py-3.5 font-mono text-xs font-semibold text-emerald-500">Zero (100% Local)</td>
                   <td class="px-5 py-3.5">Auto-Download JPG, PNG, WebP, PDF</td>
                 </tr>
                 <tr data-row-id="qr-studio">
-                  <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="/qr-studio" class="hover:text-[#EFBF04]">UPI &amp; Branded QR Studio</a></td>
+                  <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="/qr-studio" class="hover:text-[#34D399] transition-colors">UPI &amp; Branded QR Studio</a></td>
                   <td class="px-5 py-3.5">NPCI UPI QRs, custom shop logo upload, Wi-Fi &amp; vCard</td>
                   <td class="px-5 py-3.5 font-mono text-xs">Canvas 2D + Vector SVG</td>
-                  <td class="px-5 py-3.5 font-mono text-xs font-semibold" style="color: var(--brand-gold-text);">Zero (100% Local)</td>
+                  <td class="px-5 py-3.5 font-mono text-xs font-semibold text-emerald-500">Zero (100% Local)</td>
                   <td class="px-5 py-3.5">1200px PNG, Vector SVG, Shop Standee</td>
                 </tr>
                 <tr data-row-id="dev-utils">
-                  <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="/dev-utils" class="hover:text-[#EFBF04]">Dev &amp; Security Workbench</a></td>
+                  <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="/dev-utils" class="hover:text-[#818CF8] transition-colors">Dev &amp; Security Workbench</a></td>
                   <td class="px-5 py-3.5">CSPRNG keys/UUID, JSON, JWT, SHA-256, Epoch &amp; Regex</td>
                   <td class="px-5 py-3.5 font-mono text-xs">Web Crypto (SubtleCrypto)</td>
-                  <td class="px-5 py-3.5 font-mono text-xs font-semibold" style="color: var(--brand-gold-text);">Zero (100% Local)</td>
+                  <td class="px-5 py-3.5 font-mono text-xs font-semibold text-emerald-500">Zero (100% Local)</td>
                   <td class="px-5 py-3.5">1-Click Copy &amp; `.json` Download</td>
                 </tr>
                 <tr data-row-id="ssh-tools">
-                  <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="/ssh-tools" class="hover:text-[#EFBF04]">Terminal &amp; SSH Center</a></td>
+                  <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="/ssh-tools" class="hover:text-[#22D3EE] transition-colors">Terminal &amp; SSH Center</a></td>
                   <td class="px-5 py-3.5">250+ Linux, Docker, K8s, PM2 &amp; Nginx + Live Builders</td>
                   <td class="px-5 py-3.5 font-mono text-xs">Local Search + Star Storage</td>
-                  <td class="px-5 py-3.5 font-mono text-xs font-semibold" style="color: var(--brand-gold-text);">Zero (Local Bookmarks)</td>
+                  <td class="px-5 py-3.5 font-mono text-xs font-semibold text-emerald-500">Zero (Local Bookmarks)</td>
                   <td class="px-5 py-3.5">SSH/Chmod Builder + `.sh` Export</td>
                 </tr>
                 <tr data-row-id="ai-prompts">
-                  <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="/ai-prompts" class="hover:text-[#EFBF04]">AI Prompt Dispenser &amp; Lab</a></td>
+                  <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="/ai-prompts" class="hover:text-[#C084FC] transition-colors">AI Prompt Dispenser &amp; Lab</a></td>
                   <td class="px-5 py-3.5">6 engines (Midjourney, Fliki, Canva, GPT, Code, SEO)</td>
                   <td class="px-5 py-3.5 font-mono text-xs">Template Engine + Quality Scorer</td>
-                  <td class="px-5 py-3.5 font-mono text-xs font-semibold" style="color: var(--brand-gold-text);">Zero (Local Favorites)</td>
+                  <td class="px-5 py-3.5 font-mono text-xs font-semibold text-emerald-500">Zero (Local Favorites)</td>
                   <td class="px-5 py-3.5">Prose / Markdown / XML &amp; `.txt`</td>
                 </tr>
                 <tr data-row-id="crypto-calculator">
-                  <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="/crypto-calculator" class="hover:text-[#EFBF04]">Crypto Futures &amp; SIP / SWP</a></td>
+                  <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="/crypto-calculator" class="hover:text-[#FBBF24] transition-colors">Crypto Futures &amp; SIP / SWP</a></td>
                   <td class="px-5 py-3.5">Futures PnL/Breakeven/Liq + Step-Up SIP &amp; SWP</td>
                   <td class="px-5 py-3.5 font-mono text-xs">Public Binance 24h + SVG Chart</td>
-                  <td class="px-5 py-3.5 font-mono text-xs font-semibold" style="color: var(--brand-gold-text);">Zero (Inputs Stay Local)</td>
+                  <td class="px-5 py-3.5 font-mono text-xs font-semibold text-emerald-500">Zero (Inputs Stay Local)</td>
                   <td class="px-5 py-3.5">Trade Plan, Donut &amp; `.csv` Export</td>
                 </tr>
                 <tr data-row-id="speedcube">
-                  <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="/speedcube" class="hover:text-[#EFBF04]">3D Rubik's Cube Solver</a></td>
+                  <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="/speedcube" class="hover:text-[#FB923C] transition-colors">3D Rubik's Cube Solver</a></td>
                   <td class="px-5 py-3.5">Camera 3×3 scanning, 3D solving, CFOP &amp; Ao5 Timer</td>
                   <td class="px-5 py-3.5 font-mono text-xs">Three.js WebGL + Web Worker</td>
-                  <td class="px-5 py-3.5 font-mono text-xs font-semibold" style="color: var(--brand-gold-text);">Zero (Frames Stay Local)</td>
+                  <td class="px-5 py-3.5 font-mono text-xs font-semibold text-emerald-500">Zero (Frames Stay Local)</td>
                   <td class="px-5 py-3.5">Animated ~20-Move Playback</td>
                 </tr>
               </tbody>
@@ -1095,12 +1325,12 @@
     </section>
 
     <!-- Bottom Architecture Guide + FAQ Side-by-Side on Wide PC Screens -->
-    <section id="deep-guide" class="py-14 px-4 sm:px-6 lg:px-10 border-t" style="border-color: var(--border-soft);">
-      <div class="max-w-[1560px] mx-auto grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+    <section id="deep-guide" class="py-14 px-4 sm:px-6 lg:px-10 xl:px-12 border-t" style="border-color: var(--border-soft);">
+      <div class="w-full max-w-[1720px] mx-auto grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
 
         <!-- Left: Concise Privacy-First Editorial Guide (SEO Authority) -->
         <article class="xl:col-span-6 glass-panel p-6 sm:p-8 space-y-4">
-          <div class="font-mono text-[11px] font-bold uppercase tracking-[0.2em]" style="color: var(--brand-gold-text);">
+          <div class="font-mono text-[11px] font-bold uppercase tracking-[0.2em]" style="color: var(--brand-accent-text);">
             02 // Zero-Server Architecture
           </div>
           <h2 class="font-display font-extrabold text-xl sm:text-2xl tracking-tight leading-snug">
@@ -1111,7 +1341,7 @@
               Most online PDF compressors, image resizers, and developer sites upload your Aadhaar/PAN scans, exam photos, staging JWT tokens, or UPI merchant IDs to third-party servers — slowing down your workflow and risking privacy leaks.
             </p>
             <p>
-              Built independently in India by <strong style="color: var(--text-primary);">Velqur (<a href="https://velqur.in/" class="underline">velqur.in</a>)</strong>, founded by <strong style="color: var(--text-primary);">Ankit Shrivastav</strong> in Unchahar, Raebareli (Uttar Pradesh), <strong style="color: var(--text-primary);">Velqur Tools Hub</strong> executes 100% locally inside your browser using native Web APIs — HTML5 Canvas, Web Crypto (`SubtleCrypto`), `pdf-lib`, `PDF.js`, `UPNG.js`, WebGL, and Web Workers.
+              Built independently in India by <strong style="color: var(--text-primary);">Velqur (<a href="https://velqur.in/" class="underline" style="color: var(--brand-accent-text);">velqur.in</a>)</strong>, founded by <strong style="color: var(--text-primary);">Ankit Shrivastav</strong> in Unchahar, Raebareli (Uttar Pradesh), <strong style="color: var(--text-primary);">Velqur Tools Hub</strong> executes 100% locally inside your browser using native Web APIs — HTML5 Canvas, Web Crypto (`SubtleCrypto`), `pdf-lib`, `PDF.js`, `UPNG.js`, WebGL, and Web Workers.
             </p>
             <p>
               Whether you are compressing a 5 MB passport photo to 45 KB for SSC/UPSC/UP Police forms, shrinking a marksheet PDF under 200 KB, printing a branded UPI QR standee for your shop, or inspecting production JSON &amp; SSH commands, every result completes in milliseconds with zero logins and zero watermarks.
@@ -1122,7 +1352,7 @@
         <!-- Right: Compact FAQ Accordion (1:1 Synced with JSON-LD FAQPage) -->
         <div id="faq" class="xl:col-span-6 space-y-2.5">
           <div class="mb-3 px-1">
-            <span class="font-mono text-[11px] font-bold uppercase tracking-[0.2em]" style="color: var(--brand-gold-text);">03 // Frequently Asked Questions</span>
+            <span class="font-mono text-[11px] font-bold uppercase tracking-[0.2em]" style="color: var(--brand-accent-text);">03 // Frequently Asked Questions</span>
             <h2 class="font-display font-extrabold text-xl sm:text-2xl tracking-tight mt-1">
               Velqur Tools — Help &amp; Answers
             </h2>
@@ -1131,17 +1361,17 @@
           <details class="glass-panel p-4 sm:p-5 group" open>
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-bold text-sm sm:text-[15px]">
               <span>Are Velqur web tools completely free with zero registration?</span>
-              <svg class="w-4 h-4 faq-chevron shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--brand-gold);" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              <svg class="w-4 h-4 faq-chevron shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--brand-accent-text);" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </summary>
             <p class="mt-2.5 pt-2.5 border-t text-xs sm:text-sm leading-relaxed" style="border-color: var(--border-soft); color: var(--text-secondary);">
-              Yes. Every tool on <code class="font-mono text-xs" style="color: var(--brand-gold-text);">tools.velqur.in</code> is 100% free with zero signups, zero subscriptions, and zero watermarks on PDFs, photos, UPI QRs, or SVGs.
+              Yes. Every tool on <code class="font-mono text-xs" style="color: var(--brand-accent-text);">tools.velqur.in</code> is 100% free with zero signups, zero subscriptions, and zero watermarks on PDFs, photos, UPI QRs, or SVGs.
             </p>
           </details>
 
           <details class="glass-panel p-4 sm:p-5 group">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-bold text-sm sm:text-[15px]">
               <span>Do my PDFs, photos, passwords, or UPI IDs get uploaded anywhere?</span>
-              <svg class="w-4 h-4 faq-chevron shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--brand-gold);" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              <svg class="w-4 h-4 faq-chevron shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--brand-accent-text);" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </summary>
             <p class="mt-2.5 pt-2.5 border-t text-xs sm:text-sm leading-relaxed" style="border-color: var(--border-soft); color: var(--text-secondary);">
               Never. All processing runs strictly inside your own browser memory so sensitive documents, photos, JWTs, and UPI IDs never touch any remote server.
@@ -1151,17 +1381,17 @@
           <details class="glass-panel p-4 sm:p-5 group">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-bold text-sm sm:text-[15px]">
               <span>Can I compress photos &amp; PDFs for SSC, UPSC, UP Police &amp; PAN forms?</span>
-              <svg class="w-4 h-4 faq-chevron shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--brand-gold);" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              <svg class="w-4 h-4 faq-chevron shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--brand-accent-text);" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </summary>
             <p class="mt-2.5 pt-2.5 border-t text-xs sm:text-sm leading-relaxed" style="border-color: var(--border-soft); color: var(--text-secondary);">
-              Yes. Open <a href="/compress-pdf-photo" class="underline font-semibold" style="color: var(--brand-gold-text);">Compress PDF &amp; Photo</a> to auto-detect images or PDFs, apply 1-click SSC/UPSC/UP/IBPS/PAN presets, and auto-download crisp files in exact KB/MB.
+              Yes. Open <a href="/compress-pdf-photo" class="underline font-semibold" style="color: var(--brand-accent-text);">Compress PDF &amp; Photo</a> to auto-detect images or PDFs, apply 1-click SSC/UPSC/UP/IBPS/PAN presets, and auto-download crisp files in exact KB/MB.
             </p>
           </details>
 
           <details class="glass-panel p-4 sm:p-5 group">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-bold text-sm sm:text-[15px]">
               <span>Do UPI QR codes work with GPay, PhonePe, Paytm, and BHIM?</span>
-              <svg class="w-4 h-4 faq-chevron shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--brand-gold);" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              <svg class="w-4 h-4 faq-chevron shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--brand-accent-text);" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </summary>
             <p class="mt-2.5 pt-2.5 border-t text-xs sm:text-sm leading-relaxed" style="border-color: var(--border-soft); color: var(--text-secondary);">
               Yes. Velqur QR Studio uses official NPCI <code class="font-mono text-xs">upi://pay</code> links with INR currency — universally scannable across GPay, PhonePe, Paytm, Amazon Pay, BHIM, and Indian bank apps.
@@ -1171,20 +1401,21 @@
           <details class="glass-panel p-4 sm:p-5 group">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-bold text-sm sm:text-[15px]">
               <span>Do updates in tools-registry.json sync automatically here?</span>
-              <svg class="w-4 h-4 faq-chevron shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--brand-gold);" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              <svg class="w-4 h-4 faq-chevron shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--brand-accent-text);" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </summary>
             <p class="mt-2.5 pt-2.5 border-t text-xs sm:text-sm leading-relaxed" style="border-color: var(--border-soft); color: var(--text-secondary);">
-              Yes. This hub fetches <code class="font-mono text-xs" style="color: var(--brand-gold-text);">tools-registry.json</code> with live cache-bypass (`no-store`), automatically updating existing tool cards and adding brand-new tools cleanly.
+              Yes. This hub fetches <code class="font-mono text-xs" style="color: var(--brand-accent-text);">tools-registry.json</code> with live cache-bypass (`no-store`), automatically updating existing tool cards and adding brand-new tools cleanly.
             </p>
           </details>
         </div>
       </div>
 
-      <!-- WCAG-Safe Auto-Flexible 0px Sponsor Slot (`inert` prevents aria-hidden-focus violation) -->
-      <div class="max-w-[1560px] mx-auto">
+      <!-- AUTO-ADJUSTING SPONSOR SLOT #2 (0px when unfilled, auto-fits any responsive ad size) -->
+      <div class="w-full max-w-[1720px] mx-auto">
         <div
-          id="toolsSponsorSlot"
-          class="sponsor-slot glass-panel text-center flex flex-col items-center justify-center"
+          id="toolsSponsorBottom"
+          data-sponsor-slot
+          class="sponsor-slot glass-panel text-center flex flex-col items-center justify-center w-full"
           role="region"
           aria-label="Sponsored Advertisement"
           inert
@@ -1204,18 +1435,18 @@
   </main>
 
   <!-- =========================================================================
-       5. FULL-WIDTH EXECUTIVE FOOTER
+       5. COMPLETE FULL-WIDTH EXECUTIVE FOOTER
        ========================================================================= -->
-  <footer class="border-t mt-auto" style="border-color: var(--border-soft); background: var(--bg-nav);">
-    <div class="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-10 py-10">
+  <footer class="border-t mt-auto w-full" style="border-color: var(--border-soft); background: var(--bg-nav);">
+    <div class="w-full max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12 py-10">
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 pb-8 border-b" style="border-color: var(--border-soft);">
         <div class="lg:col-span-4 space-y-3">
           <a href="#top" data-scroll-target="top" class="inline-flex items-center gap-2.5">
             <span class="brand-img-shell w-9 h-9 rounded-xl border flex items-center justify-center" style="width:36px;height:36px;background: var(--bg-subtle); border-color: var(--border-strong);">
               <img src="logo.png" width="36" height="36" alt="Velqur Logo" loading="lazy" decoding="async" class="brand-img-live w-full h-full object-contain p-1" onload="this.classList.add('is-loaded')" onerror="this.style.display='none'" />
-              <span class="brand-img-fallback font-display font-extrabold text-sm gold-foil-gradient">V</span>
+              <span class="brand-img-fallback font-display font-extrabold text-sm hero-spectrum">V</span>
             </span>
-            <span class="font-display font-extrabold text-lg tracking-tight">Velqur <span class="gold-foil-gradient">Tools</span></span>
+            <span class="font-display font-extrabold text-lg tracking-tight">Velqur <span class="hero-spectrum">Tools</span></span>
           </a>
           <p class="text-xs sm:text-sm leading-relaxed max-w-xs" style="color: var(--text-secondary);">
             100% client-side browser utilities engineered in India by <strong style="color: var(--text-primary);">Velqur</strong> — founded by Ankit Shrivastav.
@@ -1223,16 +1454,17 @@
         </div>
 
         <div class="lg:col-span-2">
-          <h3 class="font-mono text-[11px] font-bold uppercase tracking-wider mb-3" style="color: var(--brand-gold-text);">Ecosystem</h3>
+          <h3 class="font-mono text-[11px] font-bold uppercase tracking-wider mb-3" style="color: var(--brand-accent-text);">Ecosystem</h3>
           <ul class="space-y-2 text-xs sm:text-sm" style="color: var(--text-secondary);">
             <li><a href="https://velqur.in/" class="hover:opacity-100 opacity-85 transition">Velqur HQ</a></li>
             <li><a href="https://haalchaal.velqur.in/" class="hover:opacity-100 opacity-85 transition">Haal Chaal App</a></li>
             <li><a href="https://github.com/Velqur" target="_blank" rel="noopener noreferrer" class="hover:opacity-100 opacity-85 transition">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/company/velqur" target="_blank" rel="noopener noreferrer" class="hover:opacity-100 opacity-85 transition">LinkedIn</a></li>
           </ul>
         </div>
 
         <div class="lg:col-span-3">
-          <h3 class="font-mono text-[11px] font-bold uppercase tracking-wider mb-3" style="color: var(--brand-gold-text);">Live Web Tools</h3>
+          <h3 class="font-mono text-[11px] font-bold uppercase tracking-wider mb-3" style="color: var(--brand-accent-text);">Live Web Tools</h3>
           <ul id="footerToolsList" class="grid grid-cols-2 gap-x-4 gap-y-2 text-xs sm:text-sm" style="color: var(--text-secondary);">
             <li data-footer-id="compress-pdf-photo"><a href="/compress-pdf-photo" class="hover:opacity-100 opacity-85 transition">Compress PDF/Photo</a></li>
             <li data-footer-id="qr-studio"><a href="/qr-studio" class="hover:opacity-100 opacity-85 transition">UPI QR Studio</a></li>
@@ -1246,6 +1478,25 @@
 
         <div class="lg:col-span-3">
           <h3 class="font-mono text-[11px] font-bold uppercase tracking-wider mb-3" style="color: var(--brand-gold-text);">Legal &amp; Support</h3>
+          <ul class="space-y-2 text-xs sm:text-sm" style="color: var(--text-secondary);">
+            <li><a href="https://velqur.in/about.html" class="hover:opacity-100 opacity-85 transition">About Velqur</a></li>
+            <li><a href="https://velqur.in/privacy.html" class="hover:opacity-100 opacity-85 transition">Privacy Policy</a></li>
+            <li><a href="https://velqur.in/terms.html" class="hover:opacity-100 opacity-85 transition">Terms of Service</a></li>
+            <li>
+              <a href="mailto:customerservice@velqur.in" class="font-mono text-xs hover:opacity-100 opacity-85 transition break-all" style="color: var(--brand-gold-text);">
+                customerservice@velqur.in
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-center sm:text-left" style="color: var(--text-muted);">
+        <p>© 2026 Velqur. All rights reserved. Built in India.</p>
+        <p class="font-mono">tools.velqur.in</p>
+      </div>
+    </div>
+  </footer>
 
   <!-- =========================================================================
        APPLICATION SCRIPT (Live Cache-Busted Registry Sync + Per-Tool Colors)
@@ -1292,7 +1543,7 @@
         const resolved = isDark ? 'dark' : 'light';
         htmlEl.setAttribute('data-theme', resolved);
         if (themeIcon) themeIcon.innerHTML = isDark ? SUN_SVG : MOON_SVG;
-        if (metaThemeColor) metaThemeColor.setAttribute('content', isDark ? '#050506' : '#FFFFFF');
+        if (metaThemeColor) metaThemeColor.setAttribute('content', isDark ? '#0B0D12' : '#F9FAFC');
         try { localStorage.setItem('hc_theme', resolved); } catch (_) {}
       }
       applyTheme(htmlEl.getAttribute('data-theme') || 'dark');
@@ -1311,7 +1562,7 @@
       }
       mobileBtn?.addEventListener('click', () => setDrawer(!mobileDrawer?.classList.contains('open')));
 
-      /* 5. SCROLL PROGRESS & PER-TOOL SPOTLIGHT HOVER */
+      /* 5. SCROLL PROGRESS & PER-TOOL COLORED SPOTLIGHT HOVER */
       const progressBar = document.getElementById('scrollProgress');
       window.addEventListener('scroll', () => {
         if (!progressBar) return;
@@ -1398,10 +1649,8 @@
         }
       });
 
-      /* 7. FIXED LIVE AUTO-SYNC MASTER TOOLS REGISTRY (`tools-registry.json`)
-            • Uses `cache: 'no-store'` + cache-busting timestamp so edits apply IMMEDIATELY!
-            • Updates BOTH existing cards (name/tagline/badge/url) AND appends any new tools!
-            • Auto-assigns a distinct rich per-tool color palette to every newly added tool! */
+      /* 7. LIVE AUTO-SYNC MASTER TOOLS REGISTRY (`tools-registry.json`)
+            - Assigns distinct jewel-tone accent palette to every newly added tool */
       function esc(str) {
         return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
       }
@@ -1434,8 +1683,9 @@
 
         let updatedCount = 0;
         let addedCount = 0;
+        const dynamicThemes = ['coral', 'cyan', 'indigo', 'emerald', 'fuchsia', 'amber', 'blue'];
 
-        registry.tools.forEach((tool) => {
+        registry.tools.forEach((tool, idx) => {
           if (!tool || !tool.id) return;
           const slug = String(tool.slug || tool.id).replace(/^\/+/, '');
           const href = tool.url || `/${slug}`;
@@ -1476,6 +1726,8 @@
           card.href = href;
           card.className = 'tool-tile group';
           card.dataset.toolId = tool.id;
+          card.dataset.toolTheme = tool.theme || dynamicThemes[idx % dynamicThemes.length];
+          card.style.setProperty('--card-i', String(idx));
           card.dataset.cat = tool.category || 'utility';
           card.dataset.keywords = tool.keywords || `${tool.name} ${tool.tagline || ''}`;
           card.innerHTML = `
@@ -1494,22 +1746,25 @@
             </div>
             <div class="relative z-10 mt-5 pt-3 border-t flex items-center justify-between font-mono text-[11px]" style="border-color: var(--border-soft);">
               <span style="color: var(--text-muted);" data-field="slug">/${esc(slug)}</span>
-              <span class="font-bold group-hover:translate-x-1 transition-transform" style="color: var(--brand-gold-text);">Open Tool →</span>
+              <span class="tool-cta font-bold group-hover:translate-x-1">Open Tool →</span>
             </div>
           `;
 
-          if (ecoCard && grid) grid.insertBefore(card, ecoCard);
-          else grid?.appendChild(card);
+          if (ecoCard && grid) {
+            grid.insertBefore(card, ecoCard);
+          } else {
+            grid?.appendChild(card);
+          }
 
           if (tableBody && !tableBody.querySelector(`tr[data-row-id="${CSS.escape(tool.id)}"]`)) {
             const tr = document.createElement('tr');
             tr.dataset.rowId = tool.id;
             tr.innerHTML = `
-              <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="${esc(href)}" class="hover:text-[#EFBF04]">${esc(tool.name)}</a></td>
-              <td class="px-5 py-3.5">${esc(tool.tagline || '')}</td>
-              <td class="px-5 py-3.5 font-mono text-xs">Browser-Native Web APIs</td>
-              <td class="px-5 py-3.5 font-mono text-xs font-semibold" style="color: var(--brand-gold-text);">Zero (100% Local)</td>
-              <td class="px-5 py-3.5">Instant Client Output</td>
+              <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="${esc(href)}" class="hover:opacity-80 transition-opacity">${esc(tool.name)}</a></td>
+              <td class="px-5 py-3.5">${esc(tool.tagline || tool.description || 'Client-side browser utility')}</td>
+              <td class="px-5 py-3.5 font-mono text-xs">${esc(tool.engine || 'Native Browser APIs')}</td>
+              <td class="px-5 py-3.5 font-mono text-xs font-semibold text-emerald-500">Zero (100% Local)</td>
+              <td class="px-5 py-3.5">${esc(tool.output || 'Instant Local Export')}</td>
             `;
             tableBody.appendChild(tr);
           }
@@ -1529,7 +1784,7 @@
         }
         if (syncStatus) {
           const total = document.querySelectorAll('#toolsGrid .tool-tile:not([data-is-ecosystem="true"])').length;
-          syncStatus.innerHTML = `● Synced live (${total} tools from <code style="color: var(--brand-gold-text);">tools-registry.json</code>)`;
+          syncStatus.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Synced live (${total} tools from <code style="color: var(--brand-accent-text);">tools-registry.json</code>)`;
         }
       }
 
@@ -1562,22 +1817,34 @@
         } catch (_) {}
       }
 
-      /* 9. DEFERRED ADSENSE + WCAG-SAFE AUTO-FLEXIBLE 0PX SPONSOR SLOT */
-      const sponsorSlot = document.getElementById('toolsSponsorSlot');
-      if (sponsorSlot) {
-        const adIns = sponsorSlot.querySelector('ins.adsbygoogle');
-        const checkFill = () => {
+      /* 9. DEFERRED ADSENSE + SELF-ADJUSTING 0PX-TO-AUTO MULTI-SLOT ENGINE */
+      const sponsorSlots = Array.from(document.querySelectorAll('[data-sponsor-slot]'));
+      if (sponsorSlots.length) {
+        const inspectSlot = (slot) => {
+          const adIns = slot.querySelector('ins.adsbygoogle');
           if (!adIns) return;
           const status = adIns.getAttribute('data-ad-status');
           const iframe = adIns.querySelector('iframe');
-          const hasH = iframe && iframe.getBoundingClientRect().height > 12;
-          const filled = status === 'filled' || (status !== 'unfilled' && hasH);
-          sponsorSlot.classList.toggle('is-filled', Boolean(filled));
-          sponsorSlot.inert = !filled;
+          const iframeH = iframe ? iframe.getBoundingClientRect().height : 0;
+          const filled = status === 'filled' || (status !== 'unfilled' && iframeH > 12);
+          slot.classList.toggle('is-filled', Boolean(filled));
+          slot.inert = !filled;
         };
-        if (adIns && 'MutationObserver' in window) {
-          new MutationObserver(checkFill).observe(adIns, { attributes: true, attributeFilter: ['data-ad-status', 'style'], childList: true, subtree: true });
-        }
+
+        sponsorSlots.forEach((slot) => {
+          const adIns = slot.querySelector('ins.adsbygoogle');
+          if (adIns && 'MutationObserver' in window) {
+            new MutationObserver(() => inspectSlot(slot)).observe(adIns, {
+              attributes: true,
+              attributeFilter: ['data-ad-status', 'style'],
+              childList: true,
+              subtree: true,
+            });
+          }
+          if (adIns && 'ResizeObserver' in window) {
+            new ResizeObserver(() => inspectSlot(slot)).observe(adIns);
+          }
+        });
 
         let adsBooted = false;
         const bootAdSense = () => {
@@ -1589,15 +1856,17 @@
           s.crossOrigin = 'anonymous';
           s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6277909939753506';
           s.onload = () => {
-            try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (_) {}
-            window.setTimeout(checkFill, 1600);
-            window.setTimeout(checkFill, 4200);
+            sponsorSlots.forEach((slot) => {
+              try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (_) {}
+              window.setTimeout(() => inspectSlot(slot), 1600);
+              window.setTimeout(() => inspectSlot(slot), 4200);
+            });
           };
           document.head.appendChild(s);
         };
 
         ['scroll', 'pointerdown', 'keydown'].forEach((ev) => window.addEventListener(ev, bootAdSense, { passive: true, once: true }));
-        window.addEventListener('load', () => window.setTimeout(bootAdSense, 3000), { once: true });
+        window.addEventListener('load', () => window.setTimeout(bootAdSense, 2800), { once: true });
       }
 
       updateToolCounts();
