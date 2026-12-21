@@ -100,5 +100,14 @@
 "icon": "fa-cube",
 "isNew": false
 }
+{
+  "id": "compress-pdf-photo",
+  "slug": "compress-pdf-photo",
+  "name": "Compress PDF & Photo",
+  "shortName": "Compress PDF/Photo",
+  "badge": "KB/MB + PX",
+  "tagline": "Compress PDF, photo & image (JPG, PNG, WebP) to exact KB/MB or pixels with best quality, SSC/UPSC/UP exam presets & auto-download.",
+  "url": "https://tools.velqur.in/compress-pdf-photo"
+}
 ]
 }
