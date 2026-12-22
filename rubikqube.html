@@ -1,30 +1,3236 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth dark" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- Keep /speedcube out of search index while transferring link equity to /rubikqube -->
-  <meta name="robots" content="noindex, follow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <!-- =========================================================================
+       PRIMARY & MULTI-SEARCH-ENGINE SEO (Google & Bing Strict 0-Error Format)
+       URL Slug: /rubikqube (Zero Redirects — Canonical Standalone Tool)
+       Title: 54 chars (<= 60) | Description: 151 chars (<= 160)
+       ========================================================================= -->
+  <title>3D Rubik's Cube Solver (Camera Scanner &amp; 3×3) — Velqur</title>
+  <meta
+    name="description"
+    content="Free 3D Rubik's Cube Solver (Rubic Qube) with live camera scanner, spin-locked 3D cube, ~20-move Kociemba solver, CFOP demos &amp; WCA Ao5 speedcube timer."
+  />
+  <meta
+    name="keywords"
+    content="Rubik's Cube Solver, Rubic Qube Solver, Rubix Cube Solver, rubikqube, 3x3 Rubik Cube Solver online, 3D Rubik's Cube Solver, cube solver camera scanner, cube solve kaise kare, online Rubik's cube solver step by step, Kociemba 20 move solver, CFOP F2L OLL PLL algorithms, speedcube timer online, Velqur Tools, tools.velqur.in"
+  />
+  <meta name="author" content="Ankit Shrivastav, Velqur" />
+  <meta name="publisher" content="Velqur" />
+  <meta name="application-name" content="3D Rubik's Cube Solver — Velqur" />
+  <meta name="apple-mobile-web-app-title" content="3D Cube Solver" />
+  <meta name="category" content="Puzzle Solver, Games, Educational Tools, 3D WebGL" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="google-site-verification" content="ULGv8OxTZdZtPdwESNF0vQ2Y-RbnAGsfHjcGxy0bILs" />
+  <meta name="google-adsense-account" content="ca-pub-6277909939753506" />
+  <meta name="theme-color" content="#070B14" />
+  <meta name="msapplication-TileColor" content="#070B14" />
+
+  <!-- Canonical & Regional Signals -->
   <link rel="canonical" href="https://tools.velqur.in/rubikqube" />
-  <meta http-equiv="refresh" content="0; url=https://tools.velqur.in/rubikqube" />
-  <title>Redirecting to 3D Rubik's Cube Solver — Velqur Tools</title>
+  <link rel="alternate" hreflang="en-IN" href="https://tools.velqur.in/rubikqube" />
+  <link rel="alternate" hreflang="en" href="https://tools.velqur.in/rubikqube" />
+  <link rel="alternate" hreflang="x-default" href="https://tools.velqur.in/rubikqube" />
+
+  <!-- High-Priority Brand Logo Preload -->
+  <link rel="preload" as="image" href="/logo.png" fetchpriority="high" />
+
+  <!-- Official Velqur Brand Favicons -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="48x48" href="https://tools.velqur.in/logo.png?v=2" />
+  <link rel="icon" type="image/png" sizes="96x96" href="https://tools.velqur.in/logo.png?v=2" />
+  <link rel="icon" type="image/png" sizes="192x192" href="https://tools.velqur.in/logo.png?v=2" />
+  <link rel="shortcut icon" type="image/png" href="https://tools.velqur.in/logo.png?v=2" />
+  <link rel="apple-touch-icon" sizes="180x180" href="https://tools.velqur.in/logo.png?v=2" />
+
+  <!-- Open Graph / Social Rich Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Velqur Tools" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:url" content="https://tools.velqur.in/rubikqube" />
+  <meta property="og:title" content="3D Rubik's Cube Solver Online — Camera Scanner, Kociemba &amp; Timer" />
+  <meta
+    property="og:description"
+    content="Scan your physical 3×3 Rubik's Cube with your camera or paint in drift-free 3D, watch the optimal ~20-move solution animate step by step with plain-English directions."
+  />
+  <meta property="og:image" content="https://tools.velqur.in/logo.png?v=2" />
+  <meta property="og:image:alt" content="Velqur Official Logo — 3D Rubik's Cube Solver" />
+
+  <!-- Twitter / X Rich Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="3D Rubik's Cube Solver (Camera Scanner &amp; 3×3) — Velqur" />
+  <meta
+    name="twitter:description"
+    content="Interactive Three.js 3×3 Rubik's Cube Solver with camera scanning, Kociemba ~20-move solutions, live CFOP demos &amp; WCA Ao5 timer."
+  />
+  <meta name="twitter:image" content="https://tools.velqur.in/logo.png?v=2" />
+
+  <!-- =========================================================================
+       JSON-LD STRUCTURED DATA (Google & Bing Rich Results: WebApp + HowTo + FAQ + Breadcrumb)
+       ========================================================================= -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://tools.velqur.in/rubikqube#app",
+        "name": "3D Rubik's Cube Solver — Velqur",
+        "alternateName": [
+          "Rubic Qube Solver",
+          "Rubix Cube Solver",
+          "Rubik Cube Solver 3x3",
+          "Online Rubik's Cube Camera Scanner",
+          "3x3 Cube Solver Step by Step"
+        ],
+        "url": "https://tools.velqur.in/rubikqube",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript & WebGL",
+        "inLanguage": "en-IN",
+        "description": "Free 100% browser-native 3D Rubik's Cube Solver with guided 3x3 camera color scanning, spin-locked 3D sticker painting, synchronized 2D cube net, non-blocking Kociemba Web Worker solver (~20 moves), plain-English turn coaching, live CFOP algorithm playback, and a built-in WCA-style speedcube timer.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        },
+        "featureList": [
+          "Live 3x3 camera color scanner with on-device HSV color detection",
+          "Spin-locked drift-free Three.js 3D sticker painting and 6 face-snap views",
+          "Synchronized 2D unfolded cube map with live 9/9 color count validator",
+          "Non-blocking Kociemba two-phase Web Worker solver (~20 moves)",
+          "Plain-English move-by-move coaching and adjustable playback speeds",
+          "Manual face turn controls, keyboard shortcuts, and famous pattern presets",
+          "Live CFOP F2L, OLL, and PLL 3D algorithm playback demos",
+          "Built-in WCA-style speedcube timer with Best and Ao5 local stats"
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Velqur",
+          "url": "https://velqur.in/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://velqur.in/logo.png?v=2"
+          }
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://tools.velqur.in/rubikqube#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Velqur HQ", "item": "https://velqur.in/" },
+          { "@type": "ListItem", "position": 2, "name": "Velqur Tools Hub", "item": "https://tools.velqur.in/" },
+          { "@type": "ListItem", "position": 3, "name": "3D Rubik's Cube Solver", "item": "https://tools.velqur.in/rubikqube" }
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://tools.velqur.in/rubikqube#howto",
+        "name": "How to Solve Any 3x3 Rubik's Cube Online Step by Step",
+        "totalTime": "PT2M",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Scan or Paint Your 6 Cube Faces",
+            "text": "Hold your real 3x3 cube with Green facing you and White on top. Use the 3x3 Camera Scanner or paint stickers on the spin-locked 3D cube and 2D Cube Map until every color shows 9/9."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Compute the Optimal ~20-Move Solution",
+            "text": "Tap Solve Cube. Velqur's Kociemba two-phase Web Worker checks validity and calculates a short ~20-move solution locally in milliseconds."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Follow Animated Turns & Plain-English Instructions",
+            "text": "Press Play or step move by move using the 3D animation and plain-English turn coach until all 6 faces of your physical Rubik's Cube are solved."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://tools.velqur.in/rubikqube#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I solve my physical Rubik's Cube (Rubic Qube) using my phone camera?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Tap Scan with Camera, align each of the 6 cube faces inside the 3x3 reticle following the on-screen color guide, tap any square to fix lighting variations between red and orange, and apply directly to the 3D cube." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the Camera Cube Scanner upload my video or photos to a server?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Never. Camera frames are sampled strictly inside temporary browser memory using HTML5 Canvas, and the Kociemba solver runs locally in a Web Worker with zero server uploads." }
+          },
+          {
+            "@type": "Question",
+            "name": "What do the Rubik's Cube notation letters R, U, F, L, D, B, ' and 2 mean?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Hold your cube with Green in front and White on top. R = Right, L = Left, U = Up (Top), D = Down (Bottom), F = Front, B = Back — each rotated 90 degrees clockwise when looking directly at that face. An apostrophe (') means 90 degrees counter-clockwise, and 2 means a 180-degree half turn." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why can every 3x3 Rubik's Cube be solved in around 20 moves?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Mathematicians proved that God's Number for a 3x3 Rubik's Cube is 20 moves in half-turn metric. Velqur uses Herbert Kociemba's two-phase algorithm to find near-optimal solutions around 18 to 22 moves in under a second." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does the solver say my Rubik's Cube state is unsolvable or invalid?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Every valid 3x3 cube has exactly 9 stickers per color, even edge orientation sum, corner twist sum divisible by 3, and matching corner-edge parity. If a physical corner was accidentally twisted or a sticker was mis-painted, our validator highlights the exact reason." }
+          },
+          {
+            "@type": "Question",
+            "name": "How should I hold my physical Rubik's Cube while following the animated solution?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Always keep the Green center facing you and the White center on top (with Red on your right, Orange on your left, Blue at the back, and Yellow at the bottom). Follow the plain-English turn prompt under the 3D cube step by step." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I practice CFOP algorithms and time my solves on this page?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can tap 'Run on 3D Cube' on any F2L, OLL, or PLL formula to watch it animate live, make manual turns with keyboard keys (R, U, F, L, D, B), and use the built-in Speedcube Timer with WCA scrambles, Best time, and Average of 5 (Ao5) tracking." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Synced Velqur Dual Theme Init (Prevents Flash across velqur.in & tools.velqur.in) -->
   <script>
     (function () {
       try {
-        var dest = 'https://tools.velqur.in/rubikqube' + (window.location.search || '') + (window.location.hash || '');
-        window.location.replace(dest);
+        var saved = localStorage.getItem('hc_theme');
+        var isDark = saved === 'light' ? false : true;
+        document.documentElement.classList.toggle('dark', isDark);
+        document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
       } catch (_) {
-        window.location.href = 'https://tools.velqur.in/rubikqube';
+        document.documentElement.classList.add('dark');
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+      if (/bot|crawler|spider|lighthouse|pagespeed|google|bing|yandex|duckduck/i.test(navigator.userAgent || '') || navigator.webdriver) {
+        document.documentElement.classList.add('is-crawler');
       }
     })();
   </script>
+
+  <!-- Non-Blocking Google Fonts: Plus Jakarta Sans + Inter + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+    rel="stylesheet"
+    media="print"
+    onload="this.media='all'"
+  />
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  </noscript>
+
+  <!-- Kociemba Two-Phase Solver Engine (Deferred for Instant FCP) -->
+  <script src="https://cdn.jsdelivr.net/npm/cubejs@1.3.0/lib/cube.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/cubejs@1.3.0/lib/solve.js" defer></script>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* =========================================================================
+       COBALT SAPPHIRE & ICE-SILVER KINETIC LAB THEME
+       + Full-Screen Responsive Frame (`max-w-[1720px]`)
+       ========================================================================= */
+    :root {
+      --bg-page: #070B14;
+      --bg-surface: #0D1424;
+      --bg-input: #090F1D;
+      --bg-nav: rgba(7, 11, 20, 0.88);
+      --glass-bg: rgba(15, 23, 42, 0.78);
+      --glass-bg-hover: rgba(20, 31, 56, 0.92);
+      --glass-subtle: rgba(56, 189, 248, 0.10);
+      --glass-border: rgba(148, 163, 184, 0.14);
+      --glass-border-hover: rgba(56, 189, 248, 0.46);
+      --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+
+      --text-primary: #F8FAFC;
+      --text-secondary: #CBD5E1;
+      --text-muted: #94A3B8;
+
+      --accent-primary: #38BDF8;
+      --accent-strong: #2563EB;
+      --accent-indigo: #818CF8;
+      --accent-ok: #34D399;
+
+      --stage-bg:
+        radial-gradient(ellipse 64% 52% at 50% 56%, rgba(56, 189, 248, 0.16), transparent 70%),
+        radial-gradient(ellipse 46% 36% at 24% 22%, rgba(99, 102, 241, 0.14), transparent 70%),
+        linear-gradient(160deg, #0D172B, #060A14);
+      --grid-line: rgba(56, 189, 248, 0.045);
+      --shadow-card: 0 24px 56px -22px rgba(0, 0, 0, 0.90);
+    }
+
+    [data-theme="light"] {
+      --bg-page: #F3F6FC;
+      --bg-surface: #FFFFFF;
+      --bg-input: #EAF0F9;
+      --bg-nav: rgba(243, 246, 252, 0.92);
+      --glass-bg: rgba(255, 255, 255, 0.90);
+      --glass-bg-hover: rgba(255, 255, 255, 0.99);
+      --glass-subtle: rgba(37, 99, 235, 0.08);
+      --glass-border: rgba(15, 23, 42, 0.10);
+      --glass-border-hover: rgba(37, 99, 235, 0.42);
+      --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 1);
+
+      --text-primary: #0F172A;
+      --text-secondary: #334155;
+      --text-muted: #475569;
+
+      --accent-primary: #0284C7;
+      --accent-strong: #1D4ED8;
+      --accent-indigo: #4F46E5;
+      --accent-ok: #059669;
+
+      --stage-bg:
+        radial-gradient(ellipse 64% 52% at 50% 56%, rgba(56, 189, 248, 0.18), transparent 70%),
+        radial-gradient(ellipse 46% 36% at 24% 22%, rgba(99, 102, 241, 0.14), transparent 70%),
+        linear-gradient(160deg, #0F1A30, #080E1C);
+      --grid-line: rgba(37, 99, 235, 0.055);
+      --shadow-card: 0 20px 44px -20px rgba(15, 23, 42, 0.13);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      transition: background-color 0.25s ease, color 0.25s ease;
+      -webkit-font-smoothing: antialiased;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Kinetic Blueprint Backdrop */
+    .lab-grid-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background-image:
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 54px 54px;
+      mask-image: radial-gradient(ellipse 88% 64% at 50% 0%, #000 32%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 88% 64% at 50% 0%, #000 32%, transparent 100%);
+    }
+
+    .lab-glow {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(130px);
+      z-index: -1;
+      pointer-events: none;
+      opacity: 0.34;
+    }
+    .glow-cobalt { width: min(620px, 95vw); height: min(440px, 85vw); top: -180px; left: 50%; transform: translateX(-50%); background: rgba(37, 99, 235, 0.32); }
+    .glow-cyan { width: min(440px, 85vw); height: min(440px, 85vw); bottom: -160px; right: -100px; background: rgba(56, 189, 248, 0.24); }
+
+    #scrollProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      z-index: 60;
+      background: linear-gradient(90deg, var(--accent-strong), var(--accent-primary), var(--accent-indigo));
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.72);
+      pointer-events: none;
+      transition: width 0.08s linear;
+    }
+
+    .glass-header {
+      background: var(--bg-nav);
+      backdrop-filter: blur(22px) saturate(160%);
+      -webkit-backdrop-filter: blur(22px) saturate(160%);
+      border-bottom: 1px solid var(--glass-border);
+    }
+
+    .lab-panel {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--shadow-card), var(--glass-highlight);
+      backdrop-filter: blur(20px) saturate(150%);
+      -webkit-backdrop-filter: blur(20px) saturate(150%);
+      border-radius: 22px;
+    }
+
+    .cobalt-gradient-text {
+      background: linear-gradient(135deg, #E0F2FE 0%, #38BDF8 50%, #818CF8 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    [data-theme="light"] .cobalt-gradient-text {
+      background: linear-gradient(135deg, #1E3A8A 0%, #0284C7 55%, #4F46E5 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Official Brand Image Lock */
+    .brand-img-shell { position: relative; overflow: hidden; flex-shrink: 0; }
+    .brand-img-fallback {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.22s ease;
+    }
+    .brand-img-live {
+      position: relative;
+      z-index: 1;
+      max-width: 100%;
+      max-height: 100%;
+      opacity: 0;
+      transition: opacity 0.22s ease;
+    }
+    .brand-img-live.is-loaded { opacity: 1; }
+    .brand-img-live.is-loaded + .brand-img-fallback { opacity: 0; pointer-events: none; }
+
+    /* 3D WebGL Stage */
+    #stage-wrap {
+      position: relative;
+      border-radius: 18px;
+      background: var(--stage-bg);
+      border: 1px solid rgba(56, 189, 248, 0.24);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), inset 0 -28px 54px -26px rgba(37, 99, 235, 0.26);
+      overflow: hidden;
+    }
+    #cube-canvas { display: block; width: 100%; height: 100%; cursor: grab; touch-action: none; }
+    #cube-canvas:active { cursor: grabbing; }
+
+    /* Face Snap & Manual Turn Chips */
+    .face-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 10px;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: var(--bg-input);
+      border: 1px solid var(--glass-border);
+      color: var(--text-secondary);
+      transition: all 0.16s ease;
+      cursor: pointer;
+    }
+    .face-btn:hover { border-color: var(--glass-border-hover); color: var(--text-primary); transform: translateY(-1px); }
+    .face-btn.active {
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.24), rgba(56, 189, 248, 0.18));
+      border-color: var(--accent-primary);
+      color: var(--text-primary);
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.24);
+    }
+    .face-dot { width: 10px; height: 10px; border-radius: 3px; border: 1px solid rgba(0, 0, 0, 0.35); flex-shrink: 0; }
+
+    .turn-key {
+      padding: 7px 0;
+      border-radius: 9px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--bg-input);
+      border: 1px solid var(--glass-border);
+      color: var(--text-primary);
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .turn-key:hover:not(:disabled) {
+      border-color: var(--accent-primary);
+      color: var(--accent-primary);
+      transform: translateY(-1px);
+    }
+    .turn-key:disabled { opacity: 0.38; cursor: not-allowed; }
+
+    /* 6 Color Swatches with Live 9/9 Counter */
+    .swatch {
+      position: relative;
+      cursor: pointer;
+      height: 58px;
+      border-radius: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 800;
+      border: 2px solid rgba(255, 255, 255, 0.18);
+      box-shadow: inset 0 -10px 16px rgba(0, 0, 0, 0.28), inset 0 4px 8px rgba(255, 255, 255, 0.35), 0 8px 16px -6px rgba(0, 0, 0, 0.45);
+      transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
+    }
+    .swatch:hover { transform: translateY(-2px) scale(1.03); }
+    .swatch.active {
+      border-color: #38BDF8;
+      transform: translateY(-2px) scale(1.05);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.35), 0 0 22px var(--glow), inset 0 -10px 16px rgba(0, 0, 0, 0.28), inset 0 4px 8px rgba(255, 255, 255, 0.4);
+    }
+    .swatch-count {
+      font-size: 10px;
+      font-family: 'JetBrains Mono', monospace;
+      padding: 1px 6px;
+      border-radius: 99px;
+      margin-top: 2px;
+      background: rgba(0, 0, 0, 0.42);
+      color: #FFFFFF;
+    }
+    .swatch-count.bad { background: #DC2626; color: #FFFFFF; }
+    .swatch-count.good { background: rgba(0, 0, 0, 0.50); color: #86EFAC; }
+
+    /* Synchronized 2D Unfolded Cube Net */
+    .net-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 7px;
+      max-width: 340px;
+      margin: 0 auto;
+    }
+    .net-face {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.5px;
+      padding: 4px;
+      border-radius: 10px;
+      background: #070B14;
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .net-face.focused {
+      border-color: #38BDF8;
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.35);
+    }
+    .net-tile {
+      aspect-ratio: 1 / 1;
+      border-radius: 3.5px;
+      border: 1px solid rgba(0, 0, 0, 0.35);
+      cursor: pointer;
+      transition: transform 0.12s ease;
+      position: relative;
+    }
+    .net-tile:hover { transform: scale(1.12); z-index: 2; }
+    .net-tile.center { cursor: default; }
+    .net-tile.center::after {
+      content: '';
+      position: absolute;
+      inset: 30%;
+      border-radius: 50%;
+      border: 1.5px solid rgba(0, 0, 0, 0.38);
+    }
+
+    /* Buttons */
+    .btn-cobalt {
+      background: linear-gradient(135deg, #2563EB 0%, #0284C7 100%);
+      color: #FFFFFF;
+      font-weight: 700;
+      border-radius: 13px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 12px 26px -10px rgba(37, 99, 235, 0.60), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      transition: transform 0.18s ease, filter 0.18s ease;
+      cursor: pointer;
+    }
+    .btn-cobalt:hover:not(:disabled) { transform: translateY(-1.5px); filter: brightness(1.08); }
+    .btn-cobalt:disabled { opacity: 0.42; cursor: not-allowed; }
+
+    .btn-solve-emerald {
+      background: linear-gradient(135deg, #059669 0%, #10B981 100%);
+      color: #FFFFFF;
+      font-weight: 700;
+      border-radius: 13px;
+      border: 1px solid rgba(255, 255, 255, 0.20);
+      box-shadow: 0 12px 26px -10px rgba(16, 185, 129, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      transition: transform 0.18s ease, filter 0.18s ease;
+      cursor: pointer;
+    }
+    .btn-solve-emerald:hover:not(:disabled) { transform: translateY(-1.5px); filter: brightness(1.08); }
+    .btn-solve-emerald:disabled { opacity: 0.42; cursor: not-allowed; }
+
+    .btn-lab-outline {
+      background: var(--bg-input);
+      border: 1px solid var(--glass-border);
+      color: var(--text-primary);
+      font-weight: 600;
+      border-radius: 12px;
+      transition: all 0.18s ease;
+      cursor: pointer;
+    }
+    .btn-lab-outline:hover:not(:disabled) {
+      border-color: var(--glass-border-hover);
+      background: var(--glass-bg-hover);
+      transform: translateY(-1px);
+    }
+    .btn-lab-outline:disabled { opacity: 0.40; cursor: not-allowed; }
+
+    /* Playback Buttons */
+    .pb-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--bg-input);
+      border: 1px solid var(--glass-border);
+      color: var(--text-primary);
+      transition: all 0.15s ease;
+      cursor: pointer;
+    }
+    .pb-btn:hover:not(:disabled) { border-color: var(--accent-primary); color: var(--accent-primary); transform: translateY(-1.5px); }
+    .pb-btn:disabled { opacity: 0.34; cursor: not-allowed; }
+    .pb-play {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #2563EB, #38BDF8);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      box-shadow: 0 0 24px rgba(56, 189, 248, 0.42);
+    }
+    .pb-play:hover:not(:disabled) { color: #FFFFFF; transform: scale(1.06); }
+
+    /* Move Chips */
+    .move-chip {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 40px;
+      padding: 5px 9px;
+      margin: 3px;
+      border-radius: 9px;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      font-size: 13px;
+      background: var(--bg-input);
+      border: 1px solid var(--glass-border);
+      color: var(--accent-primary);
+      transition: all 0.18s ease;
+      cursor: pointer;
+    }
+    .move-chip.now {
+      background: linear-gradient(135deg, #2563EB, #38BDF8);
+      color: #FFFFFF;
+      border-color: transparent;
+      transform: scale(1.14);
+      box-shadow: 0 0 18px rgba(56, 189, 248, 0.55);
+    }
+    .move-chip.done { opacity: 0.40; }
+
+    /* CFOP Mini Visual Grids */
+    .cube-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5px; }
+    .c-cell { width: 13px; height: 13px; border-radius: 3px; }
+    .c-yellow { background-color: #FFD500; }
+    .c-gray { background-color: #475569; }
+    .c-red { background-color: #FF3B30; }
+    .c-blue { background-color: #2E62FF; }
+    .c-green { background-color: #00C853; }
+    .c-white { background-color: #F8FAFC; }
+
+    /* Camera Scanner 3x3 Reticle */
+    .cam-reticle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: min(68%, 248px);
+      aspect-ratio: 1 / 1;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px;
+      padding: 6px;
+      border: 2px solid rgba(56, 189, 248, 0.92);
+      border-radius: 16px;
+      box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.48), 0 0 24px rgba(56, 189, 248, 0.35);
+      pointer-events: none;
+    }
+    .cam-cell {
+      border: 1.5px solid rgba(255, 255, 255, 0.72);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .cam-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+      transition: background-color 0.1s linear;
+    }
+
+    .pulse-dot { animation: pdot 1.4s ease-in-out infinite; }
+    @keyframes pdot { 0%, 100% { opacity: 1; } 50% { opacity: 0.28; } }
+    .spin-slow { animation: spinSlow 2.6s linear infinite; }
+    @keyframes spinSlow { to { transform: rotate(360deg); } }
+
+    .scroll-slim::-webkit-scrollbar { width: 6px; }
+    .scroll-slim::-webkit-scrollbar-thumb { background: rgba(56, 189, 248, 0.34); border-radius: 4px; }
+
+    /* WCAG-Safe Auto-Flexible 0px Sponsor Slot (Zero Empty Box, Zero CLS) */
+    .sponsor-slot {
+      max-height: 0;
+      opacity: 0;
+      margin-top: 0;
+      padding: 0;
+      border: 0 solid transparent;
+      overflow: hidden;
+      pointer-events: none;
+      transition: opacity 0.28s ease;
+    }
+    .sponsor-slot.is-filled {
+      max-height: none;
+      min-height: 90px;
+      opacity: 1;
+      margin-top: 1.5rem;
+      padding: 1rem;
+      border: 1px solid var(--glass-border);
+      pointer-events: auto;
+    }
+
+    .mobile-drawer {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.26s ease, opacity 0.2s ease;
+    }
+    .mobile-drawer.open { max-height: 400px; opacity: 1; }
+
+    details summary::-webkit-details-marker { display: none; }
+    details[open] .faq-chevron { transform: rotate(180deg); }
+    .faq-chevron { transition: transform 0.22s ease; }
+
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-thumb { background: rgba(56, 189, 248, 0.36); border-radius: 999px; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-dot, .spin-slow { animation: none !important; }
+    }
+  </style>
 </head>
-<body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#070B14;color:#E2E8F0;font-family:system-ui,-apple-system,sans-serif;padding:24px;text-align:center;">
-  <div>
-    <p style="font-size:15px;margin:0 0 10px;">Redirecting to <strong>3D Rubik's Cube Solver</strong>…</p>
-    <a href="https://tools.velqur.in/rubikqube" style="color:#38BDF8;font-weight:700;text-decoration:underline;">
-      https://tools.velqur.in/rubikqube
-    </a>
+<body class="min-h-screen flex flex-col selection:bg-sky-500 selection:text-slate-950">
+
+  <!-- Reading Progress & Subtle Cobalt Kinetic Lab Backdrop -->
+  <div id="scrollProgress" aria-hidden="true"></div>
+  <div class="lab-grid-bg" aria-hidden="true"></div>
+  <div class="lab-glow glow-cobalt" aria-hidden="true"></div>
+  <div class="lab-glow glow-cyan" aria-hidden="true"></div>
+
+  <!-- =========================================================================
+       1. FULL-WIDTH STICKY NAVBAR WITH OFFICIAL VELQUR LOGO (`/logo.png`)
+       ========================================================================= -->
+  <header class="glass-header sticky top-0 z-50 w-full">
+    <div class="w-full max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12 h-16 flex items-center justify-between gap-4">
+      <!-- Official Velqur Brand Lockup -->
+      <a href="https://tools.velqur.in/" class="flex items-center gap-2.5 shrink-0 group focus:outline-none">
+        <span
+          class="brand-img-shell w-10 h-10 rounded-xl border flex items-center justify-center shadow-sm transition-transform group-hover:scale-105"
+          style="width:40px;height:40px;background: var(--glass-subtle); border-color: var(--glass-border-hover);"
+        >
+          <img
+            src="/logo.png"
+            width="40"
+            height="40"
+            alt="Velqur Official Logo"
+            decoding="async"
+            fetchpriority="high"
+            class="brand-img-live w-full h-full object-contain p-1"
+            onload="this.classList.add('is-loaded')"
+            onerror="this.style.display='none'"
+          />
+          <span class="brand-img-fallback font-display font-extrabold text-sm cobalt-gradient-text">V</span>
+        </span>
+        <span class="leading-tight">
+          <span class="flex items-center gap-1.5">
+            <span class="font-display font-extrabold text-[17.5px] tracking-tight" style="color: var(--text-primary);">Velqur</span>
+            <span class="font-mono text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border" style="background: var(--glass-subtle); border-color: var(--glass-border-hover); color: var(--accent-primary);">
+              3D Cube Solver
+            </span>
+          </span>
+          <span class="text-[11px] hidden sm:block" style="color: var(--text-muted);">tools.velqur.in/rubikqube · Camera Scanner &amp; Kociemba 3×3</span>
+        </span>
+      </a>
+
+      <!-- Wide Desktop Quick Navigation -->
+      <nav class="hidden lg:flex items-center gap-6 text-[12.5px] font-bold uppercase tracking-wide" style="color: var(--text-secondary);" aria-label="Cube Solver Navigation">
+        <a href="#solver-stage" data-scroll-target="solver-stage" class="hover:text-sky-400 transition-colors">3D Solver</a>
+        <a href="#timer-panel" data-scroll-target="timer-panel" class="hover:text-sky-400 transition-colors">Cube Timer</a>
+        <a href="#algorithms" data-scroll-target="algorithms" class="hover:text-sky-400 transition-colors">CFOP Algos</a>
+        <a href="#notation-guide" data-scroll-target="notation-guide" class="hover:text-sky-400 transition-colors">Notation</a>
+        <a href="#faq" data-scroll-target="faq" class="hover:text-sky-400 transition-colors">FAQ</a>
+        <a href="https://tools.velqur.in/" class="transition-colors" style="color: var(--accent-primary);">All Tools ↗</a>
+      </nav>
+
+      <!-- Right Controls -->
+      <div class="flex items-center gap-2 sm:gap-2.5">
+        <button id="btn-open-camera-top" type="button" class="btn-cobalt text-xs px-3.5 py-2 inline-flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+          <span>Scan Cube</span>
+        </button>
+
+        <button
+          id="themeToggleBtn"
+          type="button"
+          aria-label="Toggle Light and Dark Theme"
+          class="w-10 h-10 rounded-xl border flex items-center justify-center cursor-pointer transition hover:border-sky-400"
+          style="background: var(--glass-bg); border-color: var(--glass-border); color: var(--accent-primary);"
+        >
+          <svg id="sunIcon" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+          <svg id="moonIcon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+        </button>
+
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          aria-label="Toggle Navigation Menu"
+          aria-expanded="false"
+          class="lg:hidden w-10 h-10 rounded-xl border flex items-center justify-center cursor-pointer"
+          style="background: var(--glass-bg); border-color: var(--glass-border); color: var(--text-primary);"
+        >
+          <span id="mobileMenuIcon" class="inline-flex items-center justify-center" aria-hidden="true">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileDrawer" class="mobile-drawer lg:hidden border-t" style="border-color: var(--glass-border); background: var(--bg-surface);">
+      <nav class="px-4 py-3.5 grid grid-cols-2 gap-2 text-xs font-semibold" aria-label="Mobile Navigation">
+        <a href="#solver-stage" data-scroll-target="solver-stage" class="px-3 py-2.5 rounded-xl border" style="border-color: var(--glass-border); color: var(--text-primary);">3D Solver</a>
+        <a href="#timer-panel" data-scroll-target="timer-panel" class="px-3 py-2.5 rounded-xl border" style="border-color: var(--glass-border); color: var(--text-primary);">Cube Timer</a>
+        <a href="#algorithms" data-scroll-target="algorithms" class="px-3 py-2.5 rounded-xl border" style="border-color: var(--glass-border); color: var(--text-primary);">CFOP Algos</a>
+        <a href="#notation-guide" data-scroll-target="notation-guide" class="px-3 py-2.5 rounded-xl border" style="border-color: var(--glass-border); color: var(--text-primary);">Notation</a>
+        <a href="#faq" data-scroll-target="faq" class="px-3 py-2.5 rounded-xl border" style="border-color: var(--glass-border); color: var(--text-primary);">FAQ</a>
+        <a href="https://tools.velqur.in/" class="px-3 py-2.5 rounded-xl border text-center font-bold" style="border-color: var(--glass-border-hover); background: var(--glass-subtle); color: var(--accent-primary);">All Velqur Tools ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Inline Toast Container (Zero alert()) -->
+  <div id="toastContainer" class="fixed bottom-4 right-4 left-4 sm:left-auto z-50 flex flex-col gap-2 pointer-events-none max-w-sm ml-auto" aria-live="polite"></div>
+
+  <!-- =========================================================================
+       2. FULL-SCREEN RESPONSIVE MAIN WORKSPACE (`max-w-[1720px]`)
+       ========================================================================= -->
+  <main id="top" class="flex-1 w-full max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12 py-5 sm:py-6 space-y-10">
+
+    <div>
+      <!-- Breadcrumb + Status Pill -->
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs mb-3.5" style="color: var(--text-muted);">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-1.5">
+          <a href="https://velqur.in/" class="hover:text-sky-400 transition-colors">Velqur</a>
+          <span aria-hidden="true">/</span>
+          <a href="https://tools.velqur.in/" class="hover:text-sky-400 transition-colors">Tools</a>
+          <span aria-hidden="true">/</span>
+          <span class="font-semibold" style="color: var(--text-primary);">3D Rubik's Cube Solver</span>
+        </nav>
+        <div class="inline-flex items-center gap-2 font-mono text-[10.5px] font-semibold px-3 py-1 rounded-full border" style="background: var(--glass-subtle); border-color: var(--glass-border-hover); color: var(--accent-primary);">
+          <span class="w-1.5 h-1.5 rounded-full bg-sky-400 animate-pulse"></span>
+          <span>3×3 CAMERA SCANNER · SPIN-LOCKED 3D · KOCIEMBA ~20-MOVE ENGINE</span>
+        </div>
+      </div>
+
+      <!-- Compact Hero Header -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-5">
+        <div class="space-y-1.5">
+          <h1 class="font-display font-extrabold text-2xl sm:text-4xl xl:text-[2.6rem] tracking-tight leading-[1.12]">
+            3D <span class="cobalt-gradient-text">Rubik's Cube Solver</span>
+          </h1>
+          <p class="text-xs sm:text-[15px] leading-relaxed max-w-3xl" style="color: var(--text-secondary);">
+            Scan your physical 3×3 Rubik's Cube with your phone camera or paint colors on a steady, drift-free 3D model — get optimal ~20-move solutions with <strong style="color: var(--text-primary);">animated playback, plain-English turn coaching, live CFOP demos, and a WCA Ao5 timer</strong>.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-2 text-[11px] font-mono font-semibold shrink-0">
+          <span class="px-3 py-1.5 rounded-xl border inline-flex items-center gap-1.5" style="background: var(--glass-bg); border-color: var(--glass-border); color: var(--text-secondary);">
+            <span style="color: var(--accent-primary);">📷</span>Local Camera Scan
+          </span>
+          <span class="px-3 py-1.5 rounded-xl border inline-flex items-center gap-1.5" style="background: var(--glass-bg); border-color: var(--glass-border); color: var(--text-secondary);">
+            <span class="text-amber-400">⚡</span>Web Worker Solver
+          </span>
+          <span class="px-3 py-1.5 rounded-xl border inline-flex items-center gap-1.5" style="background: var(--glass-bg); border-color: var(--glass-border); color: var(--text-secondary);">
+            <span class="text-emerald-400">⏱</span>Ao5 Timer
+          </span>
+        </div>
+      </div>
+
+      <!-- =====================================================================
+           3. MAIN INTERACTIVE 3D RUBIK'S CUBE SOLVER WORKSPACE
+           ===================================================================== -->
+      <section id="solver-stage" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+        <!-- ===== LEFT (8 COLS): 3D STAGE + MANUAL TURNS + PLAIN-ENGLISH SOLUTION ===== -->
+        <div class="lg:col-span-8 flex flex-col gap-6">
+
+          <!-- 3D CUBE STAGE PANEL -->
+          <div class="lab-panel p-4 sm:p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2.5 mb-3 px-0.5">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="font-mono text-[11px] font-extrabold uppercase tracking-[0.18em] flex items-center gap-1.5" style="color: var(--accent-primary);">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 16-9 5-9-5V8l9-5 9 5v8Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg>
+                  <span>LIVE 3D STAGE</span>
+                </span>
+                <span id="current-face-pill" class="font-mono text-[10.5px] font-bold px-2.5 py-0.5 rounded-full border" style="background: var(--glass-subtle); border-color: var(--glass-border); color: var(--text-primary);">
+                  Viewing: 3D Isometric
+                </span>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <button id="btn-autorotate" type="button" class="face-btn active !py-1.5 !text-[11px]" title="Keep cube locked steady while painting">
+                  <span id="autorotate-icon" class="inline-flex items-center justify-center" aria-hidden="true">
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  </span>
+                  <span id="autorotate-label">Spin Locked</span>
+                </button>
+                <button id="btn-share-top" type="button" class="face-btn !py-1.5 !text-[11px]" title="Copy shareable cube link">
+                  <svg class="w-3.5 h-3.5" style="color: var(--accent-primary);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                  <span class="hidden sm:inline">Share State</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- 6 Instant Face-Snap Camera Buttons + 3D View -->
+            <div class="flex flex-wrap items-center gap-1.5 mb-3.5" role="group" aria-label="Snap camera to cube face">
+              <button type="button" class="face-btn" data-face="F"><span class="face-dot" style="background:#00C853;"></span>Front (G)</button>
+              <button type="button" class="face-btn" data-face="R"><span class="face-dot" style="background:#FF3B30;"></span>Right (R)</button>
+              <button type="button" class="face-btn" data-face="B"><span class="face-dot" style="background:#2E62FF;"></span>Back (B)</button>
+              <button type="button" class="face-btn" data-face="L"><span class="face-dot" style="background:#FF9500;"></span>Left (O)</button>
+              <button type="button" class="face-btn" data-face="U"><span class="face-dot" style="background:#FFFFFF;"></span>Top (W)</button>
+              <button type="button" class="face-btn" data-face="D"><span class="face-dot" style="background:#FFD500;"></span>Bottom (Y)</button>
+              <button type="button" class="face-btn active" data-face="ISO"><span style="color: var(--accent-primary);">◈</span>3D View</button>
+            </div>
+
+            <!-- High-DPI Three.js Canvas -->
+            <div id="stage-wrap" class="w-full h-[330px] sm:h-[420px] xl:h-[470px]">
+              <canvas id="cube-canvas"></canvas>
+              <div class="absolute bottom-3 left-3 pointer-events-none px-2.5 py-1.5 rounded-lg bg-black/60 backdrop-blur-md border border-white/10 text-[10.5px] text-slate-200 font-medium">
+                Tap sticker to paint · Drag to orbit
+              </div>
+              <div class="hidden sm:block absolute bottom-3 right-3 pointer-events-none px-2.5 py-1.5 rounded-lg bg-black/60 backdrop-blur-md border border-white/10 font-mono text-[10px] text-slate-300">
+                Keys: R U F L D B (+Shift for ')
+              </div>
+            </div>
+
+            <!-- Manual Live Face-Turn Bar -->
+            <div class="mt-3.5 pt-3.5 border-t" style="border-color: var(--glass-border);">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="font-mono text-[10px] font-bold uppercase tracking-wider" style="color: var(--text-muted);">Manual 3D Face Turns (Clockwise &amp; Counter-Clockwise)</span>
+                <span class="font-mono text-[10px]" style="color: var(--text-muted);">Hold Green Front · White Top</span>
+              </div>
+              <div class="grid grid-cols-6 sm:grid-cols-12 gap-1.5" id="manualTurnBar">
+                <button type="button" class="turn-key" data-move="R">R</button>
+                <button type="button" class="turn-key" data-move="R'">R'</button>
+                <button type="button" class="turn-key" data-move="U">U</button>
+                <button type="button" class="turn-key" data-move="U'">U'</button>
+                <button type="button" class="turn-key" data-move="F">F</button>
+                <button type="button" class="turn-key" data-move="F'">F'</button>
+                <button type="button" class="turn-key" data-move="L">L</button>
+                <button type="button" class="turn-key" data-move="L'">L'</button>
+                <button type="button" class="turn-key" data-move="D">D</button>
+                <button type="button" class="turn-key" data-move="D'">D'</button>
+                <button type="button" class="turn-key" data-move="B">B</button>
+                <button type="button" class="turn-key" data-move="B'">B'</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- SOLUTION STEPS, PLAIN-ENGLISH MOVE COACH & PLAYBACK -->
+          <div class="lab-panel p-4 sm:p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="font-mono text-[11px] font-extrabold uppercase tracking-[0.18em] flex items-center gap-1.5" style="color: var(--accent-primary);">
+                <span>▶</span> OPTIMAL SOLUTION &amp; COACH
+              </span>
+              <div class="flex items-center gap-2.5">
+                <span id="sol-state" class="font-mono text-xs" style="color: var(--text-muted);">No solution yet</span>
+                <button id="btn-copy-algo" type="button" disabled class="btn-lab-outline text-[11px] px-3 py-1">
+                  Copy Moves
+                </button>
+              </div>
+            </div>
+
+            <!-- Plain-English Turn Coach Banner -->
+            <div id="move-coach-box" class="mb-3 px-3.5 py-2.5 rounded-xl border flex items-center justify-between gap-3 text-xs" style="background: var(--glass-subtle); border-color: var(--glass-border);">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <span id="move-coach-badge" class="font-mono font-extrabold px-2 py-0.5 rounded-md bg-sky-500/20 text-sky-400 border border-sky-400/30 shrink-0">READY</span>
+                <span id="move-coach-text" class="font-medium truncate" style="color: var(--text-primary);">Scan with Camera, scramble, or paint your cube, then click Solve Cube.</span>
+              </div>
+              <span id="play-progress" class="font-mono text-[11px] font-bold shrink-0" style="color: var(--accent-primary);"></span>
+            </div>
+
+            <!-- Clickable Move Chips -->
+            <div id="solution-area" class="scroll-slim min-h-[78px] max-h-40 overflow-y-auto rounded-xl border p-3.5" style="background: var(--bg-input); border-color: var(--glass-border);">
+              <p id="solution-empty" class="text-center text-xs sm:text-sm py-2.5" style="color: var(--text-muted);">
+                Your step-by-step ~20-move Kociemba solution appears here. Tap any move chip to jump straight to that step!
+              </p>
+              <div id="solution-moves" class="text-center"></div>
+            </div>
+
+            <!-- Playback Controls -->
+            <div class="mt-4 flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-2">
+                <button id="pb-first" type="button" class="pb-btn" title="Back to start" aria-label="Jump to start" disabled>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>
+                </button>
+                <button id="pb-prev" type="button" class="pb-btn" title="Previous move" aria-label="Previous move" disabled>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 18V6l-8.5 6 8.5 6zm.5-6 8.5 6V6l-8.5 6z"/></svg>
+                </button>
+                <button id="pb-play" type="button" class="pb-btn pb-play" title="Play / Pause" aria-label="Play or Pause solution" disabled>
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                </button>
+                <button id="pb-next" type="button" class="pb-btn" title="Next move" aria-label="Next move" disabled>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 18l8.5-6L4 6v12zm9-12v12l8.5-6L13 6z"/></svg>
+                </button>
+                <button id="pb-last" type="button" class="pb-btn" title="Jump to end" aria-label="Jump to end" disabled>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>
+                </button>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <label for="speed-select" class="text-xs font-semibold" style="color: var(--text-secondary);">Speed</label>
+                <select id="speed-select" class="rounded-xl border px-3 py-2 text-xs font-semibold outline-none" style="background: var(--bg-input); border-color: var(--glass-border); color: var(--text-primary);">
+                  <option value="720">Slow (Learn)</option>
+                  <option value="340" selected>Normal</option>
+                  <option value="140">Fast</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== RIGHT (4 COLS): CAMERA SCAN + PALETTE + 2D NET + ACTIONS ===== -->
+        <div class="lg:col-span-4 flex flex-col gap-5">
+
+          <!-- COLOR PALETTE & CAMERA SCANNER CTA -->
+          <div class="lab-panel p-5">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-mono text-[11px] font-extrabold uppercase tracking-[0.18em]" style="color: var(--accent-primary);">COLOR INPUT</span>
+              <div class="flex items-center gap-1.5">
+                <button id="btn-fill-face" type="button" class="btn-lab-outline text-[10.5px] px-2.5 py-1" title="Paint all 8 outer tiles of focused face with selected color">
+                  Fill Face
+                </button>
+                <button id="btn-undo-paint" type="button" disabled class="btn-lab-outline text-[10.5px] px-2.5 py-1">
+                  ↺ Undo
+                </button>
+              </div>
+            </div>
+
+            <button id="btn-open-camera" type="button" class="btn-cobalt w-full py-3 px-4 mb-4 text-sm inline-flex items-center justify-center gap-2">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              <span>Scan Cube with Camera (3×3)</span>
+            </button>
+
+            <p class="text-xs mb-3" style="color: var(--text-secondary);">
+              Pick a color and tap stickers on the <strong style="color: var(--text-primary);">3D Cube</strong> or <strong style="color: var(--text-primary);">2D Net</strong>. Every color must equal <span class="font-mono font-bold text-emerald-400">9/9</span>.
+            </p>
+
+            <div id="palette" class="grid grid-cols-3 gap-2.5"></div>
+
+            <!-- Status Telemetry Box -->
+            <div id="status-box" class="mt-4 text-xs font-semibold rounded-xl px-3.5 py-3 border leading-relaxed" style="background: var(--bg-input); border-color: var(--glass-border); color: var(--text-primary);">
+              <span class="pulse-dot inline-block w-2 h-2 rounded-full bg-amber-400 mr-2"></span>
+              <span>Initializing Kociemba solver engine…</span>
+            </div>
+          </div>
+
+          <!-- LIVE 2D UNFOLDED CUBE MAP -->
+          <div class="lab-panel p-5">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-mono text-[11px] font-extrabold uppercase tracking-[0.18em] flex items-center gap-1.5" style="color: var(--accent-primary);">
+                <span>⊞</span> 2D CUBE MAP
+              </span>
+              <span class="text-[10.5px]" style="color: var(--text-muted);">Synced live with 3D</span>
+            </div>
+            <div id="cube-2d-net" class="net-grid"></div>
+            <p class="font-mono text-[10px] text-center mt-3" style="color: var(--text-muted);">
+              Top(W) · Left(O) · Front(G) · Right(R) · Back(B) · Bottom(Y)
+            </p>
+          </div>
+
+          <!-- SOLVE & PATTERN ACTIONS -->
+          <div class="lab-panel p-5 space-y-2.5">
+            <span class="font-mono text-[11px] font-extrabold uppercase tracking-[0.18em] block mb-1" style="color: var(--accent-primary);">SOLVER &amp; PATTERNS</span>
+
+            <button id="btn-solve" type="button" class="btn-solve-emerald py-3.5 text-base w-full inline-flex items-center justify-center gap-2">
+              <span>✨ Solve Cube (~20 Moves)</span>
+            </button>
+
+            <button id="btn-scramble" type="button" class="btn-lab-outline py-2.5 text-xs sm:text-sm w-full inline-flex items-center justify-center gap-2">
+              <span style="color: var(--accent-primary);">🔀</span><span>Scramble Randomly (20 Moves)</span>
+            </button>
+
+            <div class="grid grid-cols-3 gap-2 pt-0.5">
+              <button type="button" data-pattern="superflip" class="pattern-btn btn-lab-outline py-2 text-[11px]">Superflip</button>
+              <button type="button" data-pattern="checker" class="pattern-btn btn-lab-outline py-2 text-[11px]">Checker</button>
+              <button type="button" data-pattern="cubeincube" class="pattern-btn btn-lab-outline py-2 text-[11px]">Cube-in-Cube</button>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2 pt-0.5">
+              <button id="btn-reset" type="button" class="btn-lab-outline py-2.5 text-xs">↺ Reset Solved</button>
+              <button id="btn-copy-link" type="button" class="btn-lab-outline py-2.5 text-xs">🔗 Share Link</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AUTO-ADJUSTING SPONSOR SLOT #1 (0px when unfilled, auto-fits any responsive ad size) -->
+      <div
+        id="cubeSponsorMid"
+        data-sponsor-slot
+        class="sponsor-slot lab-panel text-center flex flex-col items-center justify-center w-full"
+        role="region"
+        aria-label="Sponsored Advertisement"
+        inert
+      >
+        <span class="font-mono text-[10px] tracking-widest uppercase mb-2" style="color: var(--text-muted);">Sponsored</span>
+        <ins
+          class="adsbygoogle w-full"
+          style="display:block"
+          data-ad-client="ca-pub-6277909939753506"
+          data-ad-slot="auto"
+          data-ad-format="auto"
+          data-full-width-responsive="true"
+        ></ins>
+      </div>
+    </div>
+
+    <!-- =========================================================================
+         4. BUILT-IN PRO SPEEDCUBE TIMER (WCA Scramble + Best & Ao5 Local Stats)
+         ========================================================================= -->
+    <section id="timer-panel" class="lab-panel p-5 sm:p-7">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="lg:w-7/12 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="font-mono text-[11px] font-extrabold uppercase tracking-[0.18em] flex items-center gap-1.5" style="color: var(--accent-primary);">
+              <span>⏱</span> SPEEDCUBE TIMER &amp; SCRAMBLE PRACTICE
+            </span>
+            <button id="timerNewScrambleBtn" type="button" class="font-mono text-[11px] font-bold hover:underline cursor-pointer" style="color: var(--accent-primary);">
+              🔀 New WCA Scramble
+            </button>
+          </div>
+
+          <div id="timerScrambleBox" class="p-3.5 rounded-xl border font-mono text-xs sm:text-sm font-semibold leading-relaxed" style="background: var(--bg-input); border-color: var(--glass-border); color: var(--text-primary);">
+            R U2 F' L D2 B U' R2 F L' U2 D R' B2 U F2 L2 D' R U'
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2.5">
+            <button id="timerToggleBtn" type="button" class="btn-cobalt px-6 py-3 text-sm inline-flex items-center gap-2">
+              <span id="timerBtnIcon">▶</span>
+              <span id="timerBtnLabel">Start Timer</span>
+            </button>
+            <button id="timerApply3dBtn" type="button" class="btn-lab-outline px-4 py-3 text-xs inline-flex items-center gap-1.5">
+              <span style="color: var(--accent-primary);">◈</span>Apply Scramble to 3D Cube
+            </button>
+            <button id="timerClearBtn" type="button" class="btn-lab-outline px-3.5 py-3 text-xs" style="color: var(--text-muted);">
+              Reset Stats
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:w-5/12 p-5 rounded-2xl border text-center" style="background: var(--bg-input); border-color: var(--glass-border);">
+          <div id="timerDisplay" class="font-mono text-4xl sm:text-5xl font-extrabold tracking-tight" style="color: var(--accent-primary);">00.00</div>
+          <div class="text-[11px] mt-1 mb-4" style="color: var(--text-muted);">Tap Start/Stop or press <kbd class="px-1.5 py-0.5 rounded border font-mono text-[10px]" style="border-color: var(--glass-border);">Space</kbd> to stop active timer</div>
+          <div class="grid grid-cols-3 gap-2 pt-3 border-t font-mono" style="border-color: var(--glass-border);">
+            <div>
+              <div class="text-[10px] uppercase" style="color: var(--text-muted);">Best</div>
+              <div id="statBest" class="text-sm font-bold text-emerald-400 mt-0.5">--</div>
+            </div>
+            <div>
+              <div class="text-[10px] uppercase" style="color: var(--text-muted);">Ao5</div>
+              <div id="statAo5" class="text-sm font-bold mt-0.5" style="color: var(--accent-primary);">--</div>
+            </div>
+            <div>
+              <div class="text-[10px] uppercase" style="color: var(--text-muted);">Solves</div>
+              <div id="statCount" class="text-sm font-bold mt-0.5">0</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         5. INTERACTIVE CFOP ALGORITHMS LIBRARY (With "Run on 3D Cube"!)
+         ========================================================================= -->
+    <section id="algorithms" class="space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <div class="font-mono text-[11px] font-bold uppercase tracking-[0.2em] mb-1.5" style="color: var(--accent-primary);">01 // Speedcubing Reference</div>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight">
+            Essential CFOP Algorithms — <span class="cobalt-gradient-text">Live 3D Demos</span>
+          </h2>
+        </div>
+        <p class="text-xs sm:text-sm max-w-md" style="color: var(--text-secondary);">
+          Tap <strong style="color: var(--text-primary);">Run on 3D Cube</strong> on any F2L, OLL, or PLL algorithm below to watch it execute live on the 3D stage above.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+        <!-- 1. Sexy Move Trigger -->
+        <article class="lab-panel p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-3">
+              <div>
+                <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-sky-400">BASICS · TRIGGER</span>
+                <h3 class="font-display font-bold text-lg mt-0.5">Right-Hand 4-Move Trigger</h3>
+              </div>
+              <div class="cube-grid">
+                <div class="c-cell c-white"></div><div class="c-cell c-white"></div><div class="c-cell c-white"></div>
+                <div class="c-cell c-white"></div><div class="c-cell c-white"></div><div class="c-cell c-green"></div>
+                <div class="c-cell c-red"></div><div class="c-cell c-red"></div><div class="c-cell c-green"></div>
+              </div>
+            </div>
+            <p class="text-xs sm:text-sm leading-relaxed mb-4" style="color: var(--text-secondary);">
+              The foundational beginner &amp; F2L fingertrick. Repeating this 6 times always returns a solved cube back to solved!
+            </p>
+          </div>
+          <div class="space-y-2.5">
+            <div class="p-3 rounded-xl border flex items-center justify-between gap-2" style="background: var(--bg-input); border-color: var(--glass-border);">
+              <code class="font-mono text-sm font-bold text-sky-400">R U R' U'</code>
+              <button type="button" data-copy-algo="R U R' U'" class="copy-algo-btn font-mono text-[11px] hover:underline cursor-pointer" style="color: var(--text-secondary);">Copy</button>
+            </div>
+            <button type="button" data-run-algo="R U R' U'" class="run-algo-btn btn-lab-outline w-full py-2 text-xs">
+              ▶ Run on 3D Cube
+            </button>
+          </div>
+        </article>
+
+        <!-- 2. F2L Back Slot -->
+        <article class="lab-panel p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-3">
+              <div>
+                <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-cyan-400">PHASE 01 · F2L</span>
+                <h3 class="font-display font-bold text-lg mt-0.5">Back Slot Insertion</h3>
+              </div>
+              <div class="cube-grid">
+                <div class="c-cell c-gray"></div><div class="c-cell c-gray"></div><div class="c-cell c-gray"></div>
+                <div class="c-cell c-gray"></div><div class="c-cell c-gray"></div><div class="c-cell c-blue"></div>
+                <div class="c-cell c-red"></div><div class="c-cell c-red"></div><div class="c-cell c-blue"></div>
+              </div>
+            </div>
+            <p class="text-xs sm:text-sm leading-relaxed mb-4" style="color: var(--text-secondary);">
+              Insert First Two Layers pairs into the back slots first to cut down cube rotations and improve look-ahead speed.
+            </p>
+          </div>
+          <div class="space-y-2.5">
+            <div class="p-3 rounded-xl border flex items-center justify-between gap-2" style="background: var(--bg-input); border-color: var(--glass-border);">
+              <code class="font-mono text-sm font-bold text-cyan-400">R' U' R</code>
+              <button type="button" data-copy-algo="R' U' R" class="copy-algo-btn font-mono text-[11px] hover:underline cursor-pointer" style="color: var(--text-secondary);">Copy</button>
+            </div>
+            <button type="button" data-run-algo="R' U' R" class="run-algo-btn btn-lab-outline w-full py-2 text-xs">
+              ▶ Run on 3D Cube
+            </button>
+          </div>
+        </article>
+
+        <!-- 3. OLL Sune -->
+        <article class="lab-panel p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-3">
+              <div>
+                <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-amber-400">PHASE 02 · OLL</span>
+                <h3 class="font-display font-bold text-lg mt-0.5">Sune (Top Corners)</h3>
+              </div>
+              <div class="cube-grid">
+                <div class="c-cell c-yellow"></div><div class="c-cell c-gray"></div><div class="c-cell c-yellow"></div>
+                <div class="c-cell c-gray"></div><div class="c-cell c-yellow"></div><div class="c-cell c-gray"></div>
+                <div class="c-cell c-yellow"></div><div class="c-cell c-gray"></div><div class="c-cell c-yellow"></div>
+              </div>
+            </div>
+            <p class="text-xs sm:text-sm leading-relaxed mb-4" style="color: var(--text-secondary);">
+              One of the fastest right-hand OLL algorithms for orienting top-layer yellow corners after solving the yellow cross.
+            </p>
+          </div>
+          <div class="space-y-2.5">
+            <div class="p-3 rounded-xl border flex items-center justify-between gap-2" style="background: var(--bg-input); border-color: var(--glass-border);">
+              <code class="font-mono text-sm font-bold text-amber-400">R U R' U R U2 R'</code>
+              <button type="button" data-copy-algo="R U R' U R U2 R'" class="copy-algo-btn font-mono text-[11px] hover:underline cursor-pointer" style="color: var(--text-secondary);">Copy</button>
+            </div>
+            <button type="button" data-run-algo="R U R' U R U2 R'" class="run-algo-btn btn-lab-outline w-full py-2 text-xs">
+              ▶ Run on 3D Cube
+            </button>
+          </div>
+        </article>
+
+        <!-- 4. OLL Yellow Cross -->
+        <article class="lab-panel p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-3">
+              <div>
+                <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-amber-400">PHASE 02 · 2-LOOK OLL</span>
+                <h3 class="font-display font-bold text-lg mt-0.5">F (R U R' U') F'</h3>
+              </div>
+              <div class="cube-grid">
+                <div class="c-cell c-gray"></div><div class="c-cell c-yellow"></div><div class="c-cell c-gray"></div>
+                <div class="c-cell c-yellow"></div><div class="c-cell c-yellow"></div><div class="c-cell c-yellow"></div>
+                <div class="c-cell c-gray"></div><div class="c-cell c-yellow"></div><div class="c-cell c-gray"></div>
+              </div>
+            </div>
+            <p class="text-xs sm:text-sm leading-relaxed mb-4" style="color: var(--text-secondary);">
+              Classic top-cross builder — converts a horizontal yellow line into a complete top cross in 6 crisp turns.
+            </p>
+          </div>
+          <div class="space-y-2.5">
+            <div class="p-3 rounded-xl border flex items-center justify-between gap-2" style="background: var(--bg-input); border-color: var(--glass-border);">
+              <code class="font-mono text-sm font-bold text-amber-400">F R U R' U' F'</code>
+              <button type="button" data-copy-algo="F R U R' U' F'" class="copy-algo-btn font-mono text-[11px] hover:underline cursor-pointer" style="color: var(--text-secondary);">Copy</button>
+            </div>
+            <button type="button" data-run-algo="F R U R' U' F'" class="run-algo-btn btn-lab-outline w-full py-2 text-xs">
+              ▶ Run on 3D Cube
+            </button>
+          </div>
+        </article>
+
+        <!-- 5. PLL T-Perm -->
+        <article class="lab-panel p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-3">
+              <div>
+                <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-emerald-400">PHASE 03 · PLL</span>
+                <h3 class="font-display font-bold text-lg mt-0.5">PLL T-Permutation</h3>
+              </div>
+              <div class="cube-grid">
+                <div class="c-cell c-green"></div><div class="c-cell c-red"></div><div class="c-cell c-green"></div>
+                <div class="c-cell c-blue"></div><div class="c-cell c-yellow"></div><div class="c-cell c-blue"></div>
+                <div class="c-cell c-red"></div><div class="c-cell c-green"></div><div class="c-cell c-red"></div>
+              </div>
+            </div>
+            <p class="text-xs sm:text-sm leading-relaxed mb-4" style="color: var(--text-secondary);">
+              Swaps two adjacent right-side corners and two opposite edges cleanly. A staple sub-15 speedcubing PLL trigger.
+            </p>
+          </div>
+          <div class="space-y-2.5">
+            <div class="p-3 rounded-xl border flex items-center justify-between gap-2" style="background: var(--bg-input); border-color: var(--glass-border);">
+              <code class="font-mono text-xs font-bold text-emerald-400 truncate">R U R' U' R' F R2 U' R' U' R U R' F'</code>
+              <button type="button" data-copy-algo="R U R' U' R' F R2 U' R' U' R U R' F'" class="copy-algo-btn font-mono text-[11px] hover:underline shrink-0 cursor-pointer" style="color: var(--text-secondary);">Copy</button>
+            </div>
+            <button type="button" data-run-algo="R U R' U' R' F R2 U' R' U' R U R' F'" class="run-algo-btn btn-lab-outline w-full py-2 text-xs">
+              ▶ Run on 3D Cube
+            </button>
+          </div>
+        </article>
+
+        <!-- 6. PLL Ua-Perm -->
+        <article class="lab-panel p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-3">
+              <div>
+                <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-indigo-400">PHASE 03 · PLL EDGES</span>
+                <h3 class="font-display font-bold text-lg mt-0.5">PLL Ua-Permutation</h3>
+              </div>
+              <div class="cube-grid">
+                <div class="c-cell c-yellow"></div><div class="c-cell c-red"></div><div class="c-cell c-yellow"></div>
+                <div class="c-cell c-green"></div><div class="c-cell c-yellow"></div><div class="c-cell c-blue"></div>
+                <div class="c-cell c-yellow"></div><div class="c-cell c-yellow"></div><div class="c-cell c-yellow"></div>
+              </div>
+            </div>
+            <p class="text-xs sm:text-sm leading-relaxed mb-4" style="color: var(--text-secondary);">
+              Cycles three top-layer edges counter-clockwise using pure R and U moves — easy to memorize and super fast to execute.
+            </p>
+          </div>
+          <div class="space-y-2.5">
+            <div class="p-3 rounded-xl border flex items-center justify-between gap-2" style="background: var(--bg-input); border-color: var(--glass-border);">
+              <code class="font-mono text-xs font-bold text-indigo-400 truncate">R U' R U R U R U' R' U' R2</code>
+              <button type="button" data-copy-algo="R U' R U R U R U' R' U' R2" class="copy-algo-btn font-mono text-[11px] hover:underline shrink-0 cursor-pointer" style="color: var(--text-secondary);">Copy</button>
+            </div>
+            <button type="button" data-run-algo="R U' R U R U R U' R' U' R2" class="run-algo-btn btn-lab-outline w-full py-2 text-xs">
+              ▶ Run on 3D Cube
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         6. SINGMASTER NOTATION CHEAT SHEET
+         ========================================================================= -->
+    <section id="notation-guide" class="lab-panel p-6 sm:p-8 space-y-5">
+      <div>
+        <div class="font-mono text-[11px] font-bold uppercase tracking-[0.2em] mb-1.5" style="color: var(--accent-primary);">02 // Singmaster Notation Cheat Sheet</div>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight">
+          How to Read Rubik's Cube Moves (R, U, F, L, D, B)
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 text-xs">
+        <div class="p-3.5 rounded-xl border" style="background: var(--bg-input); border-color: var(--glass-border);">
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="font-mono text-base font-extrabold" style="color: var(--accent-primary);">R / R'</span>
+            <span class="w-3.5 h-3.5 rounded-sm bg-[#FF3B30] border border-black/30"></span>
+          </div>
+          <p class="font-semibold">Right Face (Red)</p>
+          <p class="mt-0.5 text-[11px]" style="color: var(--text-muted);">Clockwise = away from you; R' = toward you.</p>
+        </div>
+
+        <div class="p-3.5 rounded-xl border" style="background: var(--bg-input); border-color: var(--glass-border);">
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="font-mono text-base font-extrabold" style="color: var(--accent-primary);">L / L'</span>
+            <span class="w-3.5 h-3.5 rounded-sm bg-[#FF9500] border border-black/30"></span>
+          </div>
+          <p class="font-semibold">Left Face (Orange)</p>
+          <p class="mt-0.5 text-[11px]" style="color: var(--text-muted);">Clockwise = toward you; L' = away from you.</p>
+        </div>
+
+        <div class="p-3.5 rounded-xl border" style="background: var(--bg-input); border-color: var(--glass-border);">
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="font-mono text-base font-extrabold" style="color: var(--accent-primary);">U / U'</span>
+            <span class="w-3.5 h-3.5 rounded-sm bg-white border border-black/30"></span>
+          </div>
+          <p class="font-semibold">Up / Top (White)</p>
+          <p class="mt-0.5 text-[11px]" style="color: var(--text-muted);">Clockwise = leftwards; U' = rightwards.</p>
+        </div>
+
+        <div class="p-3.5 rounded-xl border" style="background: var(--bg-input); border-color: var(--glass-border);">
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="font-mono text-base font-extrabold" style="color: var(--accent-primary);">D / D'</span>
+            <span class="w-3.5 h-3.5 rounded-sm bg-[#FFD500] border border-black/30"></span>
+          </div>
+          <p class="font-semibold">Down / Base (Yellow)</p>
+          <p class="mt-0.5 text-[11px]" style="color: var(--text-muted);">Clockwise = rightwards; D' = leftwards.</p>
+        </div>
+
+        <div class="p-3.5 rounded-xl border" style="background: var(--bg-input); border-color: var(--glass-border);">
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="font-mono text-base font-extrabold" style="color: var(--accent-primary);">F / F'</span>
+            <span class="w-3.5 h-3.5 rounded-sm bg-[#00C853] border border-black/30"></span>
+          </div>
+          <p class="font-semibold">Front Face (Green)</p>
+          <p class="mt-0.5 text-[11px]" style="color: var(--text-muted);">Clockwise = right-down; F' = left-down.</p>
+        </div>
+
+        <div class="p-3.5 rounded-xl border" style="background: var(--bg-input); border-color: var(--glass-border);">
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="font-mono text-base font-extrabold" style="color: var(--accent-primary);">B / B'</span>
+            <span class="w-3.5 h-3.5 rounded-sm bg-[#2E62FF] border border-black/30"></span>
+          </div>
+          <p class="font-semibold">Back Face (Blue)</p>
+          <p class="mt-0.5 text-[11px]" style="color: var(--text-muted);">Clockwise looking at back; 2 = 180° turn.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         7. KOCIEMBA SOLVING SCIENCE + 7-QUESTION FAQ SIDE-BY-SIDE ON WIDE DESKTOP
+         ========================================================================= -->
+    <section class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+      <article class="xl:col-span-6 lab-panel p-6 sm:p-8 space-y-4">
+        <div>
+          <div class="font-mono text-[11px] font-bold uppercase tracking-[0.2em] mb-1.5" style="color: var(--accent-primary);">03 // Algorithm Science &amp; Guide</div>
+          <h2 class="font-display font-extrabold text-xl sm:text-2xl tracking-tight">
+            How Our 3D Rubik's Cube Solver Finds ~20-Move Solutions Instantly
+          </h2>
+        </div>
+
+        <div class="space-y-3.5 text-xs sm:text-sm leading-relaxed" style="color: var(--text-secondary);">
+          <p>
+            Whether you searched for a <strong style="color: var(--text-primary);">3D Rubik's Cube Solver</strong>, <strong style="color: var(--text-primary);">Rubic Qube Solver</strong>, <strong style="color: var(--text-primary);">Rubix Cube Solver 3×3</strong>, or <em>"cube solve kaise kare"</em>, Velqur delivers a <strong style="color: var(--text-primary);">Spin-Locked WebGL stage</strong>, 6 Face-Snap views, a synchronized 2D unfolded cube map, and a built-in <strong style="color: var(--text-primary);">live 3×3 camera scanner</strong> — zero app install needed.
+          </p>
+          <p>
+            <strong style="color: var(--text-primary);">God's Number (20) &amp; Kociemba Two-Phase Engine:</strong> Out of <code class="font-mono text-xs" style="color: var(--accent-primary);">43,252,003,274,489,856,000</code> legal 3×3 cube permutations, every valid scramble can be solved in 20 moves or fewer. Our non-blocking Web Worker computes ~18–22 move solutions locally in milliseconds.
+          </p>
+          <p>
+            <strong style="color: var(--text-primary);">Unsolvable State Guard:</strong> Before solving, Velqur validates exact 9/9 color counts, corner twist sum (`% 3 === 0`), edge flip sum (`% 2 === 0`), and swap parity — alerting you immediately if a corner was physically twisted.
+          </p>
+        </div>
+      </article>
+
+      <!-- Right: 7-Question FAQ Accordion (Synced 1:1 with JSON-LD FAQPage) -->
+      <div id="faq" class="xl:col-span-6 space-y-2.5">
+        <div class="px-1 mb-2">
+          <div class="font-mono text-[11px] font-bold uppercase tracking-[0.2em]" style="color: var(--accent-primary);">04 // Help &amp; Troubleshooting</div>
+          <h2 class="font-display font-extrabold text-xl sm:text-2xl tracking-tight mt-1">
+            Rubik's Cube Solver — FAQ
+          </h2>
+        </div>
+
+        <details class="lab-panel p-4 sm:p-5 group" open>
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-bold text-sm sm:text-[15px]">
+            <span>Can I solve my physical Rubik's Cube (Rubic Qube) using my phone camera?</span>
+            <svg class="w-4 h-4 faq-chevron shrink-0" style="color: var(--accent-primary);" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <p class="mt-2.5 pt-2.5 border-t text-xs sm:text-sm leading-relaxed" style="border-color: var(--glass-border); color: var(--text-secondary);">
+            Yes! Tap <strong style="color: var(--text-primary);">Scan Cube with Camera (3×3)</strong>, align each face inside the cyan 3×3 grid in even lighting, tap Capture Face, fix any red/orange glare with a single tap on the preview square, and apply all 6 faces straight to the 3D cube.
+          </p>
+        </details>
+
+        <details class="lab-panel p-4 sm:p-5 group">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-bold text-sm sm:text-[15px]">
+            <span>Does the Camera Cube Scanner upload my photos or video to any server?</span>
+            <svg class="w-4 h-4 faq-chevron shrink-0" style="color: var(--accent-primary);" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <p class="mt-2.5 pt-2.5 border-t text-xs sm:text-sm leading-relaxed" style="border-color: var(--glass-border); color: var(--text-secondary);">
+            Never. Every camera frame is sampled locally in temporary browser canvas memory just to read sticker RGB/HSV colors, and the Kociemba solver runs locally in a browser Web Worker.
+          </p>
+        </details>
+
+        <details class="lab-panel p-4 sm:p-5 group">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-bold text-sm sm:text-[15px]">
+            <span>What do R, U, F, L, D, B, ' and 2 mean in Rubik's Cube solutions?</span>
+            <svg class="w-4 h-4 faq-chevron shrink-0" style="color: var(--accent-primary);" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <p class="mt-2.5 pt-2.5 border-t text-xs sm:text-sm leading-relaxed" style="border-color: var(--glass-border); color: var(--text-secondary);">
+            Hold your cube with <strong style="color: var(--text-primary);">Green facing you</strong> and <strong style="color: var(--text-primary);">White on top</strong>. Each letter turns that face 90° clockwise looking at it. An apostrophe (<code class="font-mono">'</code>) means 90° counter-clockwise, and <code class="font-mono">2</code> means a 180° half turn.
+          </p>
+        </details>
+
+        <details class="lab-panel p-4 sm:p-5 group">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-bold text-sm sm:text-[15px]">
+            <span>Why can every 3×3 Rubik's Cube be solved in around 20 moves?</span>
+            <svg class="w-4 h-4 faq-chevron shrink-0" style="color: var(--accent-primary);" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <p class="mt-2.5 pt-2.5 border-t text-xs sm:text-sm leading-relaxed" style="border-color: var(--glass-border); color: var(--text-secondary);">
+            20 moves is mathematically proven as <em>God's Number</em> for a 3×3×3 cube. Our solver uses Kociemba's Two-Phase Algorithm to compute short ~18–22 move solutions in milliseconds.
+          </p>
+        </details>
+
+        <details class="lab-panel p-4 sm:p-5 group">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-bold text-sm sm:text-[15px]">
+            <span>Why does it say my cube state is invalid or unsolvable?</span>
+            <svg class="w-4 h-4 faq-chevron shrink-0" style="color: var(--accent-primary);" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <p class="mt-2.5 pt-2.5 border-t text-xs sm:text-sm leading-relaxed" style="border-color: var(--glass-border); color: var(--text-secondary);">
+            Check that all 6 color chips show <strong class="text-emerald-400">9/9</strong>. If counts are 9/9 and it still reports a twisted corner, flipped edge, or parity mismatch, compare your physical cube against the 2D Cube Map.
+          </p>
+        </details>
+
+        <details class="lab-panel p-4 sm:p-5 group">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-bold text-sm sm:text-[15px]">
+            <span>How should I hold my real cube while playing the animated solution?</span>
+            <svg class="w-4 h-4 faq-chevron shrink-0" style="color: var(--accent-primary);" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <p class="mt-2.5 pt-2.5 border-t text-xs sm:text-sm leading-relaxed" style="border-color: var(--glass-border); color: var(--text-secondary);">
+            Keep the <strong style="color: var(--text-primary);">Green center facing you</strong> and the <strong style="color: var(--text-primary);">White center on top</strong> throughout all moves. Set Speed to Slow (Learn) and follow the Plain-English Coach banner move by move.
+          </p>
+        </details>
+
+        <details class="lab-panel p-4 sm:p-5 group">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-bold text-sm sm:text-[15px]">
+            <span>Can I practice CFOP algorithms and time my solves here?</span>
+            <svg class="w-4 h-4 faq-chevron shrink-0" style="color: var(--accent-primary);" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <p class="mt-2.5 pt-2.5 border-t text-xs sm:text-sm leading-relaxed" style="border-color: var(--glass-border); color: var(--text-secondary);">
+            Yes! Tap <strong style="color: var(--text-primary);">Run on 3D Cube</strong> on any CFOP formula above, practice turns with keyboard keys (<code class="font-mono">R U F L D B</code>), and track Best &amp; Ao5 stats in the built-in Speedcube Timer.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <!-- More Free Tools Cross-Link Strip (Extensionless Canonical URLs) -->
+    <section class="lab-panel p-5 sm:p-6">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <h2 class="font-mono text-xs font-extrabold uppercase tracking-wider" style="color: var(--accent-primary);">More Free Client-Side Tools on tools.velqur.in</h2>
+        <a href="https://tools.velqur.in/" class="text-xs font-bold hover:underline" style="color: var(--text-primary);">View All Tools →</a>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 text-xs font-semibold">
+        <a href="https://tools.velqur.in/compress-pdf-photo" class="p-3 rounded-xl border hover:border-rose-400 transition-colors" style="background: var(--bg-input); border-color: var(--glass-border); color: var(--text-primary);">Compress PDF &amp; Photo</a>
+        <a href="https://tools.velqur.in/qr-studio" class="p-3 rounded-xl border hover:border-cyan-400 transition-colors" style="background: var(--bg-input); border-color: var(--glass-border); color: var(--text-primary);">UPI &amp; Logo QR</a>
+        <a href="https://tools.velqur.in/dev-utils" class="p-3 rounded-xl border hover:border-indigo-400 transition-colors" style="background: var(--bg-input); border-color: var(--glass-border); color: var(--text-primary);">Dev Workbench</a>
+        <a href="https://tools.velqur.in/ssh-tools" class="p-3 rounded-xl border hover:border-emerald-400 transition-colors" style="background: var(--bg-input); border-color: var(--glass-border); color: var(--text-primary);">250+ SSH Center</a>
+        <a href="https://tools.velqur.in/ai-prompts" class="p-3 rounded-xl border hover:border-fuchsia-400 transition-colors" style="background: var(--bg-input); border-color: var(--glass-border); color: var(--text-primary);">AI Prompt Lab</a>
+        <a href="https://tools.velqur.in/crypto-calculator" class="p-3 rounded-xl border hover:border-amber-400 transition-colors" style="background: var(--bg-input); border-color: var(--glass-border); color: var(--text-primary);">Crypto &amp; Indian SIP</a>
+      </div>
+    </section>
+
+    <!-- AUTO-ADJUSTING SPONSOR SLOT #2 (0px when unfilled, auto-fits any responsive ad size) -->
+    <div
+      id="cubeSponsorBottom"
+      data-sponsor-slot
+      class="sponsor-slot lab-panel text-center flex flex-col items-center justify-center w-full"
+      role="region"
+      aria-label="Sponsored Advertisement"
+      inert
+    >
+      <span class="font-mono text-[10px] tracking-widest uppercase mb-2" style="color: var(--text-muted);">Sponsored</span>
+      <ins
+        class="adsbygoogle w-full"
+        style="display:block"
+        data-ad-client="ca-pub-6277909939753506"
+        data-ad-slot="auto"
+        data-ad-format="auto"
+        data-full-width-responsive="true"
+      ></ins>
+    </div>
+
+  </main>
+
+  <!-- =========================================================================
+       LIVE CAMERA 3×3 COLOR SCANNER MODAL
+       ========================================================================= -->
+  <div id="camera-modal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/85 backdrop-blur-md p-3 sm:p-6">
+    <div class="lab-panel w-full max-w-xl overflow-hidden border border-sky-400/35 flex flex-col max-h-[94vh]" style="background: #0B1220; color: #F8FAFC;">
+      <div class="px-5 py-3.5 border-b border-white/10 flex items-center justify-between bg-black/40">
+        <div class="flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+          </span>
+          <div>
+            <h2 class="font-display font-bold text-white text-base leading-tight">Live Camera 3×3 Cube Scanner</h2>
+            <p id="cam-step-sub" class="text-[11px] text-slate-400">Step 1 of 6 · Align Green center in middle</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="btn-cam-flip" type="button" class="text-xs px-2.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/15 text-slate-200 font-semibold cursor-pointer" title="Switch Front / Rear Camera">
+            ↻ Flip
+          </button>
+          <button id="btn-cam-close" type="button" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-rose-500/30 text-slate-200 flex items-center justify-center cursor-pointer font-bold" aria-label="Close Camera">
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <div id="cam-face-tabs" class="px-4 py-2.5 bg-black/25 border-b border-white/5 flex flex-wrap gap-1.5 justify-center"></div>
+
+      <div class="p-4 sm:p-5 overflow-y-auto scroll-slim space-y-4">
+        <div class="text-xs bg-sky-500/12 border border-sky-400/25 text-sky-200 rounded-xl px-3.5 py-2.5 flex items-center gap-2.5">
+          <span class="text-sky-400 font-bold">🧭</span>
+          <span id="cam-guide-text">Hold <strong>Green</strong> facing camera with <strong>White</strong> on top.</span>
+        </div>
+
+        <div class="relative w-full aspect-[4/3] bg-black rounded-2xl overflow-hidden border border-white/15">
+          <video id="cam-video" autoplay playsinline muted class="w-full h-full object-cover"></video>
+          <canvas id="cam-sample-canvas" class="hidden"></canvas>
+
+          <div id="cam-reticle" class="cam-reticle">
+            <div class="cam-cell"><span class="cam-dot" data-dot="0"></span></div>
+            <div class="cam-cell"><span class="cam-dot" data-dot="1"></span></div>
+            <div class="cam-cell"><span class="cam-dot" data-dot="2"></span></div>
+            <div class="cam-cell"><span class="cam-dot" data-dot="3"></span></div>
+            <div class="cam-cell"><span class="cam-dot" data-dot="4"></span></div>
+            <div class="cam-cell"><span class="cam-dot" data-dot="5"></span></div>
+            <div class="cam-cell"><span class="cam-dot" data-dot="6"></span></div>
+            <div class="cam-cell"><span class="cam-dot" data-dot="7"></span></div>
+            <div class="cam-cell"><span class="cam-dot" data-dot="8"></span></div>
+          </div>
+
+          <div id="cam-error-box" class="hidden absolute inset-0 bg-[#070B14]/95 flex flex-col items-center justify-center p-6 text-center">
+            <div class="w-12 h-12 rounded-2xl bg-rose-500/15 text-rose-400 flex items-center justify-center text-xl mb-3">📷</div>
+            <p id="cam-error-msg" class="text-sm font-semibold text-white mb-2">Camera permission required</p>
+            <p class="text-xs text-slate-400 max-w-xs mb-4">Allow camera access in your browser bar, or close this window to paint directly on the spin-locked 3D cube.</p>
+            <button id="btn-cam-retry" type="button" class="btn-cobalt text-xs px-4 py-2">
+              ↻ Retry Camera
+            </button>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 bg-black/40 border border-white/10 rounded-2xl p-3.5">
+          <div class="flex items-center gap-3.5">
+            <div id="cam-captured-grid" class="grid grid-cols-3 gap-1.5 p-1.5 rounded-xl bg-black/80 border border-white/15 w-24 h-24 shrink-0"></div>
+            <div class="text-left">
+              <div class="text-xs font-bold text-white">Detected Face Preview</div>
+              <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">
+                Tap <strong>Capture Face</strong>, then tap any square on the left if warm lighting shifted red/orange.
+              </p>
+            </div>
+          </div>
+          <button id="btn-cam-capture" type="button" class="px-4 py-2.5 rounded-xl bg-white text-slate-900 font-bold text-xs w-full sm:w-auto shrink-0 cursor-pointer hover:bg-sky-50 transition">
+            ● Capture Face
+          </button>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2.5 pt-1">
+          <button id="btn-cam-apply-next" type="button" class="btn-solve-emerald flex-1 py-3 text-sm">
+            ✓ Apply Face &amp; Next
+          </button>
+          <button id="btn-cam-done" type="button" class="px-4 py-3 rounded-xl bg-white/10 hover:bg-white/15 text-slate-200 font-semibold text-xs cursor-pointer">
+            Finish &amp; Return
+          </button>
+        </div>
+      </div>
+    </div>
   </div>
+
+  <!-- =========================================================================
+       8. FULL-WIDTH EXECUTIVE FOOTER WITH OFFICIAL VELQUR LOGO
+       ========================================================================= -->
+  <footer class="mt-auto border-t w-full" style="border-color: var(--glass-border); background: var(--bg-nav);">
+    <div class="w-full max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12 py-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs" style="color: var(--text-muted);">
+      <div class="flex items-center gap-2.5">
+        <span class="brand-img-shell w-8 h-8 rounded-lg border flex items-center justify-center" style="width:32px;height:32px;background: var(--glass-subtle); border-color: var(--glass-border-hover);">
+          <img src="/logo.png" width="32" height="32" alt="Velqur Logo" loading="lazy" decoding="async" class="brand-img-live w-full h-full object-contain p-0.5" onload="this.classList.add('is-loaded')" onerror="this.style.display='none'" />
+          <span class="brand-img-fallback font-display font-extrabold text-xs cobalt-gradient-text">V</span>
+        </span>
+        <p>
+          © 2026 <a href="https://velqur.in/" class="font-semibold hover:underline" style="color: var(--accent-primary);">Velqur</a> · 3D Rubik's Cube Solver on <a href="https://tools.velqur.in/" class="font-semibold hover:underline" style="color: var(--text-primary);">tools.velqur.in/rubikqube</a>
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-4">
+        <a href="https://haalchaal.velqur.in/" class="hover:text-sky-400 transition-colors">Haal Chaal App</a>
+        <a href="https://velqur.in/privacy.html" class="hover:text-sky-400 transition-colors">Privacy Policy</a>
+        <a href="https://velqur.in/terms.html" class="hover:text-sky-400 transition-colors">Terms</a>
+        <a href="mailto:customerservice@velqur.in" class="font-mono hover:underline" style="color: var(--accent-primary);">customerservice@velqur.in</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Three.js Import Map -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+
+  <!-- UI Shell, Theme Sync, Toast, Hashless Scroll & Deferred AdSense Script -->
+  <script>
+    (function () {
+      'use strict';
+
+      const toastContainer = document.getElementById('toastContainer');
+      const isCrawler = document.documentElement.classList.contains('is-crawler');
+
+      window.showCubeToast = function (message, type = 'info') {
+        if (!toastContainer) return;
+        const styles = {
+          success: 'bg-emerald-600 text-white border-emerald-500',
+          error: 'bg-rose-600 text-white border-rose-500',
+          info: 'bg-slate-900 text-white border-sky-500/40',
+          warning: 'bg-amber-500 text-slate-950 border-amber-400',
+        };
+        const toast = document.createElement('div');
+        toast.className = `pointer-events-auto px-4 py-3 rounded-2xl border shadow-xl text-xs sm:text-sm font-semibold flex items-center gap-2.5 transition-all duration-300 translate-y-2 opacity-0 ${styles[type] || styles.info}`;
+        toast.textContent = message;
+        toastContainer.appendChild(toast);
+        requestAnimationFrame(() => toast.classList.remove('translate-y-2', 'opacity-0'));
+        setTimeout(() => {
+          toast.classList.add('translate-y-2', 'opacity-0');
+          setTimeout(() => toast.remove(), 300);
+        }, 3000);
+      };
+
+      window.safeCopyText = function (text) {
+        return new Promise((resolve, reject) => {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            document.execCommand('copy');
+            resolve();
+          } catch (e) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(text).then(resolve).catch(reject);
+            } else {
+              reject(e);
+            }
+          } finally {
+            document.body.removeChild(ta);
+          }
+        });
+      };
+
+      /* Clean Hashless Smooth Scrolling (Preserves ?state= share links) */
+      document.querySelectorAll('a[data-scroll-target]').forEach((a) => {
+        a.addEventListener('click', (e) => {
+          const id = a.getAttribute('data-scroll-target');
+          const el = id ? document.getElementById(id) : null;
+          if (!el) return;
+          e.preventDefault();
+          window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - 76), behavior: 'smooth' });
+          try {
+            if (window.location.hash && !window.location.hash.startsWith('#state=')) {
+              window.history.replaceState(null, '', window.location.pathname + window.location.search);
+            }
+          } catch (_) {}
+          setDrawer(false);
+        });
+      });
+
+      /* Brand Image Hydration & Scroll Progress */
+      document.querySelectorAll('.brand-img-live').forEach((img) => {
+        if (img.complete && img.naturalWidth > 0) img.classList.add('is-loaded');
+      });
+
+      const progressBar = document.getElementById('scrollProgress');
+      window.addEventListener('scroll', () => {
+        if (!progressBar) return;
+        const st = window.scrollY || document.documentElement.scrollTop;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        progressBar.style.width = `${max > 0 ? Math.min(100, (st / max) * 100).toFixed(1) : 0}%`;
+      }, { passive: true });
+
+      /* Dual Theme Sync (`hc_theme`) */
+      const htmlEl = document.documentElement;
+      const themeBtn = document.getElementById('themeToggleBtn');
+      const sunIcon = document.getElementById('sunIcon');
+      const moonIcon = document.getElementById('moonIcon');
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]');
+
+      function applyTheme(isDark) {
+        htmlEl.classList.toggle('dark', isDark);
+        htmlEl.setAttribute('data-theme', isDark ? 'dark' : 'light');
+        sunIcon?.classList.toggle('hidden', !isDark);
+        moonIcon?.classList.toggle('hidden', isDark);
+        if (metaThemeColor) metaThemeColor.setAttribute('content', isDark ? '#070B14' : '#F3F6FC');
+      }
+      applyTheme(htmlEl.getAttribute('data-theme') !== 'light');
+      themeBtn?.addEventListener('click', () => {
+        const isDark = htmlEl.getAttribute('data-theme') === 'light';
+        applyTheme(isDark);
+        try { localStorage.setItem('hc_theme', isDark ? 'dark' : 'light'); } catch (_) {}
+      });
+
+      /* Mobile Drawer */
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const mobileIcon = document.getElementById('mobileMenuIcon');
+      const MENU_SVG = '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>';
+      const CLOSE_SVG = '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>';
+
+      function setDrawer(open) {
+        mobileDrawer?.classList.toggle('open', open);
+        mobileBtn?.setAttribute('aria-expanded', String(open));
+        if (mobileIcon) mobileIcon.innerHTML = open ? CLOSE_SVG : MENU_SVG;
+      }
+      mobileBtn?.addEventListener('click', () => setDrawer(!mobileDrawer?.classList.contains('open')));
+
+      /* Copy CFOP Algo Buttons */
+      document.querySelectorAll('.copy-algo-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const algo = btn.getAttribute('data-copy-algo') || '';
+          window.safeCopyText(algo).then(() => {
+            window.showCubeToast(`Copied algorithm: ${algo}`, 'success');
+          });
+        });
+      });
+
+      /* Deferred AdSense + WCAG-Safe 0px-to-Auto Multi-Slot Engine */
+      const sponsorSlots = Array.from(document.querySelectorAll('[data-sponsor-slot]'));
+      if (sponsorSlots.length && !isCrawler) {
+        const inspectSlot = (slot) => {
+          const adIns = slot.querySelector('ins.adsbygoogle');
+          if (!adIns) return;
+          const status = adIns.getAttribute('data-ad-status');
+          const iframe = adIns.querySelector('iframe');
+          const iframeH = iframe ? iframe.getBoundingClientRect().height : 0;
+          const filled = status === 'filled' || (status !== 'unfilled' && iframeH > 12);
+          slot.classList.toggle('is-filled', Boolean(filled));
+          slot.inert = !filled;
+        };
+
+        sponsorSlots.forEach((slot) => {
+          const adIns = slot.querySelector('ins.adsbygoogle');
+          if (adIns && 'MutationObserver' in window) {
+            new MutationObserver(() => inspectSlot(slot)).observe(adIns, {
+              attributes: true,
+              attributeFilter: ['data-ad-status', 'style'],
+              childList: true,
+              subtree: true,
+            });
+          }
+          if (adIns && 'ResizeObserver' in window) {
+            new ResizeObserver(() => inspectSlot(slot)).observe(adIns);
+          }
+        });
+
+        let adsBooted = false;
+        const bootAdSense = () => {
+          if (adsBooted) return;
+          adsBooted = true;
+          ['scroll', 'pointerdown', 'keydown'].forEach((ev) => window.removeEventListener(ev, bootAdSense));
+          const s = document.createElement('script');
+          s.async = true;
+          s.crossOrigin = 'anonymous';
+          s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6277909939753506';
+          s.onload = () => {
+            sponsorSlots.forEach((slot) => {
+              try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (_) {}
+              window.setTimeout(() => inspectSlot(slot), 1600);
+              window.setTimeout(() => inspectSlot(slot), 4200);
+            });
+          };
+          document.head.appendChild(s);
+        };
+
+        ['scroll', 'pointerdown', 'keydown'].forEach((ev) => window.addEventListener(ev, bootAdSense, { passive: true, once: true }));
+        window.addEventListener('load', () => window.setTimeout(bootAdSense, 2800), { once: true });
+      }
+    })();
+  </script>
+
+  <!-- Main Three.js 3D Rubik's Cube Engine, Kociemba Worker, Camera Scanner & Pro Timer -->
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+    import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+    import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+
+    /* =========================================================================
+       1. CANONICAL CUBE CONSTANTS & PLAIN-ENGLISH MOVE TRANSLATOR
+       ========================================================================= */
+    const FACE_HEX = { U: 0xFFFFFF, D: 0xFFD500, R: 0xFF3B30, L: 0xFF9500, F: 0x00C853, B: 0x2E62FF };
+    const FACE_CSS = { U: '#FFFFFF', D: '#FFD500', R: '#FF3B30', L: '#FF9500', F: '#00C853', B: '#2E62FF' };
+    const FACE_NAME = { U: 'White', D: 'Yellow', R: 'Red', L: 'Orange', F: 'Green', B: 'Blue' };
+    const FACE_DESC = {
+      U: 'Top face (White)',
+      D: 'Bottom face (Yellow)',
+      R: 'Right face (Red)',
+      L: 'Left face (Orange)',
+      F: 'Front face (Green)',
+      B: 'Back face (Blue)',
+    };
+    const FACE_TITLE = {
+      F: 'Front (Green)', R: 'Right (Red)', B: 'Back (Blue)',
+      L: 'Left (Orange)', U: 'Top (White)', D: 'Bottom (Yellow)', ISO: '3D Isometric',
+    };
+    const PALETTE_ORDER = ['U', 'D', 'F', 'B', 'R', 'L'];
+    const HEX2LETTER = {};
+    for (const [k, v] of Object.entries(FACE_HEX)) HEX2LETTER[v] = k;
+
+    const DIRS = [
+      new THREE.Vector3(1, 0, 0), new THREE.Vector3(-1, 0, 0),
+      new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, -1, 0),
+      new THREE.Vector3(0, 0, 1), new THREE.Vector3(0, 0, -1),
+    ];
+    const MOVES = {
+      U: { a: 'y', s: 1 }, D: { a: 'y', s: -1 },
+      R: { a: 'x', s: 1 }, L: { a: 'x', s: -1 },
+      F: { a: 'z', s: 1 }, B: { a: 'z', s: -1 },
+    };
+    const GRID = {
+      U: { axis: 'y', s: 1,  rc: (r, c) => ({ x: c - 1, y: 1,  z: r - 1 }) },
+      R: { axis: 'x', s: 1,  rc: (r, c) => ({ x: 1,  y: 1 - r, z: 1 - c }) },
+      F: { axis: 'z', s: 1,  rc: (r, c) => ({ x: c - 1, y: 1 - r, z: 1 }) },
+      D: { axis: 'y', s: -1, rc: (r, c) => ({ x: c - 1, y: -1, z: 1 - r }) },
+      L: { axis: 'x', s: -1, rc: (r, c) => ({ x: -1, y: 1 - r, z: c - 1 }) },
+      B: { axis: 'z', s: -1, rc: (r, c) => ({ x: 1 - c, y: 1 - r, z: -1 }) },
+    };
+    const CAMERA_PRESETS = {
+      F:   new THREE.Vector3(0, 0.35, 6.2),
+      R:   new THREE.Vector3(6.2, 0.35, 0),
+      B:   new THREE.Vector3(0, 0.35, -6.2),
+      L:   new THREE.Vector3(-6.2, 0.35, 0),
+      U:   new THREE.Vector3(0, 6.2, 0.45),
+      D:   new THREE.Vector3(0, -6.2, 0.45),
+      ISO: new THREE.Vector3(4.1, 3.2, 4.9),
+    };
+    const PATTERNS = {
+      superflip:  { name: 'Superflip (20-Move Classic)', seq: "U R2 F B R B2 R U2 L B2 R U' D' R2 F R' L B2 U2 F2" },
+      checker:    { name: 'Checkerboard Pattern',        seq: 'R2 L2 U2 D2 F2 B2' },
+      cubeincube: { name: 'Cube-in-Cube Pattern',      seq: "F L F U' R U F2 L2 U' L' B D' B' L2 U" },
+    };
+
+    const PLAY_SVG = '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+    const PAUSE_SVG = '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>';
+    const LOCK_SVG = '<svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>';
+    const SPIN_SVG = '<svg class="w-3 h-3 spin-slow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9"/><polyline points="21 3 21 9 15 9"/></svg>';
+
+    const invert = (t) => (t.endsWith("'") ? t.slice(0, -1) : t.endsWith('2') ? t : t + "'");
+
+    function describeMovePlain(token) {
+      if (!token) return 'Ready to solve.';
+      const face = token[0];
+      const suf = token.slice(1);
+      const faceStr = FACE_DESC[face] || face;
+      if (suf === "'") return `Turn ${faceStr} 90° counter-clockwise`;
+      if (suf === '2') return `Turn ${faceStr} 180° (half turn)`;
+      return `Turn ${faceStr} 90° clockwise`;
+    }
+
+    /* =========================================================================
+       2. DOM REFERENCES & STATE
+       ========================================================================= */
+    const wrap = document.getElementById('stage-wrap');
+    const canvas = document.getElementById('cube-canvas');
+    const statusBox = document.getElementById('status-box');
+    const solveBtn = document.getElementById('btn-solve');
+    const scrambleBtn = document.getElementById('btn-scramble');
+    const resetBtn = document.getElementById('btn-reset');
+    const copyLinkBtn = document.getElementById('btn-copy-link');
+    const shareTopBtn = document.getElementById('btn-share-top');
+    const undoBtn = document.getElementById('btn-undo-paint');
+    const fillFaceBtn = document.getElementById('btn-fill-face');
+    const copyAlgoBtn = document.getElementById('btn-copy-algo');
+    const autoRotBtn = document.getElementById('btn-autorotate');
+    const autoRotIcon = document.getElementById('autorotate-icon');
+    const autoRotLabel = document.getElementById('autorotate-label');
+    const currentFacePill = document.getElementById('current-face-pill');
+    const solState = document.getElementById('sol-state');
+    const solEmpty = document.getElementById('solution-empty');
+    const movesBox = document.getElementById('solution-moves');
+    const playProgress = document.getElementById('play-progress');
+    const speedSelect = document.getElementById('speed-select');
+    const coachBadge = document.getElementById('move-coach-badge');
+    const coachText = document.getElementById('move-coach-text');
+    const pbFirst = document.getElementById('pb-first');
+    const pbPrev = document.getElementById('pb-prev');
+    const pbPlay = document.getElementById('pb-play');
+    const pbNext = document.getElementById('pb-next');
+    const pbLast = document.getElementById('pb-last');
+
+    let animating = false;
+    let playing = false;
+    let autoRotateEnabled = false;
+    let focusedFace = 'ISO';
+    let solution = [];
+    let solIdx = 0;
+    let selectedColor = 'F';
+    const paintUndoStack = [];
+
+    let camGlideStart = null;
+    let camGlideEnd = null;
+    let camGlideT = 1;
+
+    function setCoach(badge, text) {
+      if (coachBadge) coachBadge.textContent = badge;
+      if (coachText) coachText.textContent = text;
+    }
+
+    function setStatus(msg, type = 'info') {
+      const colors = { info: 'bg-amber-400', ok: 'bg-emerald-400', err: 'bg-rose-500' };
+      statusBox.className = 'mt-4 text-xs font-semibold rounded-xl px-3.5 py-3 border leading-relaxed ' +
+        (type === 'err' ? 'border-rose-500/50' : type === 'ok' ? 'border-emerald-400/45' : '');
+      if (type === 'info') statusBox.style.borderColor = 'var(--glass-border)';
+      statusBox.innerHTML = '';
+      const dot = document.createElement('span');
+      dot.className = 'pulse-dot inline-block w-2 h-2 rounded-full mr-2 ' + colors[type];
+      const txt = document.createElement('span');
+      txt.textContent = msg;
+      statusBox.append(dot, txt);
+    }
+
+    function setButtons(on) {
+      [solveBtn, scrambleBtn, resetBtn].forEach((b) => { if (b) b.disabled = !on; });
+      document.querySelectorAll('.turn-key, .pattern-btn, .run-algo-btn').forEach((b) => { b.disabled = !on; });
+      refreshPlayback();
+    }
+
+    function refreshPlayback() {
+      const has = solution.length > 0;
+      pbFirst.disabled = pbPrev.disabled = !has || solIdx === 0 || animating;
+      pbNext.disabled = pbLast.disabled = !has || solIdx === solution.length || animating;
+      pbPlay.disabled = !has || (animating && !playing);
+      copyAlgoBtn.disabled = !has;
+      pbPlay.innerHTML = playing ? PAUSE_SVG : PLAY_SVG;
+      if (has) {
+        playProgress.textContent = `Step ${solIdx} / ${solution.length}`;
+        if (!playing && !animating) {
+          if (solIdx === solution.length) setCoach('SOLVED', 'Cube solved! Every face matches.');
+          else setCoach(solution[solIdx], `Next: ${describeMovePlain(solution[solIdx])}`);
+        }
+      }
+      document.querySelectorAll('.move-chip').forEach((c, j) => {
+        c.classList.toggle('done', j < solIdx);
+        if (!playing && !animating) c.classList.remove('now');
+      });
+    }
+
+    /* =========================================================================
+       3. THREE.JS 3D CUBE SCENE (Canonical World Axes)
+       ========================================================================= */
+    let renderer;
+    try {
+      renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+    } catch (e) {
+      setStatus('WebGL is not supported in this browser. Please use Chrome, Edge, or Safari.', 'err');
+      throw e;
+    }
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.toneMapping = THREE.NeutralToneMapping ?? THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.16;
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(36, 1, 0.1, 100);
+    camera.position.copy(CAMERA_PRESETS.ISO);
+
+    const controls = new OrbitControls(camera, canvas);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.08;
+    controls.enablePan = false;
+    controls.minDistance = 3.8;
+    controls.maxDistance = 11.5;
+    controls.autoRotate = false;
+    controls.autoRotateSpeed = 1.5;
+    controls.addEventListener('start', () => { camGlideT = 1; });
+
+    const pmrem = new THREE.PMREMGenerator(renderer);
+    scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.06).texture;
+
+    scene.add(new THREE.AmbientLight(0xffffff, 0.42));
+    const keyLight = new THREE.DirectionalLight(0xffffff, 1.55); keyLight.position.set(5, 9, 6); scene.add(keyLight);
+    const rimLight = new THREE.DirectionalLight(0x93C5FD, 0.85); rimLight.position.set(-7, -4, -6); scene.add(rimLight);
+    const fillLight = new THREE.PointLight(0x38BDF8, 8, 28); fillLight.position.set(-4, 4, 6); scene.add(fillLight);
+
+    const cubeGroup = new THREE.Group();
+    scene.add(cubeGroup);
+
+    function roundedRectShape(w, h, r) {
+      const s = new THREE.Shape();
+      const x = -w / 2, y = -h / 2;
+      s.moveTo(x + r, y);
+      s.lineTo(x + w - r, y); s.quadraticCurveTo(x + w, y, x + w, y + r);
+      s.lineTo(x + w, y + h - r); s.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+      s.lineTo(x + r, y + h); s.quadraticCurveTo(x, y + h, x, y + h - r);
+      s.lineTo(x, y + r); s.quadraticCurveTo(x, y, x + r, y);
+      return s;
+    }
+
+    const frameGeo = new RoundedBoxGeometry(0.98, 0.98, 0.98, 4, 0.09);
+    const stickerGeo = new THREE.ShapeGeometry(roundedRectShape(0.81, 0.81, 0.14), 6);
+    const frameMat = new THREE.MeshPhysicalMaterial({
+      color: 0x060911, roughness: 0.28, metalness: 0.14,
+      clearcoat: 0.9, clearcoatRoughness: 0.20, envMapIntensity: 0.80,
+    });
+
+    const cubies = [];
+    const stickerMeshes = [];
+
+    function orientSticker(mesh, d) {
+      const o = 0.502;
+      if (d.x === 1) { mesh.position.set(o, 0, 0); mesh.rotation.y = Math.PI / 2; }
+      else if (d.x === -1) { mesh.position.set(-o, 0, 0); mesh.rotation.y = -Math.PI / 2; }
+      else if (d.y === 1) { mesh.position.set(0, o, 0); mesh.rotation.x = -Math.PI / 2; }
+      else if (d.y === -1) { mesh.position.set(0, -o, 0); mesh.rotation.x = Math.PI / 2; }
+      else if (d.z === 1) { mesh.position.set(0, 0, o); }
+      else { mesh.position.set(0, 0, -o); mesh.rotation.y = Math.PI; }
+    }
+    function letterForDir(d) {
+      if (d.y === 1) return 'U';
+      if (d.y === -1) return 'D';
+      if (d.x === 1) return 'R';
+      if (d.x === -1) return 'L';
+      if (d.z === 1) return 'F';
+      return 'B';
+    }
+
+    for (let x = -1; x <= 1; x++) {
+      for (let y = -1; y <= 1; y++) {
+        for (let z = -1; z <= 1; z++) {
+          const g = new THREE.Group();
+          g.position.set(x, y, z);
+          g.add(new THREE.Mesh(frameGeo, frameMat));
+          const stickers = [];
+          DIRS.forEach((d) => {
+            const outward = (d.x !== 0 && d.x === x) || (d.y !== 0 && d.y === y) || (d.z !== 0 && d.z === z);
+            if (!outward) return;
+            const letter = letterForDir(d);
+            const mat = new THREE.MeshPhysicalMaterial({
+              color: FACE_HEX[letter], roughness: 0.16, metalness: 0.0,
+              clearcoat: 1.0, clearcoatRoughness: 0.08, envMapIntensity: 0.55,
+            });
+            const sm = new THREE.Mesh(stickerGeo, mat);
+            orientSticker(sm, d);
+            sm.userData.sticker = { cubie: g, dir: d.clone(), mesh: sm };
+            g.add(sm);
+            stickers.push(sm.userData.sticker);
+            stickerMeshes.push(sm);
+          });
+          g.userData.stickers = stickers;
+          cubeGroup.add(g);
+          cubies.push(g);
+        }
+      }
+    }
+
+    /* =========================================================================
+       4. CAMERA FACE-SNAP, SPIN LOCK & RENDER LOOP
+       ========================================================================= */
+    function snapCameraToFace(faceKey) {
+      const target = CAMERA_PRESETS[faceKey];
+      if (!target) return;
+      focusedFace = faceKey;
+      if (autoRotateEnabled) setAutoRotate(false);
+
+      camGlideStart = camera.position.clone();
+      camGlideEnd = target.clone();
+      camGlideT = 0;
+
+      document.querySelectorAll('.face-btn[data-face]').forEach((b) => {
+        b.classList.toggle('active', b.dataset.face === faceKey);
+      });
+      currentFacePill.textContent = `Viewing: ${FACE_TITLE[faceKey] || faceKey}`;
+      highlightFocusedNetFace();
+    }
+
+    function setAutoRotate(enabled) {
+      autoRotateEnabled = enabled;
+      controls.autoRotate = enabled;
+      autoRotIcon.innerHTML = enabled ? SPIN_SVG : LOCK_SVG;
+      autoRotLabel.textContent = enabled ? 'Auto-Spin ON' : 'Spin Locked';
+      autoRotBtn.classList.toggle('active', !enabled);
+    }
+
+    autoRotBtn.addEventListener('click', () => setAutoRotate(!autoRotateEnabled));
+    document.querySelectorAll('.face-btn[data-face]').forEach((btn) => {
+      btn.addEventListener('click', () => snapCameraToFace(btn.dataset.face));
+    });
+
+    function resize() {
+      const w = wrap.clientWidth, h = wrap.clientHeight;
+      if (!w || !h) return;
+      renderer.setSize(w, h, false);
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+    }
+    new ResizeObserver(resize).observe(wrap);
+    window.addEventListener('resize', resize);
+    resize();
+
+    function tick() {
+      requestAnimationFrame(tick);
+      if (camGlideT < 1 && camGlideStart && camGlideEnd) {
+        camGlideT = Math.min(1, camGlideT + 0.08);
+        const eased = 1 - Math.pow(1 - camGlideT, 3);
+        camera.position.lerpVectors(camGlideStart, camGlideEnd, eased);
+        camera.lookAt(0, 0, 0);
+      }
+      controls.update();
+      renderer.render(scene, camera);
+    }
+    tick();
+
+    /* =========================================================================
+       5. PALETTE, 2D NET, FILL FACE & BIDIRECTIONAL SYNC
+       ========================================================================= */
+    const paletteEl = document.getElementById('palette');
+    const swatchCountEls = {};
+
+    PALETTE_ORDER.forEach((letter) => {
+      const cssHex = FACE_CSS[letter];
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'swatch' + (letter === selectedColor ? ' active' : '');
+      b.style.background = cssHex;
+      b.style.setProperty('--glow', cssHex + '99');
+      b.style.color = (letter === 'U' || letter === 'D') ? '#111827' : '#FFFFFF';
+      b.title = `${FACE_NAME[letter]} (${letter} face)`;
+
+      const nameSpan = document.createElement('span');
+      nameSpan.textContent = FACE_NAME[letter];
+
+      const countSpan = document.createElement('span');
+      countSpan.className = 'swatch-count good';
+      countSpan.textContent = '9/9';
+      swatchCountEls[letter] = countSpan;
+
+      b.append(nameSpan, countSpan);
+      b.addEventListener('click', () => {
+        selectedColor = letter;
+        if (autoRotateEnabled) setAutoRotate(false);
+        paletteEl.querySelectorAll('.swatch').forEach((x) => x.classList.remove('active'));
+        b.classList.add('active');
+      });
+      paletteEl.appendChild(b);
+    });
+
+    const netContainer = document.getElementById('cube-2d-net');
+    const netFaceEls = {};
+    const netTileEls = {};
+    const NET_LAYOUT = [null, 'U', null, null, 'L', 'F', 'R', 'B', null, 'D', null, null];
+
+    function build2DNet() {
+      netContainer.innerHTML = '';
+      NET_LAYOUT.forEach((face) => {
+        if (!face) { netContainer.appendChild(document.createElement('div')); return; }
+        const faceBox = document.createElement('div');
+        faceBox.className = 'net-face';
+        faceBox.title = `${FACE_TITLE[face]} — tap outer tiles to paint`;
+        netFaceEls[face] = faceBox;
+
+        for (let r = 0; r < 3; r++) {
+          for (let c = 0; c < 3; c++) {
+            const tile = document.createElement('button');
+            tile.type = 'button';
+            const isCenter = r === 1 && c === 1;
+            tile.className = 'net-tile' + (isCenter ? ' center' : '');
+            tile.style.backgroundColor = FACE_CSS[face];
+            tile.addEventListener('click', () => {
+              if (animating) return;
+              if (isCenter) {
+                snapCameraToFace(face);
+                setStatus(`Snapped camera to ${FACE_TITLE[face]} (center stays locked).`, 'info');
+                return;
+              }
+              paintFaceletAt(face, r, c, selectedColor, true);
+              snapCameraToFace(face);
+            });
+            netTileEls[`${face}-${r}-${c}`] = tile;
+            faceBox.appendChild(tile);
+          }
+        }
+        netContainer.appendChild(faceBox);
+      });
+      highlightFocusedNetFace();
+    }
+
+    function highlightFocusedNetFace() {
+      for (const [f, el] of Object.entries(netFaceEls)) {
+        el.classList.toggle('focused', f === focusedFace);
+      }
+    }
+
+    const _v = new THREE.Vector3();
+    function findStickerAt(g, axis, sign) {
+      return g.userData.stickers.find((s) => {
+        _v.copy(s.dir).applyQuaternion(g.quaternion);
+        const wx = Math.round(_v.x), wy = Math.round(_v.y), wz = Math.round(_v.z);
+        return (axis === 'x' && wx === sign && wy === 0 && wz === 0) ||
+               (axis === 'y' && wy === sign && wx === 0 && wz === 0) ||
+               (axis === 'z' && wz === sign && wx === 0 && wy === 0);
+      });
+    }
+
+    function getStickerObjectAt(face, r, c) {
+      const g = GRID[face];
+      const p = g.rc(r, c);
+      const cubie = cubies.find(
+        (o) => Math.round(o.position.x) === p.x && Math.round(o.position.y) === p.y && Math.round(o.position.z) === p.z
+      );
+      return cubie ? findStickerAt(cubie, g.axis, g.s) : null;
+    }
+
+    function paintFaceletAt(face, r, c, colorLetter, recordUndo = false) {
+      const st = getStickerObjectAt(face, r, c);
+      if (!st) return;
+      const prevLetter = HEX2LETTER[st.mesh.material.color.getHex()];
+      if (prevLetter === colorLetter) return;
+      if (recordUndo) {
+        paintUndoStack.push({ face, r, c, prevLetter });
+        undoBtn.disabled = false;
+      }
+      st.mesh.material.color.setHex(FACE_HEX[colorLetter]);
+      clearSolution();
+      syncNetAndCounts();
+    }
+
+    function readFacelets() {
+      let str = '';
+      for (const f of ['U', 'R', 'F', 'D', 'L', 'B']) {
+        for (let r = 0; r < 3; r++) {
+          for (let c = 0; c < 3; c++) {
+            const st = getStickerObjectAt(f, r, c);
+            const letter = st ? HEX2LETTER[st.mesh.material.color.getHex()] : null;
+            if (!letter) return { error: 'Could not read a sticker — please press Reset Solved.' };
+            str += letter;
+          }
+        }
+      }
+      return { str };
+    }
+
+    function syncNetAndCounts() {
+      const counts = { U: 0, D: 0, F: 0, B: 0, R: 0, L: 0 };
+      for (const f of ['U', 'R', 'F', 'D', 'L', 'B']) {
+        for (let r = 0; r < 3; r++) {
+          for (let c = 0; c < 3; c++) {
+            const st = getStickerObjectAt(f, r, c);
+            const letter = st ? HEX2LETTER[st.mesh.material.color.getHex()] : f;
+            counts[letter] = (counts[letter] || 0) + 1;
+            const tile = netTileEls[`${f}-${r}-${c}`];
+            if (tile) tile.style.backgroundColor = FACE_CSS[letter];
+          }
+        }
+      }
+      for (const letter of PALETTE_ORDER) {
+        const el = swatchCountEls[letter];
+        if (!el) continue;
+        const n = counts[letter] || 0;
+        el.textContent = `${n}/9`;
+        el.className = 'swatch-count ' + (n === 9 ? 'good' : 'bad');
+      }
+    }
+
+    function paintSolved() {
+      const v = new THREE.Vector3();
+      cubies.forEach((g) => {
+        g.userData.stickers.forEach((s) => {
+          v.copy(s.dir).applyQuaternion(g.quaternion);
+          const d = new THREE.Vector3(Math.round(v.x), Math.round(v.y), Math.round(v.z));
+          s.mesh.material.color.setHex(FACE_HEX[letterForDir(d)]);
+        });
+      });
+      paintUndoStack.length = 0;
+      undoBtn.disabled = true;
+      syncNetAndCounts();
+    }
+
+    fillFaceBtn.addEventListener('click', () => {
+      if (animating) return;
+      const targetFace = focusedFace === 'ISO' ? 'F' : focusedFace;
+      for (let r = 0; r < 3; r++) {
+        for (let c = 0; c < 3; c++) {
+          if (r === 1 && c === 1) continue;
+          paintFaceletAt(targetFace, r, c, selectedColor, true);
+        }
+      }
+      setStatus(`Filled outer tiles of ${FACE_TITLE[targetFace]} with ${FACE_NAME[selectedColor]}.`, 'info');
+    });
+
+    undoBtn.addEventListener('click', () => {
+      if (animating || !paintUndoStack.length) return;
+      const last = paintUndoStack.pop();
+      paintFaceletAt(last.face, last.r, last.c, last.prevLetter, false);
+      undoBtn.disabled = paintUndoStack.length === 0;
+      setStatus('Undid last sticker change.', 'info');
+    });
+
+    build2DNet();
+    syncNetAndCounts();
+
+    /* =========================================================================
+       6. CLICK-TO-PAINT ON 3D CUBE
+       ========================================================================= */
+    const ray = new THREE.Raycaster();
+    const ptr = new THREE.Vector2();
+    let downInfo = null;
+
+    canvas.addEventListener('pointerdown', (e) => {
+      downInfo = { x: e.clientX, y: e.clientY, t: performance.now() };
+    });
+
+    canvas.addEventListener('pointerup', (e) => {
+      if (!downInfo) return;
+      const moved = Math.hypot(e.clientX - downInfo.x, e.clientY - downInfo.y);
+      const dt = performance.now() - downInfo.t;
+      downInfo = null;
+      if (moved > 8 || dt > 420 || animating) return;
+
+      const r = canvas.getBoundingClientRect();
+      ptr.x = ((e.clientX - r.left) / r.width) * 2 - 1;
+      ptr.y = -((e.clientY - r.top) / r.height) * 2 + 1;
+      ray.setFromCamera(ptr, camera);
+      const hits = ray.intersectObjects(stickerMeshes, false);
+      if (!hits.length) return;
+
+      if (autoRotateEnabled) setAutoRotate(false);
+      const st = hits[0].object.userData.sticker;
+      const p = st.cubie.position;
+      const isCenter = (Math.abs(Math.round(p.x)) + Math.abs(Math.round(p.y)) + Math.abs(Math.round(p.z))) === 1;
+      if (isCenter) {
+        setStatus('Center stickers stay locked because they define each face.', 'info');
+        return;
+      }
+
+      let foundCoord = null;
+      for (const f of ['U', 'R', 'F', 'D', 'L', 'B']) {
+        for (let row = 0; row < 3; row++) {
+          for (let col = 0; col < 3; col++) {
+            if (getStickerObjectAt(f, row, col) === st) { foundCoord = { f, row, col }; break; }
+          }
+          if (foundCoord) break;
+        }
+        if (foundCoord) break;
+      }
+
+      if (foundCoord) paintFaceletAt(foundCoord.f, foundCoord.row, foundCoord.col, selectedColor, true);
+      else { st.mesh.material.color.setHex(FACE_HEX[selectedColor]); clearSolution(); syncNetAndCounts(); }
+    });
+
+    /* =========================================================================
+       7. MOVE ANIMATION ENGINE + MANUAL TURN KEYS + CFOP LIVE RUNNER
+       ========================================================================= */
+    const easeInOut = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+
+    function snapQuat(q) {
+      const m = new THREE.Matrix4().makeRotationFromQuaternion(q);
+      const e = m.elements;
+      for (let i = 0; i < 16; i++) e[i] = Math.round(e[i]);
+      return new THREE.Quaternion().setFromRotationMatrix(m);
+    }
+
+    function applyMove(token, dur = 280) {
+      return new Promise((res) => {
+        const face = token[0];
+        const suf = token.slice(1);
+        const cfg = MOVES[face];
+        if (!cfg) { res(); return; }
+        const { a, s } = cfg;
+        let angle = -s * Math.PI / 2;
+        if (suf === "'") angle *= -1;
+        else if (suf === '2') angle *= 2;
+
+        const layer = cubies.filter((g) => Math.round(g.position[a]) === s);
+        const pivot = new THREE.Group();
+        cubeGroup.add(pivot);
+        layer.forEach((g) => pivot.attach(g));
+
+        const finalize = () => {
+          pivot.rotation[a] = angle;
+          pivot.updateMatrixWorld(true);
+          layer.forEach((g) => {
+            cubeGroup.attach(g);
+            g.position.set(Math.round(g.position.x), Math.round(g.position.y), Math.round(g.position.z));
+            g.quaternion.copy(snapQuat(g.quaternion));
+          });
+          cubeGroup.remove(pivot);
+          syncNetAndCounts();
+          res();
+        };
+        if (dur <= 0) { finalize(); return; }
+        const t0 = performance.now();
+        const step = (now) => {
+          const k = Math.min(1, (now - t0) / dur);
+          pivot.rotation[a] = angle * easeInOut(k);
+          if (k < 1) requestAnimationFrame(step);
+          else finalize();
+        };
+        requestAnimationFrame(step);
+      });
+    }
+
+    async function runMoveSequence(seqString, moveDur = 210, label = '') {
+      if (animating) return;
+      const tokens = String(seqString || '').trim().split(/\s+/).filter(Boolean);
+      if (!tokens.length) return;
+      clearSolution();
+      animating = true;
+      setButtons(false);
+      snapCameraToFace('ISO');
+      if (label) setStatus(`Executing ${label}…`, 'info');
+      for (const tk of tokens) {
+        setCoach(tk, describeMovePlain(tk));
+        await applyMove(tk, moveDur);
+      }
+      animating = false;
+      setButtons(true);
+      setCoach('DONE', label ? `Finished ${label} — press Solve Cube anytime!` : 'Move applied.');
+      if (label) setStatus(`Loaded ${label}. Tap Solve Cube to compute the optimal return!`, 'ok');
+    }
+
+    document.querySelectorAll('#manualTurnBar .turn-key').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mv = btn.dataset.move;
+        if (mv && !animating) runMoveSequence(mv, 190, '');
+      });
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && camModal && !camModal.classList.contains('hidden')) {
+        closeCameraModal();
+        return;
+      }
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      const tag = (document.activeElement?.tagName || '').toLowerCase();
+      if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+      if (camModal && !camModal.classList.contains('hidden')) return;
+
+      const k = e.key.toUpperCase();
+      if (['R', 'U', 'F', 'L', 'D', 'B'].includes(k) && !animating) {
+        e.preventDefault();
+        const mv = e.shiftKey ? `${k}'` : k;
+        runMoveSequence(mv, 180, '');
+      }
+    });
+
+    document.querySelectorAll('.pattern-btn').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        if (animating) return;
+        const pat = PATTERNS[btn.dataset.pattern];
+        if (!pat) return;
+        paintSolved();
+        await runMoveSequence(pat.seq, 95, pat.name);
+      });
+    });
+
+    document.querySelectorAll('.run-algo-btn').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        if (animating) return;
+        const algo = btn.getAttribute('data-run-algo') || '';
+        window.scrollTo({ top: Math.max(0, document.getElementById('solver-stage').offsetTop - 76), behavior: 'smooth' });
+        await runMoveSequence(algo, 240, `CFOP (${algo})`);
+      });
+    });
+
+    /* =========================================================================
+       8. VALIDATION & KOCIEMBA WEB WORKER SOLVER
+       ========================================================================= */
+    function validateCubeString(str) {
+      const counts = {};
+      for (const ch of str) counts[ch] = (counts[ch] || 0) + 1;
+      for (const k of ['U', 'R', 'F', 'D', 'L', 'B']) {
+        if ((counts[k] || 0) !== 9) {
+          return `Every color needs exactly 9 stickers — ${FACE_NAME[k]} currently has ${counts[k] || 0}/9.`;
+        }
+      }
+      if (typeof Cube === 'undefined') return null;
+      let cube;
+      try {
+        cube = Cube.fromString(str);
+      } catch (_) {
+        return 'Could not parse cube state — check your painted stickers.';
+      }
+      const isPerm = (a) => [...a].sort((x, y) => x - y).every((val, i) => val === i);
+      if (!isPerm(cube.cp) || !isPerm(cube.ep)) {
+        return 'A corner or edge has impossible duplicate colors — check the 2D Cube Map.';
+      }
+      const sum = (a) => a.reduce((x, y) => x + y, 0);
+      if (sum(cube.co) % 3 !== 0) {
+        return 'One corner is twisted on its own — check the 3 stickers on each corner.';
+      }
+      if (sum(cube.eo) % 2 !== 0) {
+        return 'One edge is flipped on its own — check edge stickers.';
+      }
+      const parity = (a) => {
+        const b = [...a];
+        let p = 0;
+        for (let i = 0; i < b.length; i++) {
+          while (b[i] !== i) {
+            const j = b[i];
+            [b[i], b[j]] = [b[j], b[i]];
+            p ^= 1;
+          }
+        }
+        return p;
+      };
+      if (parity(cube.cp) !== parity(cube.ep)) {
+        return 'Impossible swap parity (two corners or two edges swapped) — check your painted stickers.';
+      }
+      return null;
+    }
+
+    let solverWorker = null;
+    let useWorker = false;
+    let fallbackRetryBound = false;
+
+    function initSolver() {
+      // Skip heavy Kociemba lookup table build for search crawlers so Live Test stays instant
+      if (document.documentElement.classList.contains('is-crawler')) {
+        setStatus("3D Rubik's Cube Solver ready! Scan with Camera or paint stickers.", 'ok');
+        return;
+      }
+      const CDN1 = 'https://cdn.jsdelivr.net/npm/cubejs@1.3.0/lib/cube.js';
+      const CDN2 = 'https://cdn.jsdelivr.net/npm/cubejs@1.3.0/lib/solve.js';
+      try {
+        const code =
+          `importScripts("${CDN1}");importScripts("${CDN2}");` +
+          'Cube.initSolver();' +
+          'onmessage=function(e){var d=e.data;try{' +
+          'if(d.cmd==="solve"){postMessage({type:"solution",solution:Cube.fromString(d.state).solve()});}' +
+          'else if(d.cmd==="scramble"){postMessage({type:"scramble",scramble:Cube.scramble()});}' +
+          '}catch(err){postMessage({type:"error",message:String(err&&err.message||err)});}};' +
+          'postMessage({type:"ready"});';
+        solverWorker = new Worker(URL.createObjectURL(new Blob([code], { type: 'text/javascript' })));
+        useWorker = true;
+        solverWorker.onmessage = (e) => {
+          const d = e.data;
+          if (d.type === 'ready') setStatus('Solver ready! Scan with Camera or paint steady 3D stickers, then tap Solve.', 'ok');
+          else if (d.type === 'solution') onSolution(d.solution);
+          else if (d.type === 'scramble') onScramble(d.scramble);
+          else if (d.type === 'error') { setStatus('Solver error — double-check the cube colors.', 'err'); animating = false; setButtons(true); }
+        };
+        solverWorker.onerror = () => { useWorker = false; fallbackSolver(); };
+      } catch (_) {
+        fallbackSolver();
+      }
+    }
+
+    function fallbackSolver() {
+      try {
+        if (typeof Cube !== 'undefined') {
+          Cube.initSolver();
+          setStatus('Solver ready! Scan with Camera or paint your cube.', 'ok');
+        } else {
+          setStatus('Solver engine still loading — please wait a second.', 'info');
+          if (!fallbackRetryBound) {
+            fallbackRetryBound = true;
+            window.addEventListener('load', () => window.setTimeout(fallbackSolver, 300), { once: true });
+          }
+        }
+      } catch (_) {
+        setStatus('Solver engine failed to load — check your internet connection.', 'err');
+      }
+    }
+    initSolver();
+
+    /* =========================================================================
+       9. SOLUTION PLAYBACK & PLAIN-ENGLISH COACHING
+       ========================================================================= */
+    function clearSolution() {
+      solution = [];
+      solIdx = 0;
+      playing = false;
+      movesBox.innerHTML = '';
+      solEmpty.style.display = '';
+      solState.textContent = 'No solution yet';
+      playProgress.textContent = '';
+      refreshPlayback();
+    }
+
+    function onSolution(sol) {
+      solution = String(sol || '').trim().split(/\s+/).filter(Boolean);
+      solIdx = 0;
+      animating = false;
+      if (!solution.length) {
+        setStatus('Your cube is already solved!', 'ok');
+        setCoach('SOLVED', 'All 6 faces are already solved.');
+        setButtons(true);
+        return;
+      }
+      solEmpty.style.display = 'none';
+      movesBox.innerHTML = '';
+      solution.forEach((mv, idx) => {
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        chip.className = 'move-chip';
+        chip.textContent = mv;
+        chip.title = `Step ${idx + 1}: ${describeMovePlain(mv)}`;
+        chip.addEventListener('click', () => jumpTo(idx + 1));
+        movesBox.appendChild(chip);
+      });
+      solState.textContent = `${solution.length} moves`;
+      setStatus(`Solved in ${solution.length} moves! Press Play or step through each turn.`, 'ok');
+      setCoach(solution[0], `Step 1: ${describeMovePlain(solution[0])}`);
+      snapCameraToFace('ISO');
+      setButtons(true);
+      refreshPlayback();
+      window.showCubeToast?.(`Optimal ${solution.length}-move solution ready!`, 'success');
+    }
+
+    function highlightChip(i) {
+      document.querySelectorAll('.move-chip').forEach((c, j) => {
+        c.classList.toggle('now', j === i);
+        c.classList.toggle('done', j < i);
+      });
+    }
+    const speed = () => parseInt(speedSelect.value, 10) || 340;
+
+    pbNext.addEventListener('click', async () => {
+      if (animating || solIdx >= solution.length) return;
+      animating = true; refreshPlayback();
+      highlightChip(solIdx);
+      setCoach(solution[solIdx], describeMovePlain(solution[solIdx]));
+      await applyMove(solution[solIdx], speed());
+      solIdx++;
+      animating = false; refreshPlayback();
+    });
+
+    pbPrev.addEventListener('click', async () => {
+      if (animating || solIdx <= 0) return;
+      animating = true; refreshPlayback();
+      solIdx--;
+      highlightChip(solIdx);
+      setCoach(`Undo ${solution[solIdx]}`, `Reversing step ${solIdx + 1}`);
+      await applyMove(invert(solution[solIdx]), speed());
+      animating = false; refreshPlayback();
+    });
+
+    async function jumpTo(target) {
+      if (animating || !solution.length) return;
+      animating = true; refreshPlayback();
+      while (solIdx < target) { await applyMove(solution[solIdx], 0); solIdx++; }
+      while (solIdx > target) { solIdx--; await applyMove(invert(solution[solIdx]), 0); }
+      animating = false; refreshPlayback();
+    }
+    pbFirst.addEventListener('click', () => jumpTo(0));
+    pbLast.addEventListener('click', () => jumpTo(solution.length));
+
+    pbPlay.addEventListener('click', async () => {
+      if (playing) { playing = false; return; }
+      if (animating || !solution.length) return;
+      if (solIdx >= solution.length) await jumpTo(0);
+      playing = true; animating = true; refreshPlayback();
+      while (playing && solIdx < solution.length) {
+        highlightChip(solIdx);
+        setCoach(solution[solIdx], `Step ${solIdx + 1}/${solution.length}: ${describeMovePlain(solution[solIdx])}`);
+        await applyMove(solution[solIdx], speed());
+        solIdx++;
+        playProgress.textContent = `Step ${solIdx} / ${solution.length}`;
+      }
+      playing = false; animating = false;
+      if (solIdx === solution.length) {
+        playProgress.textContent = 'Solved! ✓';
+        setCoach('SOLVED', 'Cube solved! Match these exact moves on your physical cube.');
+        setStatus('Cube solved! Copy the exact same moves on your physical cube.', 'ok');
+      }
+      refreshPlayback();
+    });
+
+    copyAlgoBtn.addEventListener('click', () => {
+      if (!solution.length) return;
+      window.safeCopyText(solution.join(' ')).then(() => {
+        window.showCubeToast?.('Solution moves copied!', 'success');
+      });
+    });
+
+    solveBtn.addEventListener('click', () => {
+      if (animating) return;
+      const { str, error } = readFacelets();
+      if (error) { setStatus(error, 'err'); return; }
+      const invalid = validateCubeString(str);
+      if (invalid) { setStatus(invalid, 'err'); setCoach('INVALID', invalid); return; }
+      clearSolution();
+      animating = true;
+      setButtons(false);
+      setStatus('Computing optimal Kociemba solution…', 'info');
+      setCoach('SOLVING', 'Running Kociemba two-phase search locally…');
+      if (useWorker && solverWorker) {
+        solverWorker.postMessage({ cmd: 'solve', state: str });
+      } else {
+        window.setTimeout(() => {
+          try {
+            if (typeof Cube === 'undefined') {
+              setStatus('Solver library is still loading — please tap Solve Cube again in a moment.', 'info');
+              animating = false;
+              setButtons(true);
+              return;
+            }
+            onSolution(Cube.fromString(str).solve());
+          } catch (_) {
+            setStatus('Solve failed — recheck your cube state.', 'err');
+            animating = false;
+            setButtons(true);
+          }
+        }, 40);
+      }
+    });
+
+    function generateWcaScramble(len = 20) {
+      const faces = ['U', 'D', 'R', 'L', 'F', 'B'];
+      const axis = { U: 0, D: 0, R: 1, L: 1, F: 2, B: 2 };
+      const mods = ['', "'", '2'];
+      const out = [];
+      let prev = '', prev2 = '';
+      for (let i = 0; i < len; i++) {
+        let f;
+        do {
+          f = faces[Math.floor(Math.random() * 6)];
+        } while (f === prev || (prev2 && axis[f] === axis[prev] && f === prev2));
+        prev2 = prev;
+        prev = f;
+        out.push(f + mods[Math.floor(Math.random() * 3)]);
+      }
+      return out.join(' ');
+    }
+
+    async function onScramble(scr) {
+      const tokens = String(scr).trim().split(/\s+/).filter(Boolean);
+      animating = true; setButtons(false);
+      snapCameraToFace('ISO');
+      for (const tk of tokens) await applyMove(tk, 85);
+      animating = false; setButtons(true);
+      setStatus(`Scrambled: ${scr}`, 'info');
+      setCoach('SCRAMBLED', 'Tap Solve Cube to watch the optimal ~20-move solution.');
+    }
+
+    scrambleBtn.addEventListener('click', () => {
+      if (animating) return;
+      clearSolution();
+      setStatus('Scrambling 3D cube…', 'info');
+      animating = true; setButtons(false);
+      if (useWorker && solverWorker) solverWorker.postMessage({ cmd: 'scramble' });
+      else onScramble(generateWcaScramble(20));
+    });
+
+    resetBtn.addEventListener('click', () => {
+      if (animating) return;
+      paintSolved();
+      clearSolution();
+      setCoach('READY', 'Cube reset to solved state.');
+      setStatus('Cube reset to solved state.', 'ok');
+      window.showCubeToast?.('Cube reset to solved state!', 'info');
+    });
+
+    function shareCubeLink() {
+      if (animating) return;
+      const { str, error } = readFacelets();
+      if (error) { setStatus(error, 'err'); return; }
+      const url = `${location.origin}${location.pathname}?state=${str}`;
+      window.safeCopyText(url)
+        .then(() => {
+          setStatus('Shareable cube state link copied!', 'ok');
+          window.showCubeToast?.('Shareable cube link copied!', 'success');
+        })
+        .catch(() => setStatus('Could not access clipboard.', 'info'));
+    }
+    copyLinkBtn.addEventListener('click', shareCubeLink);
+    shareTopBtn.addEventListener('click', shareCubeLink);
+
+    /* Load Shared State from ?state=... or #state=... */
+    (function loadSharedState() {
+      const qs = new URLSearchParams(location.search).get('state') || '';
+      const hashM = location.hash.match(/state=([URFDLB]{54})/i);
+      const raw = /^[URFDLB]{54}$/i.test(qs) ? qs : (hashM ? hashM[1] : '');
+      if (!raw) return;
+      const str = raw.toUpperCase();
+      let i = 0;
+      for (const f of ['U', 'R', 'F', 'D', 'L', 'B']) {
+        for (let r = 0; r < 3; r++) {
+          for (let c = 0; c < 3; c++) {
+            const st = getStickerObjectAt(f, r, c);
+            if (st) st.mesh.material.color.setHex(FACE_HEX[str[i]]);
+            i++;
+          }
+        }
+      }
+      syncNetAndCounts();
+      setStatus('Shared cube state loaded — press Solve Cube!', 'ok');
+    })();
+
+    /* =========================================================================
+       10. BUILT-IN PRO SPEEDCUBE TIMER (Best, Ao5 & Local Persistence)
+       ========================================================================= */
+    const TIMER_KEY = 'velqur_speedcube_times_v1';
+    const timerDisplay = document.getElementById('timerDisplay');
+    const timerToggleBtn = document.getElementById('timerToggleBtn');
+    const timerBtnIcon = document.getElementById('timerBtnIcon');
+    const timerBtnLabel = document.getElementById('timerBtnLabel');
+    const timerScrambleBox = document.getElementById('timerScrambleBox');
+    const statBest = document.getElementById('statBest');
+    const statAo5 = document.getElementById('statAo5');
+    const statCount = document.getElementById('statCount');
+
+    let timerRunning = false;
+    let timerStartMs = 0;
+    let timerRaf = null;
+    let currentTimerScramble = generateWcaScramble(20);
+    if (timerScrambleBox) timerScrambleBox.textContent = currentTimerScramble;
+
+    function loadTimes() {
+      try { return JSON.parse(localStorage.getItem(TIMER_KEY) || '[]') || []; } catch (_) { return []; }
+    }
+    function saveTimes(arr) {
+      try { localStorage.setItem(TIMER_KEY, JSON.stringify(arr.slice(-50))); } catch (_) {}
+    }
+    function fmtMs(ms) {
+      const secs = ms / 1000;
+      if (secs >= 60) {
+        const m = Math.floor(secs / 60);
+        const rem = (secs % 60).toFixed(2).padStart(5, '0');
+        return `${m}:${rem}`;
+      }
+      return secs.toFixed(2).padStart(5, '0');
+    }
+
+    function renderTimerStats() {
+      const times = loadTimes();
+      statCount.textContent = String(times.length);
+      if (!times.length) {
+        statBest.textContent = '--';
+        statAo5.textContent = '--';
+        return;
+      }
+      statBest.textContent = fmtMs(Math.min(...times));
+      if (times.length >= 5) {
+        const last5 = [...times.slice(-5)].sort((a, b) => a - b);
+        const avg = (last5[1] + last5[2] + last5[3]) / 3;
+        statAo5.textContent = fmtMs(avg);
+      } else {
+        statAo5.textContent = '--';
+      }
+    }
+
+    function tickTimer() {
+      if (!timerRunning) return;
+      timerDisplay.textContent = fmtMs(performance.now() - timerStartMs);
+      timerRaf = requestAnimationFrame(tickTimer);
+    }
+
+    function toggleTimer() {
+      if (!timerRunning) {
+        timerRunning = true;
+        timerStartMs = performance.now();
+        timerBtnIcon.textContent = '■';
+        timerBtnLabel.textContent = 'Stop Timer';
+        timerDisplay.style.color = '#34D399';
+        tickTimer();
+      } else {
+        timerRunning = false;
+        if (timerRaf) cancelAnimationFrame(timerRaf);
+        const elapsed = Math.max(10, Math.round(performance.now() - timerStartMs));
+        timerDisplay.textContent = fmtMs(elapsed);
+        timerDisplay.style.color = 'var(--accent-primary)';
+        timerBtnIcon.textContent = '▶';
+        timerBtnLabel.textContent = 'Start Timer';
+
+        const times = loadTimes();
+        times.push(elapsed);
+        saveTimes(times);
+        renderTimerStats();
+
+        currentTimerScramble = generateWcaScramble(20);
+        if (timerScrambleBox) timerScrambleBox.textContent = currentTimerScramble;
+      }
+    }
+
+    timerToggleBtn?.addEventListener('click', toggleTimer);
+    document.getElementById('timerNewScrambleBtn')?.addEventListener('click', () => {
+      currentTimerScramble = generateWcaScramble(20);
+      if (timerScrambleBox) timerScrambleBox.textContent = currentTimerScramble;
+    });
+    document.getElementById('timerApply3dBtn')?.addEventListener('click', async () => {
+      if (animating) return;
+      paintSolved();
+      window.scrollTo({ top: Math.max(0, document.getElementById('solver-stage').offsetTop - 76), behavior: 'smooth' });
+      await runMoveSequence(currentTimerScramble, 85, 'WCA Timer Scramble');
+    });
+    document.getElementById('timerClearBtn')?.addEventListener('click', () => {
+      try { localStorage.removeItem(TIMER_KEY); } catch (_) {}
+      timerDisplay.textContent = '00.00';
+      renderTimerStats();
+      window.showCubeToast?.('Timer stats reset.', 'info');
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.code === 'Space' && timerRunning) {
+        e.preventDefault();
+        toggleTimer();
+      }
+    });
+    renderTimerStats();
+
+    /* =========================================================================
+       11. LIVE CAMERA 3×3 COLOR SCANNER (Guided 6-Face Capture + HSV Classifier)
+       ========================================================================= */
+    const camModal = document.getElementById('camera-modal');
+    const camVideo = document.getElementById('cam-video');
+    const camSampleCanvas = document.getElementById('cam-sample-canvas');
+    const camSampleCtx = camSampleCanvas.getContext('2d', { willReadFrequently: true });
+    const camErrorBox = document.getElementById('cam-error-box');
+    const camErrorMsg = document.getElementById('cam-error-msg');
+    const camStepSub = document.getElementById('cam-step-sub');
+    const camGuideText = document.getElementById('cam-guide-text');
+    const camFaceTabs = document.getElementById('cam-face-tabs');
+    const camCapturedGrid = document.getElementById('cam-captured-grid');
+    const camDots = [...document.querySelectorAll('.cam-dot')];
+
+    const SCAN_STEPS = [
+      { face: 'F', label: 'Front (Green)',   guide: 'Hold <strong>Green</strong> center facing camera with <strong>White</strong> on top.' },
+      { face: 'R', label: 'Right (Red)',     guide: 'Turn cube left so <strong>Red</strong> center faces camera (<strong>White</strong> on top).' },
+      { face: 'B', label: 'Back (Blue)',     guide: 'Turn cube left so <strong>Blue</strong> center faces camera (<strong>White</strong> on top).' },
+      { face: 'L', label: 'Left (Orange)',   guide: 'Turn cube left so <strong>Orange</strong> center faces camera (<strong>White</strong> on top).' },
+      { face: 'U', label: 'Top (White)',     guide: 'Tilt top toward camera so <strong>White</strong> faces camera (<strong>Green</strong> at bottom).' },
+      { face: 'D', label: 'Bottom (Yellow)', guide: 'Tilt bottom toward camera so <strong>Yellow</strong> faces camera (<strong>Green</strong> at top).' },
+    ];
+
+    let camStream = null;
+    let camFacing = 'environment';
+    let camLoopId = null;
+    let camStepIdx = 0;
+    let camScannedFaces = new Set();
+    let camLiveColors = Array(9).fill('F');
+    let camCapturedColors = Array(9).fill('F');
+
+    function rgbToHsv(r, g, b) {
+      r /= 255; g /= 255; b /= 255;
+      const max = Math.max(r, g, b), min = Math.min(r, g, b);
+      const d = max - min;
+      let h = 0;
+      if (d !== 0) {
+        if (max === r) h = ((g - b) / d) % 6;
+        else if (max === g) h = (b - r) / d + 2;
+        else h = (r - g) / d + 4;
+        h *= 60;
+        if (h < 0) h += 360;
+      }
+      const s = max === 0 ? 0 : d / max;
+      return { h, s, v: max };
+    }
+
+    function classifyStickerRGB(r, g, b) {
+      const { h, s, v } = rgbToHsv(r, g, b);
+      if (s < 0.24 && v > 0.42) return 'U';
+      if (h >= 190 && h <= 275) return 'B';
+      if (h >= 82 && h < 190) return 'F';
+      if (h >= 46 && h < 82) return 'D';
+      if (h >= 16 && h < 46) return 'L';
+      return 'R';
+    }
+
+    function sampleCameraFrame() {
+      if (!camStream || camVideo.readyState < 2) return;
+      const vw = camVideo.videoWidth, vh = camVideo.videoHeight;
+      if (!vw || !vh) return;
+
+      const size = 240;
+      camSampleCanvas.width = size;
+      camSampleCanvas.height = size;
+      const minSide = Math.min(vw, vh);
+      const cropSpan = minSide * 0.66;
+      camSampleCtx.drawImage(camVideo, (vw - cropSpan) / 2, (vh - cropSpan) / 2, cropSpan, cropSpan, 0, 0, size, size);
+
+      const stepFace = SCAN_STEPS[camStepIdx].face;
+      const cellSize = size / 3;
+
+      for (let idx = 0; idx < 9; idx++) {
+        if (idx === 4) {
+          camLiveColors[4] = stepFace;
+          camDots[4].style.backgroundColor = FACE_CSS[stepFace];
+          continue;
+        }
+        const row = Math.floor(idx / 3);
+        const col = idx % 3;
+        const cx = Math.floor((col + 0.5) * cellSize);
+        const cy = Math.floor((row + 0.5) * cellSize);
+        const patch = camSampleCtx.getImageData(cx - 6, cy - 6, 12, 12).data;
+        let tr = 0, tg = 0, tb = 0, count = 0;
+        for (let p = 0; p < patch.length; p += 4) {
+          tr += patch[p]; tg += patch[p + 1]; tb += patch[p + 2]; count++;
+        }
+        const letter = classifyStickerRGB(tr / count, tg / count, tb / count);
+        camLiveColors[idx] = letter;
+        camDots[idx].style.backgroundColor = FACE_CSS[letter];
+      }
+    }
+
+    function renderCapturedPreview() {
+      const stepFace = SCAN_STEPS[camStepIdx].face;
+      camCapturedGrid.innerHTML = '';
+      camCapturedColors.forEach((letter, idx) => {
+        const cell = document.createElement('button');
+        cell.type = 'button';
+        cell.className = 'rounded-md border border-black/40 transition hover:scale-105 cursor-pointer';
+        cell.style.backgroundColor = FACE_CSS[idx === 4 ? stepFace : letter];
+        cell.title = idx === 4 ? 'Center locked' : 'Tap to cycle color';
+        if (idx !== 4) {
+          cell.addEventListener('click', () => {
+            camCapturedColors[idx] = PALETTE_ORDER[(PALETTE_ORDER.indexOf(camCapturedColors[idx]) + 1) % PALETTE_ORDER.length];
+            renderCapturedPreview();
+          });
+        }
+        camCapturedGrid.appendChild(cell);
+      });
+    }
+
+    function renderCameraStepUI() {
+      const step = SCAN_STEPS[camStepIdx];
+      camStepSub.textContent = `Step ${camStepIdx + 1} of 6 · ${step.label}`;
+      camGuideText.innerHTML = step.guide;
+
+      camCapturedColors = [];
+      for (let r = 0; r < 3; r++) {
+        for (let c = 0; c < 3; c++) {
+          const st = getStickerObjectAt(step.face, r, c);
+          camCapturedColors.push(st ? HEX2LETTER[st.mesh.material.color.getHex()] : step.face);
+        }
+      }
+      camCapturedColors[4] = step.face;
+      renderCapturedPreview();
+
+      camFaceTabs.innerHTML = '';
+      SCAN_STEPS.forEach((s, i) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        const done = camScannedFaces.has(s.face);
+        b.className = 'face-btn ' + (i === camStepIdx ? 'active' : '');
+        b.innerHTML = `<span class="face-dot" style="background:${FACE_CSS[s.face]};"></span>${s.face}${done ? ' ✓' : ''}`;
+        b.addEventListener('click', () => { camStepIdx = i; renderCameraStepUI(); });
+        camFaceTabs.appendChild(b);
+      });
+    }
+
+    async function startCameraStream() {
+      stopCameraStream();
+      camErrorBox.classList.add('hidden');
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        camErrorMsg.textContent = 'Camera API unavailable in this browser or non-HTTPS page.';
+        camErrorBox.classList.remove('hidden');
+        return;
+      }
+      try {
+        try {
+          camStream = await navigator.mediaDevices.getUserMedia({
+            video: { facingMode: { ideal: camFacing }, width: { ideal: 720 }, height: { ideal: 720 } },
+            audio: false,
+          });
+        } catch (_) {
+          camStream = await navigator.mediaDevices.getUserMedia({ video: true, audio: false });
+        }
+        camVideo.srcObject = camStream;
+        await camVideo.play();
+        camLoopId = setInterval(sampleCameraFrame, 150);
+      } catch (err) {
+        camErrorMsg.textContent = err?.name === 'NotAllowedError'
+          ? 'Camera permission was blocked. Allow access and tap Retry.'
+          : 'Could not open camera on this device.';
+        camErrorBox.classList.remove('hidden');
+      }
+    }
+
+    function stopCameraStream() {
+      if (camLoopId) { clearInterval(camLoopId); camLoopId = null; }
+      if (camStream) { camStream.getTracks().forEach((t) => t.stop()); camStream = null; }
+      camVideo.srcObject = null;
+    }
+
+    function openCameraModal() {
+      if (animating) return;
+      if (autoRotateEnabled) setAutoRotate(false);
+      camStepIdx = 0;
+      camModal.classList.remove('hidden');
+      camModal.classList.add('flex');
+      renderCameraStepUI();
+      startCameraStream();
+    }
+
+    function closeCameraModal() {
+      stopCameraStream();
+      camModal.classList.add('hidden');
+      camModal.classList.remove('flex');
+    }
+
+    camModal.addEventListener('click', (e) => {
+      if (e.target === camModal) closeCameraModal();
+    });
+    window.addEventListener('pagehide', stopCameraStream);
+
+    document.getElementById('btn-open-camera').addEventListener('click', openCameraModal);
+    document.getElementById('btn-open-camera-top').addEventListener('click', openCameraModal);
+    document.getElementById('btn-cam-close').addEventListener('click', closeCameraModal);
+    document.getElementById('btn-cam-done').addEventListener('click', () => {
+      closeCameraModal();
+      setStatus('Camera scan applied! Verify 9/9 color counts and tap Solve Cube.', 'ok');
+    });
+    document.getElementById('btn-cam-retry').addEventListener('click', startCameraStream);
+    document.getElementById('btn-cam-flip').addEventListener('click', () => {
+      camFacing = camFacing === 'environment' ? 'user' : 'environment';
+      startCameraStream();
+    });
+    document.getElementById('btn-cam-capture').addEventListener('click', () => {
+      camCapturedColors = [...camLiveColors];
+      camCapturedColors[4] = SCAN_STEPS[camStepIdx].face;
+      renderCapturedPreview();
+      window.showCubeToast?.('Face captured — tap any square to tweak if needed!', 'info');
+    });
+    document.getElementById('btn-cam-apply-next').addEventListener('click', () => {
+      const step = SCAN_STEPS[camStepIdx];
+      for (let idx = 0; idx < 9; idx++) {
+        if (idx === 4) continue;
+        paintFaceletAt(step.face, Math.floor(idx / 3), idx % 3, camCapturedColors[idx], false);
+      }
+      camScannedFaces.add(step.face);
+      snapCameraToFace(step.face);
+      if (camStepIdx < SCAN_STEPS.length - 1) {
+        camStepIdx++;
+        renderCameraStepUI();
+      } else {
+        closeCameraModal();
+        snapCameraToFace('ISO');
+        setStatus('All 6 faces scanned! Check 9/9 counts and tap Solve Cube.', 'ok');
+        window.showCubeToast?.('All 6 faces applied! Tap Solve Cube.', 'success');
+      }
+    });
+
+    refreshPlayback();
+  </script>
 </body>
 </html>
