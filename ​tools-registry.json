@@ -99,6 +99,20 @@
 "engine": "Three.js WebGL + Web Worker",
 "output": "Animated ~20-Move Playback",
 "url": "https://tools.velqur.in/rubikqube"
+},
+{
+  "id": "logo-maker",
+  "slug": "logo-maker",
+  "name": "Free Logo & Icon Maker",
+  "shortName": "Logo Maker",
+  "badge": "SVG + ZIP",
+  "theme": "fuchsia",
+  "category": "utility",
+  "tagline": "Design logos, Hindi/English monograms & calligraphy icons with 40+ marks, 3-stop gradients & 12 animations — export SVG, GIF, Video, Lottie, ICO & Brand Pack (.zip).",
+  "keywords": "free logo maker icon generator letter monogram hindi devanagari calligraphy animated svg gif video lottie png favicon ico brand pack zip",
+  "engine": "Unified Scene + Median-Cut GIF + ZIP",
+  "output": "SVG, GIF, Video, Lottie, ICO & Brand Pack",
+  "url": "https://tools.velqur.in/logo-maker"
 }
 ]
 }
