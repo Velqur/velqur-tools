@@ -1,7 +1,22 @@
 {
-"version": "2026.12.21",
+"version": "2026.12.26",
 "hub": "https://tools.velqur.in/",
 "tools": [
+{
+"id": "pdf-tools",
+"slug": "pdf-tools",
+"name": "Free PDF Tools (JPG ↔ PDF, Merge & Split)",
+"shortName": "PDF Tools",
+"badge": "NEW · 6-IN-1",
+"isNew": true,
+"theme": "teal",
+"category": "utility",
+"tagline": "Convert JPG/PNG to PDF, Merge multiple PDFs, export PDF to HD JPG/PNG, Split pages, visually Rotate/Reorder & add Watermarks 100% locally.",
+"keywords": "pdf tools jpg to pdf png to pdf merge pdf combine pdf split pdf pdf to jpg rotate pdf reorder delete pdf pages watermark page numbers free",
+"engine": "pdf-lib + PDF.js + Native ZIP",
+"output": "PDF, HD JPG/PNG & Multi-File ZIP",
+"url": "https://tools.velqur.in/pdf-tools"
+},
 {
 "id": "compress-pdf-photo",
 "slug": "compress-pdf-photo",
@@ -11,10 +26,24 @@
 "theme": "coral",
 "category": "utility",
 "tagline": "Compress PDF, photo & image (JPG, PNG, WebP) to exact KB/MB or pixels with best quality, SSC/UPSC/UP exam presets & auto-download.",
-"keywords": "compress pdf compress photo compress image kb mb pixels jpg png webp ssc upsc up police uppsc pan signature resizer reduce file size",
+"keywords": "compress pdf compress photo compress image kb mb pixels jpg png webp ssc upsc up police uppsc pan signature resizer",
 "engine": "Canvas 2D + pdf-lib + PDF.js + UPNG",
 "output": "Auto-Download JPG, PNG, WebP, PDF",
 "url": "https://tools.velqur.in/compress-pdf-photo"
+},
+{
+"id": "link-downloader",
+"slug": "link-downloader",
+"name": "Link Downloader & Audio Studio",
+"shortName": "Link Downloader",
+"badge": "2-STEP + WAV",
+"theme": "orange",
+"category": "utility",
+"tagline": "Download direct video, audio & photo links in multiple qualities, extract WAV audio from videos, capture HD frames & copy titles/captions free.",
+"keywords": "link downloader video audio photo quality download extract audio wav from video lecture frame capture youtube thumbnail caption hashtag copier",
+"engine": "2-Step Media + Web Audio WAV + Canvas",
+"output": "Video, WAV Audio, HD Frames & Captions",
+"url": "https://tools.velqur.in/link-downloader"
 },
 {
 "id": "qr-studio",
@@ -25,10 +54,24 @@
 "theme": "cyan",
 "category": "utility",
 "tagline": "Generate NPCI UPI payment QRs (GPay, PhonePe, Paytm), upload custom shop logos, Wi-Fi & vCards, and export HD PNG, SVG & Standees.",
-"keywords": "upi qr code generator payment gpay phonepe paytm bhim shop logo wifi whatsapp vcard link png svg standee branded",
+"keywords": "upi qr code generator payment gpay phonepe paytm bhim shop logo wifi whatsapp vcard link png svg standee",
 "engine": "Canvas 2D + Vector SVG",
 "output": "1200px PNG, Vector SVG, Shop Standee",
 "url": "https://tools.velqur.in/qr-studio"
+},
+{
+"id": "logo-maker",
+"slug": "logo-maker",
+"name": "Free Logo & Icon Maker",
+"shortName": "Logo Maker",
+"badge": "SVG + ZIP",
+"theme": "violet",
+"category": "utility",
+"tagline": "Design logos, Hindi/English monograms & calligraphy icons with 40+ marks, 3-stop gradients & 12 animations — export SVG, GIF, Video, Lottie, ICO & Brand Pack (.zip).",
+"keywords": "free logo maker icon generator letter monogram hindi devanagari calligraphy animated svg gif video lottie png favicon ico brand pack zip",
+"engine": "Unified Scene + Median-Cut GIF + ZIP",
+"output": "SVG, GIF, Video, Lottie, ICO & Brand Pack",
+"url": "https://tools.velqur.in/logo-maker"
 },
 {
 "id": "dev-utils",
@@ -39,7 +82,7 @@
 "theme": "indigo",
 "category": "dev utility",
 "tagline": "CSPRNG Password & UUID/API-Key Vault, JSON Formatter, Offline JWT Decoder, Base64, SHA-256/512 Checksum, Unix Epoch & Live Regex Tester.",
-"keywords": "password generator csprng uuid api key passphrase json formatter validator jwt decoder offline base64 sha256 sha512 epoch timestamp regex tester word counter",
+"keywords": "password generator csprng uuid api key json formatter validator jwt decoder base64 sha256 sha512 epoch timestamp regex tester",
 "engine": "Web Crypto (SubtleCrypto)",
 "output": "1-Click Copy & .json Download",
 "url": "https://tools.velqur.in/dev-utils"
@@ -53,9 +96,9 @@
 "theme": "emerald",
 "category": "dev",
 "tagline": "260+ verified Linux, SSH, Docker, K8s, PM2, Nginx, Git, systemd & SQL commands with a Live SSH/Rsync Builder, Chmod Calculator & .sh export.",
-"keywords": "ssh terminal linux commands docker git kubernetes kubectl pm2 nginx ssl chmod calculator mysql postgres mongodb redis systemd ufw firewall cheat sheet",
+"keywords": "ssh terminal linux commands docker git kubernetes pm2 nginx ssl chmod calculator mysql postgres mongodb redis systemd ufw",
 "engine": "Local Search + Star Storage",
-"output": "SSH/Chmod Builder + .sh Export",
+"output": "SSH/Chmod Builder & .sh Export",
 "url": "https://tools.velqur.in/ssh-tools"
 },
 {
@@ -67,7 +110,7 @@
 "theme": "fuchsia",
 "category": "ai",
 "tagline": "Structured prompts across 6 engines (Midjourney, Fliki, Canva, ChatGPT/Gemini, Code & SEO) with Prose/Markdown/XML modes & quality score.",
-"keywords": "ai prompt generator xml markdown davinci midjourney fliki reels script canva pro chatgpt gemini claude code architect seo youtube negative prompt",
+"keywords": "ai prompt generator xml markdown midjourney fliki reels script canva chatgpt gemini claude code architect seo youtube",
 "engine": "Template Engine + Quality Scorer",
 "output": "Prose / Markdown / XML & .txt",
 "url": "https://tools.velqur.in/ai-prompts"
@@ -81,7 +124,7 @@
 "theme": "amber",
 "category": "finance",
 "tagline": "Live Binance 24h prices, isolated leverage PnL, liquidation & breakeven math plus Indian Step-Up SIP, Lumpsum, SWP income & .csv export.",
-"keywords": "crypto bitcoin btc binance futures leverage pnl liquidation breakeven risk reward indian sip step up swp mutual fund lumpsum inr roi ltcg vda",
+"keywords": "crypto bitcoin btc binance futures leverage pnl liquidation breakeven indian sip step up swp mutual fund lumpsum inr roi",
 "engine": "Public Binance 24h + SVG Chart",
 "output": "Trade Plan, Donut & .csv Export",
 "url": "https://tools.velqur.in/crypto-calculator"
@@ -99,20 +142,6 @@
 "engine": "Three.js WebGL + Web Worker",
 "output": "Animated ~20-Move Playback",
 "url": "https://tools.velqur.in/rubikqube"
-},
-{
-  "id": "logo-maker",
-  "slug": "logo-maker",
-  "name": "Free Logo & Icon Maker",
-  "shortName": "Logo Maker",
-  "badge": "SVG + ZIP",
-  "theme": "fuchsia",
-  "category": "utility",
-  "tagline": "Design logos, Hindi/English monograms & calligraphy icons with 40+ marks, 3-stop gradients & 12 animations — export SVG, GIF, Video, Lottie, ICO & Brand Pack (.zip).",
-  "keywords": "free logo maker icon generator letter monogram hindi devanagari calligraphy animated svg gif video lottie png favicon ico brand pack zip",
-  "engine": "Unified Scene + Median-Cut GIF + ZIP",
-  "output": "SVG, GIF, Video, Lottie, ICO & Brand Pack",
-  "url": "https://tools.velqur.in/logo-maker"
 }
 ]
 }
