@@ -8,10 +8,10 @@
        PRIMARY & MULTI-SEARCH-ENGINE SEO (Google & Bing Strict 0-Error Format)
        Title: 55 chars (<= 60) | Description: 151 chars (<= 160)
        ========================================================================= -->
-  <title>Velqur Tools — PDF, QR, Logo Maker, Dev, SSH &amp; AI Tools</title>
+  <title>Velqur Tools — Link Downloader, PDF, QR, Logo, Dev &amp; AI</title>
   <meta
     name="description"
-    content="8 free browser-native tools on tools.velqur.in: Compress PDF &amp; Photo, UPI QR, Logo Maker, Dev Utils, 260+ SSH, AI Prompts, Crypto SIP &amp; 3D Cube Solver."
+    content="9 free browser-native tools on tools.velqur.in: Link Downloader &amp; Audio Studio, Compress PDF/Photo, UPI QR, Logo Maker, Dev Utils, SSH, AI, SIP &amp; Cube."
   />
   <meta
     name="keywords"
@@ -65,15 +65,15 @@
 
   <!-- Twitter / X Rich Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Velqur Tools — PDF, QR, Logo Maker, Dev, SSH &amp; AI Tools" />
+  <meta name="twitter:title" content="Velqur Tools — Link Downloader, PDF, QR, Logo, Dev &amp; AI" />
   <meta
     name="twitter:description"
-    content="8 fast, zero-tracking browser tools built in India by Velqur — Compress PDF/Photo, UPI QR, Animated Logo Maker, Dev Security, 260+ SSH, AI Prompts, Crypto SIP &amp; 3D Cube Solver."
+    content="Free zero-tracking browser tools built in India by Velqur — Link Downloader, Compress PDF/Photo, UPI QR, Animated Logo Maker, Dev Security, 260+ SSH, AI Prompts, Crypto SIP &amp; 3D Cube Solver."
   />
   <meta name="twitter:image" content="https://tools.velqur.in/logo.png?v=2" />
 
   <!-- =========================================================================
-       JSON-LD STRUCTURED DATA (All 8 Live Tools Indexed for Google & Bing)
+       JSON-LD STRUCTURED DATA (All Live Tools Indexed for Google & Bing)
        ========================================================================= -->
   <script type="application/ld+json">
   {
@@ -128,19 +128,20 @@
         "@id": "https://tools.velqur.in/#collection",
         "name": "Velqur Free Client-Side Web Tools Suite",
         "url": "https://tools.velqur.in/",
-        "description": "8 free, zero-signup, 100% client-side browser utilities for PDF/image compression, UPI QR codes, animated logo making, development, DevOps SSH, AI prompts, crypto/SIP math, and 3D cube solving.",
+        "description": "Free, zero-signup, 100% client-side browser utilities for media link downloading, PDF/image compression, UPI QR codes, animated logo making, development, DevOps SSH, AI prompts, crypto/SIP math, and 3D cube solving.",
         "publisher": { "@id": "https://velqur.in/#organization" },
         "mainEntity": {
           "@type": "ItemList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Compress PDF, Photo & Image in KB/MB & Pixels", "url": "https://tools.velqur.in/compress-pdf-photo" },
-            { "@type": "ListItem", "position": 2, "name": "UPI & Branded QR Studio", "url": "https://tools.velqur.in/qr-studio" },
-            { "@type": "ListItem", "position": 3, "name": "Free Logo & Animated Icon Maker (SVG, GIF, Video, Lottie & ZIP)", "url": "https://tools.velqur.in/logo-maker" },
-            { "@type": "ListItem", "position": 4, "name": "Dev & Security Workbench (6-in-1)", "url": "https://tools.velqur.in/dev-utils" },
-            { "@type": "ListItem", "position": 5, "name": "260+ Terminal & SSH Command Center", "url": "https://tools.velqur.in/ssh-tools" },
-            { "@type": "ListItem", "position": 6, "name": "AI Prompt Dispenser & Lab (6 Engines)", "url": "https://tools.velqur.in/ai-prompts" },
-            { "@type": "ListItem", "position": 7, "name": "Crypto Futures & Indian SIP / SWP ROI Terminal", "url": "https://tools.velqur.in/crypto-calculator" },
-            { "@type": "ListItem", "position": 8, "name": "3D Rubik's Cube Camera Solver", "url": "https://tools.velqur.in/rubikqube" }
+            { "@type": "ListItem", "position": 1, "name": "Link Downloader & Audio Studio (Video, Audio, Photo & Captions)", "url": "https://tools.velqur.in/link-downloader" },
+            { "@type": "ListItem", "position": 2, "name": "Compress PDF, Photo & Image in KB/MB & Pixels", "url": "https://tools.velqur.in/compress-pdf-photo" },
+            { "@type": "ListItem", "position": 3, "name": "UPI & Branded QR Studio", "url": "https://tools.velqur.in/qr-studio" },
+            { "@type": "ListItem", "position": 4, "name": "Free Logo & Animated Icon Maker (SVG, GIF, Video, Lottie & ZIP)", "url": "https://tools.velqur.in/logo-maker" },
+            { "@type": "ListItem", "position": 5, "name": "Dev & Security Workbench (6-in-1)", "url": "https://tools.velqur.in/dev-utils" },
+            { "@type": "ListItem", "position": 6, "name": "260+ Terminal & SSH Command Center", "url": "https://tools.velqur.in/ssh-tools" },
+            { "@type": "ListItem", "position": 7, "name": "AI Prompt Dispenser & Lab (6 Engines)", "url": "https://tools.velqur.in/ai-prompts" },
+            { "@type": "ListItem", "position": 8, "name": "Crypto Futures & Indian SIP / SWP ROI Terminal", "url": "https://tools.velqur.in/crypto-calculator" },
+            { "@type": "ListItem", "position": 9, "name": "3D Rubik's Cube Camera Solver", "url": "https://tools.velqur.in/rubikqube" }
           ]
         }
       },
@@ -201,8 +202,10 @@
         var saved = localStorage.getItem('hc_theme');
         var theme = saved === 'light' ? 'light' : 'dark';
         document.documentElement.setAttribute('data-theme', theme);
+        document.documentElement.classList.toggle('dark', theme === 'dark');
       } catch (_) {
         document.documentElement.setAttribute('data-theme', 'dark');
+        document.documentElement.classList.add('dark');
       }
       if (/bot|crawler|spider|lighthouse|pagespeed|google|bing|yandex|duckduck/i.test(navigator.userAgent || '') || navigator.webdriver) {
         document.documentElement.classList.add('is-crawler');
@@ -574,6 +577,55 @@
     }
     [data-theme="light"] .tool-tile[data-tool-theme="blue"] { --t-text: #1D4ED8; }
 
+    /* Tool 9: Link Downloader & Audio Studio — Flame Orange */
+    .tool-tile[data-tool-theme="orange"] {
+      --t-accent: #FB923C;
+      --t-text: #FDBA74;
+      --t-soft: rgba(249, 115, 22, 0.15);
+      --t-border: rgba(251, 146, 60, 0.56);
+      --t-glow: rgba(249, 115, 22, 0.28);
+      --t-icon-bg: linear-gradient(135deg, #FDBA74 0%, #F97316 52%, #C2410C 100%);
+      --t-icon-fg: #FFFFFF;
+      --t-bar: linear-gradient(90deg, transparent 0%, #C2410C 15%, #F97316 50%, #FDBA74 76%, transparent 100%);
+    }
+    [data-theme="light"] .tool-tile[data-tool-theme="orange"] { --t-text: #C2410C; }
+
+    /* Future-Proof Themes (10–14) for Upcoming Tools in tools-registry.json */
+    .tool-tile[data-tool-theme="teal"] {
+      --t-accent: #2DD4BF; --t-text: #5EEAD4; --t-soft: rgba(20, 184, 166, 0.14); --t-border: rgba(45, 212, 191, 0.55); --t-glow: rgba(20, 184, 166, 0.26);
+      --t-icon-bg: linear-gradient(135deg, #99F6E4 0%, #14B8A6 52%, #0F766E 100%); --t-icon-fg: #041A18;
+      --t-bar: linear-gradient(90deg, transparent 0%, #0F766E 15%, #14B8A6 50%, #5EEAD4 76%, transparent 100%);
+    }
+    [data-theme="light"] .tool-tile[data-tool-theme="teal"] { --t-text: #0F766E; }
+
+    .tool-tile[data-tool-theme="rose"] {
+      --t-accent: #FB7185; --t-text: #FDA4AF; --t-soft: rgba(225, 29, 72, 0.14); --t-border: rgba(251, 113, 133, 0.55); --t-glow: rgba(225, 29, 72, 0.26);
+      --t-icon-bg: linear-gradient(135deg, #FECDD3 0%, #E11D48 52%, #9F1239 100%); --t-icon-fg: #FFFFFF;
+      --t-bar: linear-gradient(90deg, transparent 0%, #9F1239 15%, #E11D48 50%, #FDA4AF 76%, transparent 100%);
+    }
+    [data-theme="light"] .tool-tile[data-tool-theme="rose"] { --t-text: #BE123C; }
+
+    .tool-tile[data-tool-theme="sky"] {
+      --t-accent: #38BDF8; --t-text: #7DD3FC; --t-soft: rgba(14, 165, 233, 0.14); --t-border: rgba(56, 189, 248, 0.55); --t-glow: rgba(14, 165, 233, 0.26);
+      --t-icon-bg: linear-gradient(135deg, #BAE6FD 0%, #0EA5E9 52%, #0369A1 100%); --t-icon-fg: #031521;
+      --t-bar: linear-gradient(90deg, transparent 0%, #0369A1 15%, #0EA5E9 50%, #7DD3FC 76%, transparent 100%);
+    }
+    [data-theme="light"] .tool-tile[data-tool-theme="sky"] { --t-text: #0369A1; }
+
+    .tool-tile[data-tool-theme="lime"] {
+      --t-accent: #A3E635; --t-text: #BEF264; --t-soft: rgba(132, 204, 22, 0.14); --t-border: rgba(163, 230, 53, 0.55); --t-glow: rgba(132, 204, 22, 0.26);
+      --t-icon-bg: linear-gradient(135deg, #D9F99D 0%, #84CC16 52%, #4D7C0F 100%); --t-icon-fg: #0D1904;
+      --t-bar: linear-gradient(90deg, transparent 0%, #4D7C0F 15%, #84CC16 50%, #BEF264 76%, transparent 100%);
+    }
+    [data-theme="light"] .tool-tile[data-tool-theme="lime"] { --t-text: #4D7C0F; }
+
+    .tool-tile[data-tool-theme="pink"] {
+      --t-accent: #F472B6; --t-text: #F9A8D4; --t-soft: rgba(236, 72, 153, 0.14); --t-border: rgba(244, 114, 182, 0.55); --t-glow: rgba(236, 72, 153, 0.26);
+      --t-icon-bg: linear-gradient(135deg, #FBCFE8 0%, #EC4899 52%, #BE185D 100%); --t-icon-fg: #FFFFFF;
+      --t-bar: linear-gradient(90deg, transparent 0%, #BE185D 15%, #EC4899 50%, #F9A8D4 76%, transparent 100%);
+    }
+    [data-theme="light"] .tool-tile[data-tool-theme="pink"] { --t-text: #BE185D; }
+
     .tool-tile::before {
       content: '';
       position: absolute;
@@ -841,8 +893,8 @@
           </span>
         </span>
       </a>
-
-      <nav class="hidden xl:flex items-center gap-5 text-[12px] font-bold tracking-wide uppercase" style="color: var(--text-secondary);" aria-label="Quick Tool Links">
+      <nav id="desktopToolNav" class="hidden xl:flex items-center gap-4 text-[11.5px] font-bold tracking-wide uppercase" style="color: var(--text-secondary);" aria-label="Quick Tool Links">
+        <a href="/link-downloader" class="hover:text-[#FB923C] transition-colors">Downloader</a>
         <a href="/compress-pdf-photo" class="hover:text-[#FB7185] transition-colors">PDF &amp; Photo</a>
         <a href="/qr-studio" class="hover:text-[#22D3EE] transition-colors">UPI QR</a>
         <a href="/logo-maker" class="hover:text-[#C4B5FD] transition-colors">Logo Maker</a>
@@ -896,7 +948,8 @@
     </div>
 
     <div id="mobileDrawer" class="mobile-drawer xl:hidden border-t" style="border-color: var(--border-soft); background: var(--bg-surface);">
-      <nav class="px-4 py-3.5 grid grid-cols-2 gap-2 text-xs font-semibold" aria-label="Mobile Tool Navigation">
+      <nav id="mobileToolNav" class="px-4 py-3.5 grid grid-cols-2 gap-2 text-xs font-semibold" aria-label="Mobile Tool Navigation">
+        <a href="/link-downloader" class="px-3 py-2.5 rounded-xl border flex items-center gap-2 col-span-2" style="border-color: var(--border-soft); color: var(--text-primary);"><span class="w-2 h-2 rounded-full bg-orange-500 shrink-0"></span>Link Downloader &amp; Audio Studio (NEW)</a>
         <a href="/compress-pdf-photo" class="px-3 py-2.5 rounded-xl border flex items-center gap-2" style="border-color: var(--border-soft); color: var(--text-primary);"><span class="w-2 h-2 rounded-full bg-rose-500 shrink-0"></span>Compress PDF/Photo</a>
         <a href="/qr-studio" class="px-3 py-2.5 rounded-xl border flex items-center gap-2" style="border-color: var(--border-soft); color: var(--text-primary);"><span class="w-2 h-2 rounded-full bg-cyan-400 shrink-0"></span>UPI QR Studio</a>
         <a href="/logo-maker" class="px-3 py-2.5 rounded-xl border flex items-center gap-2" style="border-color: var(--border-soft); color: var(--text-primary);"><span class="w-2 h-2 rounded-full bg-violet-400 shrink-0"></span>Logo &amp; Icon Maker</a>
@@ -928,8 +981,8 @@
 
         <div class="flex flex-col lg:flex-row items-center justify-between gap-3">
           <div id="filterBar" class="w-full lg:w-auto flex items-center lg:justify-start justify-start sm:justify-center gap-2 overflow-x-auto no-scrollbar py-0.5" role="tablist" aria-label="Filter Velqur tools by category">
-            <button type="button" class="filter-pill active" data-cat="all">All Tools (<span id="allCatCount">8</span>)</button>
-            <button type="button" class="filter-pill" data-cat="utility">PDF, Logo &amp; QR</button>
+            <button type="button" class="filter-pill active" data-cat="all">All Tools (<span id="allCatCount">9</span>)</button>
+            <button type="button" class="filter-pill" data-cat="utility">Downloader, PDF &amp; QR</button>
             <button type="button" class="filter-pill" data-cat="dev">Dev &amp; SSH</button>
             <button type="button" class="filter-pill" data-cat="ai">AI Prompts</button>
             <button type="button" class="filter-pill" data-cat="finance">Crypto &amp; SIP</button>
@@ -960,6 +1013,39 @@
     <section id="tools-catalog" class="pb-14 sm:pb-20 px-4 sm:px-6 lg:px-10">
       <div class="max-w-[1560px] mx-auto">
         <div id="toolsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-5">
+
+          <!-- TOOL 0: LINK DOWNLOADER & AUDIO STUDIO (Flame Orange) -->
+          <a
+            href="/link-downloader"
+            class="tool-tile group"
+            data-tool-id="link-downloader"
+            data-tool-theme="orange"
+            style="--card-i: 0;"
+            data-cat="utility"
+            data-keywords="link downloader video audio photo quality download extract audio wav from video lecture frame capture youtube thumbnail caption hashtag copier"
+          >
+            <div class="relative z-10">
+              <div class="flex items-start justify-between gap-3 mb-4">
+                <span class="tool-icon-box">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                </span>
+                <div class="flex items-center gap-1.5">
+                  <span class="font-mono text-[9.5px] font-extrabold px-2 py-0.5 rounded-full btn-gold-shine">NEW</span>
+                  <span class="tool-badge" data-field="badge">2-STEP + WAV</span>
+                </div>
+              </div>
+              <h2 class="font-display font-extrabold text-[17.5px] leading-snug mb-1.5" style="color: var(--text-primary);" data-field="name">
+                Link Downloader &amp; Audio Studio
+              </h2>
+              <p class="text-[13px] leading-relaxed" style="color: var(--text-secondary);" data-field="tagline">
+                Download direct video, audio &amp; photo links in multiple qualities, extract WAV audio from videos, capture HD frames &amp; copy titles/captions free.
+              </p>
+            </div>
+            <div class="relative z-10 mt-5 pt-3 border-t flex items-center justify-between font-mono text-[11px]" style="border-color: var(--border-soft);">
+              <span style="color: var(--text-muted);" data-field="slug">/link-downloader</span>
+              <span class="tool-cta font-bold group-hover:translate-x-1">Open Tool →</span>
+            </div>
+          </a>
 
           <!-- TOOL 1: COMPRESS PDF, PHOTO & IMAGE (Coral Rose) -->
           <a
@@ -1255,7 +1341,7 @@
         <div class="mt-4 flex flex-wrap items-center justify-between gap-2 px-1 font-mono text-[11px]" style="color: var(--text-muted);">
           <span id="registrySyncStatus" class="inline-flex items-center gap-1.5">
             <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-            8 Built-In Tools · Live Sync (<code style="color: var(--brand-accent-text);">tools-registry.json</code>)
+            9 Built-In Tools · Live Sync (<code style="color: var(--brand-accent-text);">tools-registry.json</code>)
           </span>
           <span>100% Client-Side Execution · Zero File Uploads · Free Forever</span>
         </div>
@@ -1295,7 +1381,7 @@
             </h2>
           </div>
           <p class="text-xs sm:text-sm max-w-md" style="color: var(--text-secondary);">
-            Compare native browser APIs, privacy architecture, and direct export formats across all 8 live utilities.
+            Compare native browser APIs, privacy architecture, and direct export formats across all <span class="js-tool-count">9</span> live utilities.
           </p>
         </div>
 
@@ -1312,6 +1398,13 @@
                 </tr>
               </thead>
               <tbody id="comparisonTableBody" class="divide-y" style="border-color: var(--border-soft); color: var(--text-secondary);">
+                <tr data-row-id="link-downloader">
+                  <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="/link-downloader" class="hover:text-[#FB923C] transition-colors">Link Downloader &amp; Audio Studio</a></td>
+                  <td class="px-5 py-3.5">Direct video/audio/photo quality downloads, WAV extractor &amp; caption copy</td>
+                  <td class="px-5 py-3.5 font-mono text-xs">Web Audio API + Canvas + MediaRecorder</td>
+                  <td class="px-5 py-3.5 font-mono text-xs font-semibold text-emerald-500">Zero (100% Local)</td>
+                  <td class="px-5 py-3.5">Video, WAV Audio, HD Frames &amp; Captions</td>
+                </tr>
                 <tr data-row-id="compress-pdf-photo">
                   <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="/compress-pdf-photo" class="hover:text-[#FB7185] transition-colors">Compress PDF &amp; Photo</a></td>
                   <td class="px-5 py-3.5">Exact KB/MB &amp; pixel compression + SSC/UPSC/UP exam presets</td>
@@ -1391,7 +1484,7 @@
               Most online PDF compressors, logo makers, image resizers, and developer sites upload your Aadhaar/PAN scans, exam photos, staging JWT tokens, or UPI merchant IDs to third-party servers — slowing down your workflow and risking privacy leaks.
             </p>
             <p>
-              Built independently in India by <strong style="color: var(--text-primary);">Velqur (<a href="https://velqur.in/" class="underline" style="color: var(--brand-accent-text);">velqur.in</a>)</strong>, founded by <strong style="color: var(--text-primary);">Ankit Shrivastav</strong> in Unchahar, Raebareli (Uttar Pradesh), <strong style="color: var(--text-primary);">Velqur Tools Hub</strong> executes 100% locally inside your browser using native Web APIs — HTML5 Canvas, Web Crypto (`SubtleCrypto`), `pdf-lib`, `PDF.js`, `UPNG.js`, WebGL, and Web Workers.
+              Built independently in India by <strong style="color: var(--text-primary);">Velqur (<a href="https://velqur.in/" class="underline" style="color: var(--brand-accent-text);">velqur.in</a>)</strong>, founded by <strong style="color: var(--text-primary);">Ankit Shrivastav</strong> in Unchahar, Raebareli (Uttar Pradesh), <strong style="color: var(--text-primary);">Velqur Tools Hub</strong> executes 100% locally inside your browser using native Web APIs — HTML5 Canvas, Web Crypto (<code class="font-mono text-xs">SubtleCrypto</code>), <code class="font-mono text-xs">pdf-lib</code>, <code class="font-mono text-xs">PDF.js</code>, <code class="font-mono text-xs">UPNG.js</code>, WebGL, and Web Workers.
             </p>
             <p>
               Whether you are designing an animated SVG logo + Brand Pack (.zip), compressing a 5 MB passport photo to 45 KB for SSC/UPSC/UP Police forms, printing a branded UPI QR standee for your shop, or inspecting production JSON &amp; SSH commands, every result completes in milliseconds with zero logins and zero watermarks.
@@ -1453,7 +1546,7 @@
               <svg class="w-4 h-4 faq-chevron shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--brand-accent-text);" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </summary>
             <p class="mt-2.5 pt-2.5 border-t text-xs sm:text-sm leading-relaxed" style="border-color: var(--border-soft); color: var(--text-secondary);">
-              Yes. This hub fetches <code class="font-mono text-xs" style="color: var(--brand-accent-text);">tools-registry.json</code> with live cache-bypass (`no-store`), automatically updating existing tool cards and adding brand-new tools cleanly.
+              Yes. This hub fetches <code class="font-mono text-xs" style="color: var(--brand-accent-text);">tools-registry.json</code> with live cache-bypass (<code class="font-mono text-xs">no-store</code>), automatically updating existing tool cards, navbar links, comparison rows, footer links, and counts cleanly.
             </p>
           </details>
         </div>
@@ -1523,6 +1616,7 @@
         <div class="lg:col-span-3">
           <h3 class="font-mono text-[11px] font-bold uppercase tracking-wider mb-3" style="color: var(--brand-accent-text);">Live Web Tools</h3>
           <ul id="footerToolsList" class="grid grid-cols-2 gap-x-4 gap-y-2 text-xs sm:text-sm" style="color: var(--text-secondary);">
+            <li data-footer-id="link-downloader"><a href="/link-downloader" class="hover:opacity-100 opacity-85 transition">Link Downloader</a></li>
             <li data-footer-id="compress-pdf-photo"><a href="/compress-pdf-photo" class="hover:opacity-100 opacity-85 transition">Compress PDF/Photo</a></li>
             <li data-footer-id="qr-studio"><a href="/qr-studio" class="hover:opacity-100 opacity-85 transition">UPI QR Studio</a></li>
             <li data-footer-id="logo-maker"><a href="/logo-maker" class="hover:opacity-100 opacity-85 transition">Logo Maker</a></li>
@@ -1597,6 +1691,7 @@
         const isDark = theme === 'dark';
         const resolved = isDark ? 'dark' : 'light';
         htmlEl.setAttribute('data-theme', resolved);
+        htmlEl.classList.toggle('dark', isDark);
         if (themeIcon) themeIcon.innerHTML = isDark ? SUN_SVG : MOON_SVG;
         if (metaThemeColor) metaThemeColor.setAttribute('content', isDark ? '#0B0D12' : '#F9FAFC');
         try { localStorage.setItem('hc_theme', resolved); } catch (_) {}
@@ -1647,6 +1742,9 @@
         const realToolsCount = document.querySelectorAll('#toolsGrid .tool-tile').length;
         const allCat = document.getElementById('allCatCount');
         if (allCat) allCat.textContent = String(realToolsCount);
+        document.querySelectorAll('.js-tool-count').forEach((el) => {
+          el.textContent = String(realToolsCount);
+        });
       }
 
       function applyFilters() {
@@ -1704,129 +1802,183 @@
         return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
       }
 
+      let liveBtcLabel = 'BTC LIVE';
+
+      /* =========================================================================
+       * ZERO-TOUCH MASTER TOOLS REGISTRY ENGINE (`tools-registry.json`)
+       * Single source of truth: Add, rename, reorder, theme, or hide any tool in
+       * tools-registry.json -> Grid, Desktop Nav, Mobile Drawer, Table, Footer &
+       * Counts all update automatically with zero edits to this HTML file!
+       * ========================================================================= */
       async function syncMasterToolsRegistry() {
         if (isCrawler) return;
+        const REG_CACHE_KEY = 'velqur_tools_hub_registry_v1';
+        const FALLBACK_THEMES = ['orange', 'coral', 'cyan', 'violet', 'indigo', 'emerald', 'fuchsia', 'amber', 'blue', 'teal', 'rose', 'sky', 'lime', 'pink'];
+        const THEME_HEX = {
+          orange: '#FB923C', coral: '#FB7185', cyan: '#22D3EE', violet: '#C4B5FD',
+          indigo: '#818CF8', emerald: '#34D399', fuchsia: '#E879F9', amber: '#FBBF24',
+          blue: '#60A5FA', teal: '#2DD4BF', rose: '#FB7185', sky: '#38BDF8', lime: '#A3E635', pink: '#F472B6',
+        };
+        const ICON_MAP = {
+          'link-downloader': '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>',
+          'compress-pdf-photo': '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/>',
+          'qr-studio': '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zm4 4h3v3h-3zm-4 3h2m3-7h2v2"/>',
+          'logo-maker': '<path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/>',
+          'dev-utils': '<path d="M12 2 4 5v6c0 5.25 3.4 10.15 8 11 4.6-.85 8-5.75 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/>',
+          'ssh-tools': '<polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/>',
+          'ai-prompts': '<path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"/><path d="M5 3v4M3 5h4M19 17v4M17 19h4"/>',
+          'crypto-calculator': '<path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/>',
+          'rubikqube': '<path d="m21 16-9 5-9-5V8l9-5 9 5v8Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/>',
+        };
+        function iconSvgFor(tool) {
+          const id = String(tool.id || '').toLowerCase();
+          const cat = String(tool.category || '').toLowerCase();
+          if (ICON_MAP[id]) return ICON_MAP[id];
+          if (/download|video|audio|media|mp3|mp4/.test(id)) return ICON_MAP['link-downloader'];
+          if (/pdf|photo|image|compress|resize/.test(id)) return ICON_MAP['compress-pdf-photo'];
+          if (/qr|upi|barcode/.test(id)) return ICON_MAP['qr-studio'];
+          if (/logo|icon|design|draw|svg/.test(id)) return ICON_MAP['logo-maker'];
+          if (/ssh|cli|linux|terminal/.test(id)) return ICON_MAP['ssh-tools'];
+          if (/ai|prompt|gpt|llm/.test(id) || cat.includes('ai')) return ICON_MAP['ai-prompts'];
+          if (/crypto|sip|swp|calc|tax|finance|emi/.test(id) || cat.includes('finance')) return ICON_MAP['crypto-calculator'];
+          if (/cube|game|puzzle|3d/.test(id) || cat.includes('puzzle')) return ICON_MAP['rubikqube'];
+          if (cat.includes('dev')) return ICON_MAP['dev-utils'];
+          return '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/>';
+        }
+
+        function renderRegistryToHub(registry, isLive) {
+          if (!registry || !Array.isArray(registry.tools) || !registry.tools.length) return;
+          const tools = registry.tools.filter((t) => t && t.id && t.hidden !== true);
+          if (!tools.length) return;
+
+          const grid = document.getElementById('toolsGrid');
+          const desktopNav = document.getElementById('desktopToolNav');
+          const mobileNav = document.getElementById('mobileToolNav');
+          const tableBody = document.getElementById('comparisonTableBody');
+          const footerList = document.getElementById('footerToolsList');
+          const syncStatus = document.getElementById('registrySyncStatus');
+
+          /* 1. Rebuild Main Tool Cards Grid in exact registry order */
+          if (grid) {
+            grid.innerHTML = tools.map((tool, idx) => {
+              const slug = String(tool.slug || tool.id).replace(/^\/+/, '');
+              const href = esc(tool.url || `/${slug}`);
+              const theme = esc(tool.theme || FALLBACK_THEMES[idx % FALLBACK_THEMES.length]);
+              const rawBadge = String(tool.badge || 'FREE').trim();
+              const isNew = tool.isNew === true || /^NEW\b/i.test(rawBadge);
+              const cleanBadge = rawBadge.replace(/^NEW\s*[·•-]\s*/i, '').trim() || 'FREE';
+              const extraPill = tool.id === 'crypto-calculator'
+                ? `<span id="hubBtcMini" class="font-mono text-[9.5px] font-bold px-2 py-0.5 rounded-full border" style="background:var(--bg-subtle);border-color:var(--border-soft);color:var(--text-secondary)">${esc(liveBtcLabel)}</span>`
+                : (isNew ? '<span class="font-mono text-[9.5px] font-extrabold px-2 py-0.5 rounded-full btn-gold-shine">NEW</span>' : '');
+
+              return `
+                <a href="${href}" class="tool-tile group" data-tool-id="${esc(tool.id)}" data-tool-theme="${theme}" style="--card-i:${idx};" data-cat="${esc(tool.category || 'utility')}" data-keywords="${esc(tool.keywords || `${tool.name} ${tool.tagline || ''}`)}">
+                  <div class="relative z-10">
+                    <div class="flex items-start justify-between gap-3 mb-4">
+                      <span class="tool-icon-box">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${iconSvgFor(tool)}</svg>
+                      </span>
+                      <div class="flex items-center gap-1.5">
+                        ${extraPill}
+                        <span class="tool-badge" data-field="badge">${esc(cleanBadge)}</span>
+                      </div>
+                    </div>
+                    <h2 class="font-display font-extrabold text-[17.5px] leading-snug mb-1.5" style="color:var(--text-primary);" data-field="name">${esc(tool.name)}</h2>
+                    <p class="text-[13px] leading-relaxed" style="color:var(--text-secondary);" data-field="tagline">${esc(tool.tagline || tool.description || '')}</p>
+                  </div>
+                  <div class="relative z-10 mt-5 pt-3 border-t flex items-center justify-between font-mono text-[11px]" style="border-color:var(--border-soft);">
+                    <span style="color:var(--text-muted);" data-field="slug">/${esc(slug)}</span>
+                    <span class="tool-cta font-bold group-hover:translate-x-1">Open Tool →</span>
+                  </div>
+                </a>`;
+            }).join('');
+            bindSpotlights(grid);
+          }
+
+          /* 2. Rebuild Desktop Quick Navbar (Up to 9 clean items so navbar never wraps) */
+          if (desktopNav) {
+            desktopNav.innerHTML = tools.slice(0, 9).map((tool, idx) => {
+              const slug = String(tool.slug || tool.id).replace(/^\/+/, '');
+              const href = esc(tool.url || `/${slug}`);
+              const hex = THEME_HEX[tool.theme || FALLBACK_THEMES[idx % FALLBACK_THEMES.length]] || '#F7D138';
+              const shortLbl = esc(tool.shortName || tool.name);
+              return `<a href="${href}" class="transition-colors hover:opacity-100" onmouseenter="this.style.color='${hex}'" onmouseleave="this.style.color=''">${shortLbl}</a>`;
+            }).join('');
+          }
+
+          /* 3. Rebuild Mobile Drawer Links */
+          if (mobileNav) {
+            const linksHtml = tools.map((tool, idx) => {
+              const slug = String(tool.slug || tool.id).replace(/^\/+/, '');
+              const href = esc(tool.url || `/${slug}`);
+              const hex = THEME_HEX[tool.theme || FALLBACK_THEMES[idx % FALLBACK_THEMES.length]] || '#F7D138';
+              const spanFull = (tools.length % 2 === 1 && idx === 0) ? ' col-span-2' : '';
+              return `<a href="${href}" class="px-3 py-2.5 rounded-xl border flex items-center gap-2${spanFull}" style="border-color:var(--border-soft);color:var(--text-primary);"><span class="w-2 h-2 rounded-full shrink-0" style="background:${hex};"></span><span class="truncate">${esc(tool.shortName || tool.name)}</span></a>`;
+            }).join('');
+            mobileNav.innerHTML = linksHtml + '<a href="https://haalchaal.velqur.in/" class="col-span-2 px-3 py-2.5 rounded-xl text-center font-extrabold btn-emerald-cta">Haal Chaal Android App ↗</a>';
+          }
+
+          /* 4. Rebuild Technical Comparison Table */
+          if (tableBody) {
+            tableBody.innerHTML = tools.map((tool, idx) => {
+              const slug = String(tool.slug || tool.id).replace(/^\/+/, '');
+              const href = esc(tool.url || `/${slug}`);
+              const hex = THEME_HEX[tool.theme || FALLBACK_THEMES[idx % FALLBACK_THEMES.length]] || '#F7D138';
+              return `
+                <tr data-row-id="${esc(tool.id)}">
+                  <td class="px-5 py-3.5 font-bold" style="color:var(--text-primary);"><a href="${href}" class="transition-colors" onmouseenter="this.style.color='${hex}'" onmouseleave="this.style.color=''">${esc(tool.name)}</a></td>
+                  <td class="px-5 py-3.5">${esc(tool.tagline || tool.description || 'Client-side browser utility')}</td>
+                  <td class="px-5 py-3.5 font-mono text-xs">${esc(tool.engine || 'Native Browser APIs')}</td>
+                  <td class="px-5 py-3.5 font-mono text-xs font-semibold text-emerald-500">Zero (100% Local)</td>
+                  <td class="px-5 py-3.5">${esc(tool.output || 'Instant Local Export')}</td>
+                </tr>`;
+            }).join('');
+          }
+
+          /* 5. Rebuild Footer Live Web Tools Links */
+          if (footerList) {
+            footerList.innerHTML = tools.map((tool) => {
+              const slug = String(tool.slug || tool.id).replace(/^\/+/, '');
+              const href = esc(tool.url || `/${slug}`);
+              return `<li data-footer-id="${esc(tool.id)}"><a href="${href}" class="hover:opacity-100 opacity-85 transition">${esc(tool.shortName || tool.name)}</a></li>`;
+            }).join('');
+          }
+
+          updateToolCounts();
+          applyFilters();
+
+          if (syncStatus && isLive) {
+            syncStatus.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Live Synced (${tools.length} tools from <code style="color: var(--brand-accent-text);">tools-registry.json</code>)`;
+          }
+        }
+
+        /* Instant 0ms render from local cache on repeat visits */
+        try {
+          const cached = JSON.parse(localStorage.getItem(REG_CACHE_KEY) || 'null');
+          if (cached && Array.isArray(cached.tools) && cached.tools.length) {
+            renderRegistryToHub(cached, false);
+          }
+        } catch (_) {}
+
+        /* Always fetch fresh cache-busted tools-registry.json */
         const bust = Date.now();
         const urls = [
+          `/tools-registry.json?v=${bust}`,
           `tools-registry.json?v=${bust}`,
           `https://tools.velqur.in/tools-registry.json?v=${bust}`,
         ];
-
-        let registry = null;
         for (const u of urls) {
           try {
             const res = await fetch(u, { cache: 'no-store' });
             if (res.ok) {
-              registry = await res.json();
-              break;
-            }
-          } catch (_) {}
-        }
-        if (!registry || !Array.isArray(registry.tools) || !registry.tools.length) return;
-
-        const grid = document.getElementById('toolsGrid');
-        const footerList = document.getElementById('footerToolsList');
-        const tableBody = document.getElementById('comparisonTableBody');
-        const syncStatus = document.getElementById('registrySyncStatus');
-
-        let updatedCount = 0;
-        let addedCount = 0;
-        const dynamicThemes = ['coral', 'cyan', 'violet', 'indigo', 'emerald', 'fuchsia', 'amber', 'blue'];
-
-        registry.tools.forEach((tool, idx) => {
-          if (!tool || !tool.id) return;
-          const slug = String(tool.slug || tool.id).replace(/^\/+/, '');
-          const href = tool.url || `/${slug}`;
-          const existingCard = grid?.querySelector(`.tool-tile[data-tool-id="${CSS.escape(tool.id)}"]`);
-
-          if (existingCard) {
-            const nameEl = existingCard.querySelector('[data-field="name"]');
-            const tagEl = existingCard.querySelector('[data-field="tagline"]');
-            const badgeEl = existingCard.querySelector('[data-field="badge"]');
-            const slugEl = existingCard.querySelector('[data-field="slug"]');
-
-            if (tool.name && nameEl && nameEl.textContent.trim() !== tool.name.trim()) {
-              nameEl.textContent = tool.name.trim();
-              updatedCount++;
-            }
-            if ((tool.tagline || tool.description) && tagEl) {
-              const nextDesc = (tool.tagline || tool.description).trim();
-              if (tagEl.textContent.trim() !== nextDesc) {
-                tagEl.textContent = nextDesc;
-                updatedCount++;
+              const registry = await res.json();
+              if (registry && Array.isArray(registry.tools) && registry.tools.length) {
+                renderRegistryToHub(registry, true);
+                try { localStorage.setItem(REG_CACHE_KEY, JSON.stringify(registry)); } catch (_) {}
+                break;
               }
             }
-            if (tool.badge && badgeEl && badgeEl.textContent.trim() !== tool.badge.trim()) {
-              badgeEl.textContent = tool.badge.trim();
-              updatedCount++;
-            }
-            if (tool.theme) existingCard.dataset.toolTheme = tool.theme;
-            if (slugEl) slugEl.textContent = `/${slug}`;
-            if (href) existingCard.setAttribute('href', href);
-            if (tool.keywords) existingCard.dataset.keywords = tool.keywords;
-            if (tool.category) existingCard.dataset.cat = tool.category;
-            return;
-          }
-
-          addedCount++;
-          const card = document.createElement('a');
-          card.href = href;
-          card.className = 'tool-tile group';
-          card.dataset.toolId = tool.id;
-          card.dataset.toolTheme = tool.theme || dynamicThemes[idx % dynamicThemes.length];
-          card.style.setProperty('--card-i', String(idx));
-          card.dataset.cat = tool.category || 'utility';
-          card.dataset.keywords = tool.keywords || `${tool.name} ${tool.tagline || ''}`;
-          card.innerHTML = `
-            <div class="relative z-10">
-              <div class="flex items-start justify-between gap-3 mb-4">
-                <span class="tool-icon-box">
-                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg>
-                </span>
-                <div class="flex items-center gap-1.5">
-                  <span class="font-mono text-[9.5px] font-extrabold px-2 py-0.5 rounded-full btn-gold-shine">NEW</span>
-                  <span class="tool-badge" data-field="badge">${esc(tool.badge || 'TOOL')}</span>
-                </div>
-              </div>
-              <h2 class="font-display font-extrabold text-[17.5px] leading-snug mb-1.5" style="color: var(--text-primary);" data-field="name">${esc(tool.name)}</h2>
-              <p class="text-[13px] leading-relaxed" style="color: var(--text-secondary);" data-field="tagline">${esc(tool.tagline || tool.description || '')}</p>
-            </div>
-            <div class="relative z-10 mt-5 pt-3 border-t flex items-center justify-between font-mono text-[11px]" style="border-color: var(--border-soft);">
-              <span style="color: var(--text-muted);" data-field="slug">/${esc(slug)}</span>
-              <span class="tool-cta font-bold group-hover:translate-x-1">Open Tool →</span>
-            </div>
-          `;
-          grid?.appendChild(card);
-
-          if (tableBody && !tableBody.querySelector(`tr[data-row-id="${CSS.escape(tool.id)}"]`)) {
-            const tr = document.createElement('tr');
-            tr.dataset.rowId = tool.id;
-            tr.innerHTML = `
-              <td class="px-5 py-3.5 font-bold" style="color: var(--text-primary);"><a href="${esc(href)}" class="hover:opacity-80 transition-opacity">${esc(tool.name)}</a></td>
-              <td class="px-5 py-3.5">${esc(tool.tagline || tool.description || 'Client-side browser utility')}</td>
-              <td class="px-5 py-3.5 font-mono text-xs">${esc(tool.engine || 'Native Browser APIs')}</td>
-              <td class="px-5 py-3.5 font-mono text-xs font-semibold text-emerald-500">Zero (100% Local)</td>
-              <td class="px-5 py-3.5">${esc(tool.output || 'Instant Local Export')}</td>
-            `;
-            tableBody.appendChild(tr);
-          }
-
-          if (footerList && !footerList.querySelector(`li[data-footer-id="${CSS.escape(tool.id)}"]`)) {
-            const li = document.createElement('li');
-            li.dataset.footerId = tool.id;
-            li.innerHTML = `<a href="${esc(href)}" class="hover:opacity-100 opacity-85 transition">${esc(tool.shortName || tool.name)}</a>`;
-            footerList.appendChild(li);
-          }
-        });
-
-        updateToolCounts();
-        if (addedCount > 0 || updatedCount > 0) {
-          bindSpotlights(grid);
-          applyFilters();
-        }
-        if (syncStatus) {
-          const total = document.querySelectorAll('#toolsGrid .tool-tile').length;
-          syncStatus.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Synced live (${total} tools from <code style="color: var(--brand-accent-text);">tools-registry.json</code>)`;
+          } catch (_) {}
         }
       }
 
@@ -1837,9 +1989,10 @@
           if (res.ok) {
             const d = await res.json();
             const p = parseFloat(d.price);
-            const pill = document.getElementById('hubBtcMini');
-            if (!Number.isNaN(p) && pill) {
-              pill.textContent = 'BTC $' + Math.round(p).toLocaleString('en-US');
+            if (!Number.isNaN(p)) {
+              liveBtcLabel = 'BTC $' + Math.round(p).toLocaleString('en-US');
+              const pill = document.getElementById('hubBtcMini');
+              if (pill) pill.textContent = liveBtcLabel;
             }
           }
         } catch (_) {}
@@ -1859,7 +2012,8 @@
       }
 
       const sponsorSlots = Array.from(document.querySelectorAll('[data-sponsor-slot]'));
-      if (sponsorSlots.length) {
+      const isVelqurHost = /(^|\.)velqur\.in$/i.test(window.location.hostname || '');
+      if (sponsorSlots.length && !isCrawler && isVelqurHost) {
         const inspectSlot = (slot) => {
           const adIns = slot.querySelector('ins.adsbygoogle');
           if (!adIns) return;
