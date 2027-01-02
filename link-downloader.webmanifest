@@ -1,0 +1,13 @@
+{
+  "name": "Velqur Video & Audio Converter",
+  "short_name": "Converter",
+  "start_url": "/link-downloader",
+  "scope": "/link-downloader",
+  "display": "standalone",
+  "background_color": "#090B10",
+  "theme_color": "#090B10",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
