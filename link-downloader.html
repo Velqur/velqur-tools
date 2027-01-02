@@ -16,7 +16,7 @@
   />
   <meta
     name="keywords"
-    content="link downloader, direct video link downloader, audio link downloader, photo quality downloader, extract audio from video free, video to wav converter browser, youtube hd thumbnail and caption copier, lecture video frame capture, caption and hashtag copy tool, Velqur Tools, tools.velqur.in"
+    content="link downloader, direct video link downloader, audio link downloader, photo quality downloader, extract audio from video free, video to wav converter browser, lecture video frame capture, caption and hashtag copy tool, Velqur Tools, tools.velqur.in"
   />
   <meta name="author" content="Ankit Shrivastav, Velqur" />
   <meta name="publisher" content="Velqur" />
@@ -112,7 +112,7 @@
           {
             "@type": "Question",
             "name": "Does this tool upload my files or links to any remote server?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No. Local video/audio extraction, image resizing, frame capture, and caption editing run 100% inside your own browser tab with zero server uploads and zero watermarks." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Your files are never uploaded; conversion runs inside your browser. For public YouTube, Vimeo and SoundCloud links, the link is sent to noembed.com to fetch the title and cover image." }
           }
         ]
       }
@@ -478,6 +478,7 @@
       .vq-fill, .vq-core { opacity: 1 !important; }
     }
   </style>
+  <link rel="manifest" href="/link-downloader.webmanifest" />
 </head>
 <body class="min-h-screen flex flex-col selection:bg-orange-500 selection:text-white">
 
@@ -680,7 +681,7 @@
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-4 border-t text-left text-xs" style="border-color: var(--border-soft);">
             <div class="p-3 rounded-xl border" style="background: var(--bg-surface); border-color: var(--border-soft);">
               <div class="font-bold" style="color: var(--flame-text);">Multi-Quality</div>
-              <div class="text-[11px] mt-0.5" style="color: var(--text-muted);">Original · 1080p · 720p · 480p</div>
+              <div class="text-[11px] mt-0.5" style="color: var(--text-muted);">Video 720p/480p · Photo 1080p</div>
             </div>
             <div class="p-3 rounded-xl border" style="background: var(--bg-surface); border-color: var(--border-soft);">
               <div class="font-bold" style="color: var(--flame-text);">Video → WAV Audio</div>
@@ -822,6 +823,54 @@
 
       </div>
 
+      <section id="proPanel" class="hidden glass-panel p-5 sm:p-7 space-y-5">
+        <h3 class="font-display font-extrabold text-lg sm:text-xl">Pro Studio</h3>
+        <p id="proWarn" class="hidden rounded-xl border border-amber-500/40 bg-amber-500/10 p-3 text-xs text-amber-400">Large file: this may be slow or fail on a low-memory phone. Trim a shorter part first.</p>
+
+        <div id="proTimeline" class="space-y-2 text-xs">
+          <label class="block">Start <span id="proStartLbl" class="font-mono">0s</span><input id="proStart" type="range" min="0" step="0.1" value="0" class="w-full accent-orange-500" /></label>
+          <label class="block">End <span id="proEndLbl" class="font-mono">0s</span><input id="proEnd" type="range" min="0" step="0.1" value="0" class="w-full accent-orange-500" /></label>
+        </div>
+
+        <div id="proAudio" class="flex flex-wrap gap-2">
+          <button type="button" data-mp3="192" class="btn-flame-primary px-4 py-2 rounded-xl text-xs font-extrabold">MP3 192 kbps</button>
+          <button type="button" data-mp3="96" class="btn-flame-soft px-4 py-2 rounded-xl text-xs font-bold">MP3 96 kbps (small)</button>
+        </div>
+
+        <div id="proVideo" class="space-y-3 text-xs">
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <label>Target size<select id="proSize" class="flame-input mt-1"><option value="0">Auto</option><option value="16">Under 16 MB</option><option value="25">Under 25 MB</option><option value="50">Under 50 MB</option></select></label>
+            <label>Resolution<select id="proRes" class="flame-input mt-1"><option value="0">Original</option><option value="1080">1080p</option><option value="720">720p</option><option value="480">480p</option></select></label>
+            <label>Rotate<select id="proRot" class="flame-input mt-1"><option value="0">None</option><option value="90">90°</option><option value="180">180°</option><option value="270">270°</option></select></label>
+            <label>Crop<select id="proCrop" class="flame-input mt-1"><option value="">None</option><option value="0.5625">9:16 (Reels)</option><option value="1">1:1 (Square)</option><option value="1.7778">16:9</option></select></label>
+          </div>
+          <label class="inline-flex items-center gap-2"><input id="proMute" type="checkbox" class="accent-orange-500" /> Remove audio</label>
+          <div class="flex flex-wrap gap-2">
+            <button id="proConvertBtn" type="button" class="btn-flame-primary px-4 py-2 rounded-xl text-xs font-extrabold">Export MP4</button>
+            <button id="proGifBtn" type="button" class="btn-flame-soft px-4 py-2 rounded-xl text-xs font-bold">Make GIF (max 10s)</button>
+          </div>
+        </div>
+
+        <div id="proSubs" class="space-y-2 text-xs">
+          <div class="flex flex-wrap items-center gap-2">
+            <select id="proLang" class="flame-input !w-auto" aria-label="Subtitle language"><option value="">Auto detect</option><option value="english">English</option><option value="hindi">Hindi</option><option value="spanish">Spanish</option><option value="portuguese">Portuguese</option><option value="arabic">Arabic</option></select>
+            <button id="proSubBtn" type="button" class="btn-flame-soft px-4 py-2 rounded-xl font-bold">Create Subtitles (.srt)</button>
+          </div>
+          <p style="color: var(--text-muted);">First use downloads a speech model (tens of MB). Your file stays on your device. Accuracy varies, so check the text.</p>
+        </div>
+
+        <div id="proImage" class="flex flex-wrap items-end gap-3 text-xs">
+          <label>Max size (KB)<input id="proKb" type="number" min="20" value="200" class="flame-input mt-1" /></label>
+          <button id="proImgBtn" type="button" class="btn-flame-primary px-4 py-2.5 rounded-xl font-extrabold">Compress</button>
+          <button id="proRotImgBtn" type="button" class="btn-flame-soft px-4 py-2.5 rounded-xl font-bold">Rotate 90°</button>
+        </div>
+
+        <div class="border-t pt-4 text-xs space-y-2" style="border-color: var(--border-soft);">
+          <label class="block font-bold">Batch: many photos → compressed JPG, many audio/video → MP3<input id="proBatch" type="file" multiple accept="image/*,audio/*,video/*" class="flame-input mt-1" /></label>
+        </div>
+        <button id="proCancel" type="button" class="hidden btn-flame-soft px-4 py-2 rounded-xl text-xs font-bold">Cancel</button>
+      </section>
+
       <!-- =========================================================================
            DEDICATED TITLE, DESCRIPTION, CAPTIONS & HASHTAGS COPY-PASTE STUDIO
            ========================================================================= -->
@@ -902,6 +951,11 @@
     <!-- =========================================================================
          3. SUPPORTED FORMATS MATRIX & FAQ
          ========================================================================= -->
+    <aside class="glass-panel p-5 text-xs leading-relaxed" style="color: var(--text-secondary);" aria-label="Disclaimer">
+      <strong style="color: var(--flame-text);">Disclaimer:</strong> Use this tool only for files you own or have permission to download, copy or edit. You are responsible for following copyright law and the terms of the source website. Velqur does not host any media and is not affiliated with YouTube, Vimeo, SoundCloud or any other platform.
+      <span class="block mt-1.5">अस्वीकरण: सिर्फ़ वही फ़ाइल डाउनलोड या एडिट करें जो आपकी अपनी हो या जिसकी आपको अनुमति हो। कॉपीराइट और स्रोत वेबसाइट के नियमों की ज़िम्मेदारी उपयोगकर्ता की है।</span>
+    </aside>
+
     <section id="supported-matrix" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
       <div class="lg:col-span-5 glass-panel p-5 sm:p-6 space-y-4">
         <div>
@@ -936,7 +990,7 @@
             <span class="faq-arrow font-mono" style="color: var(--flame-text);">▾</span>
           </summary>
           <p class="mt-2 pt-2 border-t text-xs sm:text-sm leading-relaxed" style="border-color: var(--border-soft); color: var(--text-secondary);">
-            Direct Video (<code class="font-mono">.mp4, .webm, .mov</code>), Audio (<code class="font-mono">.mp3, .wav, .ogg, .m4a</code>), and Photo (<code class="font-mono">.jpg, .png, .webp, .gif</code>) links, plus public YouTube, Vimeo, and SoundCloud URLs for HD thumbnails and title/caption extraction. Code and HTML links are blocked automatically.
+            Direct Video (<code class="font-mono">.mp4, .webm, .mov</code>), Audio (<code class="font-mono">.mp3, .wav, .ogg, .m4a</code>), and Photo (<code class="font-mono">.jpg, .png, .webp, .gif</code>) links, plus public YouTube, Vimeo, and SoundCloud URLs for cover images and titles. Video and audio from these platforms are not downloaded. Code and HTML links are blocked automatically.
           </p>
         </details>
 
@@ -956,7 +1010,7 @@
             <span class="faq-arrow font-mono" style="color: var(--flame-text);">▾</span>
           </summary>
           <p class="mt-2 pt-2 border-t text-xs sm:text-sm leading-relaxed" style="border-color: var(--border-soft); color: var(--text-secondary);">
-            Never. Every conversion, audio extraction, frame capture, and caption edit runs strictly inside your browser tab with zero watermarks.
+            Your files are never uploaded; conversion runs inside your browser. For public YouTube, Vimeo and SoundCloud links, the link is sent to noembed.com to fetch the title and cover image.
           </p>
         </details>
       </div>
@@ -1197,6 +1251,10 @@
           return { error: `Blocked: ".${ext}" is a code, webpage, or executable file. Only video, audio, and photo links are allowed.` };
         }
 
+        if (host === 'github.com' && /\/blob\//.test(path)) {
+          return { error: 'This is a GitHub web page, not the file. Open it, click "Raw" and paste that link.' };
+        }
+
         if (VIDEO_EXTS.has(ext)) return { kind: 'video', url: u.href, ext, name: lastSeg };
         if (AUDIO_EXTS.has(ext)) return { kind: 'audio', url: u.href, ext, name: lastSeg };
         if (IMAGE_EXTS.has(ext)) return { kind: 'image', url: u.href, ext, name: lastSeg };
@@ -1206,7 +1264,7 @@
         if (host.includes('vimeo.com') && /\/\d+/.test(path)) return { kind: 'oembed', provider: 'Vimeo', url: u.href, name: 'vimeo_video' };
         if (host.includes('soundcloud.com') && path.split('/').filter(Boolean).length >= 2) return { kind: 'oembed', provider: 'SoundCloud', url: u.href, name: 'soundcloud_track' };
 
-        if (/(instagram\.com|threads\.net|facebook\.com|fb\.watch|tiktok\.com|x\.com|twitter\.com)/i.test(host)) {
+        if (/(^|\.)(instagram\.com|threads\.net|facebook\.com|fb\.watch|tiktok\.com|x\.com|twitter\.com)$/i.test(host)) {
           return {
             error: 'This platform blocks direct browser media access. If you have the video saved on your device, switch to the "Local Video → Audio & Quality" tab to extract WAV audio, capture HD frames, or export 720p/480p clips.'
           };
@@ -1286,6 +1344,7 @@
       }
 
       function enterStep2() {
+        setTimeout(() => window.dispatchEvent(new Event('vq:ready')), 0);
         $('step1View').classList.add('hidden');
         $('step2View').classList.remove('hidden');
         $('stepBadgeText').textContent = 'STEP 2 OF 2 · CHOOSE QUALITY & COPY CAPTIONS';
@@ -1293,6 +1352,7 @@
       }
 
       function backToStep1() {
+        window.dispatchEvent(new Event('vq:reset'));
         resetMediaElements();
         setProgress(false);
         $('step2View').classList.add('hidden');
@@ -1503,7 +1563,7 @@
 
         $('resultHeadingTitle').textContent = title;
         $('modeNoticeBox').classList.remove('hidden');
-        $('modeNoticeBox').innerHTML = `<strong style="color:var(--flame-text)">${esc(info.provider)} Public Asset Kit:</strong> Download high-resolution cover thumbnails above and copy the official Title, Creator, and Hashtags below. For WAV audio extraction or clip trimming, open a saved file in the <strong>Local Video → Audio &amp; Quality</strong> tab.`;
+        $('modeNoticeBox').innerHTML = `<strong style="color:var(--flame-text)">${esc(info.provider)} Public Asset Kit:</strong> Download high-resolution cover thumbnails above and copy the Title and Creator below (hashtags are suggested from the title). Thumbnails belong to their creators: use them only for your own videos or with permission. For WAV audio extraction or clip trimming, open a saved file in the <strong>Local Video → Audio &amp; Quality</strong> tab.`;
 
         updateSpecsAndCaptions(title);
         renderQualityOptions();
@@ -1691,72 +1751,9 @@
         }
       }
 
-      async function reencodeVideoQuality(targetH, bitrateMbps, tag) {
-        if (state.busy) return showToast('Another export is already in progress.', 'warning');
-        const v = $('previewVideo');
-        if (!v.videoWidth || !window.MediaRecorder || !HTMLCanvasElement.prototype.captureStream) {
-          return showToast('Video re-encoding is not supported in this browser.', 'error');
-        }
-        state.busy = true;
-        try {
-          const scale = v.videoHeight > targetH ? (targetH / v.videoHeight) : 1;
-          const w = Math.max(2, Math.round((v.videoWidth * scale) / 2) * 2);
-          const h = Math.max(2, Math.round((v.videoHeight * scale) / 2) * 2);
-
-          const c = document.createElement('canvas');
-          c.width = w; c.height = h;
-          const ctx = c.getContext('2d');
-
-          const startSec = Math.max(0, Number($('trimStartInput').value) || 0);
-          const endRaw = Number($('trimEndInput').value) || 0;
-          const dur = Math.min(60, Math.max(1, (endRaw > startSec ? endRaw : (v.duration || 10)) - startSec));
-
-          const types = ['video/mp4;codecs=avc1.42E01E', 'video/mp4', 'video/webm;codecs=vp9', 'video/webm'];
-          const mime = types.find((t) => MediaRecorder.isTypeSupported(t)) || 'video/webm';
-          const ext = mime.includes('mp4') ? 'mp4' : 'webm';
-
-          const canvasStream = c.captureStream(30);
-          const tracks = [...canvasStream.getVideoTracks()];
-          try {
-            const mediaStream = v.captureStream ? v.captureStream() : (v.mozCaptureStream ? v.mozCaptureStream() : null);
-            if (mediaStream) mediaStream.getAudioTracks().forEach((tr) => tracks.push(tr));
-          } catch (_) {}
-
-          const combined = new MediaStream(tracks);
-          const rec = new MediaRecorder(combined, { mimeType: mime, videoBitsPerSecond: bitrateMbps * 1e6 });
-          const chunks = [];
-          rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
-          const done = new Promise((r) => { rec.onstop = r; });
-
-          v.currentTime = startSec;
-          await new Promise((r) => { v.onseeked = r; setTimeout(r, 400); });
-          await v.play();
-          rec.start();
-
-          const t0 = performance.now();
-          await new Promise((resolve) => {
-            const drawTick = () => {
-              const elapsed = (performance.now() - t0) / 1000;
-              ctx.drawImage(v, 0, 0, w, h);
-              setProgress(true, (elapsed / dur) * 100, `Exporting ${tag} (${w}×${h}) · ${elapsed.toFixed(1)}s / ${dur.toFixed(1)}s`);
-              if (elapsed < dur && !v.ended) requestAnimationFrame(drawTick);
-              else resolve();
-            };
-            drawTick();
-          });
-
-          v.pause();
-          rec.stop();
-          await done;
-          canvasStream.getTracks().forEach((t) => t.stop());
-          downloadBlob(new Blob(chunks, { type: mime }), `${cleanName($('capTitleInput').value || state.filename)}_${tag}.${ext}`);
-        } catch (err) {
-          console.error(err);
-          showToast('Video re-encoding requires a CORS-enabled URL or local video file.', 'error');
-        } finally {
-          state.busy = false;
-          setProgress(false);
-        }
+      function reencodeVideoQuality(targetH) {
+        if (!window.VQPro) return showToast('Converter is still loading. Check your internet and try again.', 'warning');
+        window.VQPro.convert({ maxHeight: targetH });
       }
 
       function renderQualityOptions() {
@@ -1774,10 +1771,10 @@
             primary: true,
             onClick: () => forceDownloadUrl(state.url, state.filename),
           });
-          if (state.height === 0 || state.height >= 720) {
+          if (state.height === 0 || state.height > 720) {
             addQualityRow(list, {
               title: 'HD 720p Video Clip',
-              sub: '720p · 2.5 Mbps · Applies clip trim (up to 60s)',
+              sub: '720p MP4 · Applies clip trim · Full length',
               badge: '720P HD',
               btnText: 'Export 720p',
               icon: ICON_FILM,
@@ -2084,8 +2081,279 @@
         window.addEventListener('load', () => setTimeout(bootAds, 2800), { once: true });
       }
 
+      window.VQ = { state, setProgress, downloadBlob, showToast, cleanName };
       renderHistory();
     })();
+  </script>
+  <script type="module">
+const V = window.VQ, st = V.state, $ = (id) => document.getElementById(id);
+const CDN = 'https://cdn.jsdelivr.net/npm/';
+let cancelled = false, conversion = null, asr = null;
+
+const tick = () => new Promise((r) => setTimeout(r));
+const check = () => { if (cancelled) throw new Error('cancelled'); };
+const baseName = () => V.cleanName($('capTitleInput').value || st.filename);
+
+async function job(label, fn) {
+  if (st.busy) return V.showToast('Another export is already in progress.', 'warning');
+  st.busy = true; cancelled = false;
+  $('proCancel').classList.remove('hidden');
+  V.setProgress(true, 1, label);
+  try { await fn(); }
+  catch (e) {
+    console.error(e);
+    V.showToast(cancelled ? 'Cancelled.' : `Failed: ${e.message || 'unsupported file or browser'}`, cancelled ? 'info' : 'error');
+  } finally {
+    st.busy = false; conversion = null;
+    $('proCancel').classList.add('hidden');
+    V.setProgress(false);
+  }
+}
+
+async function source() {
+  if (st.localFile) return st.localFile;
+  const res = await fetch(st.url);
+  if (!res.ok) throw new Error('host did not allow the download');
+  return res.blob();
+}
+
+function range(duration) {
+  const a = Math.max(0, Number($('trimStartInput').value) || 0);
+  const b = Number($('trimEndInput').value) || 0;
+  return { start: Math.min(a, duration), end: b > a && b <= duration ? b : duration };
+}
+
+async function decode(blob, sampleRate) {
+  const Ctx = window.AudioContext || window.webkitAudioContext;
+  const ctx = new Ctx(sampleRate ? { sampleRate } : undefined);
+  try { return await ctx.decodeAudioData(await blob.arrayBuffer()); }
+  finally { ctx.close(); }
+}
+
+/* ---------- MP3 ---------- */
+async function toMp3(blob, kbps, trim) {
+  const { Mp3Encoder } = await import(CDN + '@breezystack/lamejs@1.2.7/+esm');
+  const buf = await decode(blob, 44100);
+  const { start, end } = trim ? range(buf.duration) : { start: 0, end: buf.duration };
+  const from = Math.floor(start * buf.sampleRate), to = Math.min(buf.length, Math.floor(end * buf.sampleRate));
+  const chs = Math.min(2, buf.numberOfChannels);
+  const data = Array.from({ length: chs }, (_, i) => buf.getChannelData(i));
+  const enc = new Mp3Encoder(chs, buf.sampleRate, kbps);
+  const out = [], N = 1152;
+  for (let i = from, n = 0; i < to; i += N, n++) {
+    const pcm = data.map((d) => {
+      const part = d.subarray(i, Math.min(to, i + N)), x = new Int16Array(part.length);
+      for (let k = 0; k < part.length; k++) x[k] = Math.max(-1, Math.min(1, part[k])) * 32767;
+      return x;
+    });
+    const frame = enc.encodeBuffer(...pcm);
+    if (frame.length) out.push(new Uint8Array(frame));
+    if (n % 200 === 0) { check(); V.setProgress(true, ((i - from) / (to - from)) * 100, 'Encoding MP3...'); await tick(); }
+  }
+  out.push(new Uint8Array(enc.flush()));
+  return new Blob(out, { type: 'audio/mpeg' });
+}
+
+/* ---------- Video: trim, resize, compress, rotate, crop, mute ---------- */
+async function convert(opts = {}) {
+  await job('Preparing video...', async () => {
+    if (!('VideoEncoder' in window)) throw new Error('this browser cannot export video. Try the latest Chrome or Edge');
+    const MB = await import(CDN + 'mediabunny@1.66.8/+esm');
+    const input = new MB.Input({ source: new MB.BlobSource(await source()), formats: MB.ALL_FORMATS });
+    const track = await input.getPrimaryVideoTrack();
+    if (!track) throw new Error('no video track found');
+    const { start, end } = range(await input.computeDuration());
+    let w = await track.getDisplayWidth(), h = await track.getDisplayHeight();
+    const rotate = opts.rotate || 0;
+    if (rotate % 180) [w, h] = [h, w];
+    const video = { rotate, forceTranscode: true, allowTransformationMetadata: false, codec: 'avc' };
+    if (opts.ratio) {
+      const cw = Math.min(w, Math.round(h * opts.ratio)), ch = Math.min(h, Math.round(w / opts.ratio));
+      video.crop = { left: Math.floor((w - cw) / 2), top: Math.floor((h - ch) / 2), width: cw, height: ch };
+      [w, h] = [cw, ch];
+    }
+    let maxH = opts.maxHeight || 0, audioBps = 128000;
+    if (opts.sizeMB) {
+      audioBps = 96000;
+      const total = (opts.sizeMB * 1e6 * 8 * 0.92) / Math.max(1, end - start);
+      const vbps = Math.floor(total - (opts.mute ? 0 : audioBps));
+      if (vbps < 100000) throw new Error('clip is too long for this size. Trim it or pick a bigger size');
+      video.bitrate = vbps;
+      if (!maxH && vbps < 1500000) maxH = vbps < 700000 ? 480 : 720;
+    }
+    const short = Math.min(w, h), scale = maxH && short > maxH ? maxH / short : 1;
+    const even = (n) => Math.max(2, Math.round((n * scale) / 2) * 2);
+    Object.assign(video, { width: even(w), height: even(h), fit: 'fill' });
+    if (!video.bitrate) video.bitrate = Math.round(video.width * video.height * 3);
+
+    const output = new MB.Output({ format: new MB.Mp4OutputFormat(), target: new MB.BufferTarget() });
+    conversion = await MB.Conversion.init({
+      input, output, video, trim: { start, end },
+      audio: opts.mute ? { discard: true }
+        : { bitrate: audioBps, forceTranscode: !!opts.sizeMB, ...((await MB.canEncodeAudio('aac')) ? { codec: 'aac' } : {}) },
+    });
+    check();
+    if (!conversion.isValid) throw new Error('this browser cannot encode this video');
+    const lostAudio = !opts.mute && conversion.discardedTracks.some((d) => d.track.type === 'audio');
+    if (lostAudio) throw new Error('this browser cannot keep the audio. Tick "Remove audio" or try Chrome');
+    conversion.onProgress = (p) => V.setProgress(true, p * 100, `Exporting ${video.width}×${video.height}...`);
+    await conversion.execute();
+    const blob = new Blob([output.target.buffer], { type: 'video/mp4' });
+    V.downloadBlob(blob, `${baseName()}_${video.width}x${video.height}.mp4`);
+    if (opts.sizeMB && blob.size > opts.sizeMB * 1e6) V.showToast('File is slightly above the target. Pick a smaller size or trim.', 'warning');
+  });
+}
+
+/* ---------- GIF ---------- */
+async function gif() {
+  await job('Making GIF...', async () => {
+    const lib = await import(CDN + 'gifenc@1.0.3/+esm');
+    const { GIFEncoder, quantize, applyPalette } = lib.GIFEncoder ? lib : lib.default;
+    const v = $('previewVideo');
+    const { start, end } = range(v.duration);
+    const dur = Math.min(10, end - start), fps = 10;
+    const w = Math.min(480, v.videoWidth), h = Math.round((v.videoHeight * w) / v.videoWidth);
+    const c = Object.assign(document.createElement('canvas'), { width: w, height: h });
+    const ctx = c.getContext('2d', { willReadFrequently: true });
+    const enc = GIFEncoder();
+    v.pause();
+    const frames = Math.max(1, Math.floor(dur * fps));
+    for (let i = 0; i < frames; i++) {
+      check();
+      await new Promise((r) => { v.addEventListener('seeked', r, { once: true }); v.currentTime = start + i / fps; });
+      ctx.drawImage(v, 0, 0, w, h);
+      const { data } = ctx.getImageData(0, 0, w, h);
+      const palette = quantize(data, 256);
+      enc.writeFrame(applyPalette(data, palette), w, h, { palette, delay: 1000 / fps });
+      V.setProgress(true, ((i + 1) / frames) * 100, 'Making GIF...');
+    }
+    enc.finish();
+    V.downloadBlob(new Blob([enc.bytes()], { type: 'image/gif' }), `${baseName()}.gif`);
+  });
+}
+
+/* ---------- Subtitles ---------- */
+const stamp = (t) => new Date(Math.round(t * 1000)).toISOString().slice(11, 23).replace('.', ',');
+async function subtitles() {
+  await job('Loading speech model...', async () => {
+    const { pipeline } = await import(CDN + '@huggingface/transformers@3');
+    asr = asr || await pipeline('automatic-speech-recognition', 'Xenova/whisper-tiny', {
+      dtype: 'q8',
+      progress_callback: (p) => p.progress && V.setProgress(true, p.progress, 'Downloading speech model...'),
+    });
+    check();
+    const buf = await decode(await source(), 16000);
+    const { start, end } = range(buf.duration);
+    const pcm = buf.getChannelData(0).slice(Math.floor(start * 16000), Math.floor(end * 16000));
+    V.setProgress(true, 50, 'Transcribing... this can take a while');
+    await tick();
+    const opts = { return_timestamps: true, chunk_length_s: 30, stride_length_s: 5, task: 'transcribe' };
+    if ($('proLang').value) opts.language = $('proLang').value;
+    const out = await asr(pcm, opts);
+    check();
+    const srt = (out.chunks || []).map((c, i) => {
+      const [a, b] = c.timestamp;
+      return `${i + 1}\n${stamp(a)} --> ${stamp(b ?? end - start)}\n${c.text.trim()}\n`;
+    }).join('\n');
+    if (!srt) throw new Error('no speech found');
+    V.downloadBlob(new Blob([srt], { type: 'text/plain;charset=utf-8' }), `${baseName()}.srt`);
+    $('capDescInput').value = out.text.trim();
+    $('capDescInput').dispatchEvent(new Event('input'));
+  });
+}
+
+/* ---------- Images ---------- */
+async function shrink(blob, kb, turn = 0) {
+  const img = await createImageBitmap(blob);
+  let scale = 1, q = 0.9, out;
+  for (let i = 0; i < 14; i++) {
+    const w = Math.max(1, Math.round(img.width * scale)), h = Math.max(1, Math.round(img.height * scale));
+    const c = document.createElement('canvas');
+    c.width = turn % 180 ? h : w; c.height = turn % 180 ? w : h;
+    const ctx = c.getContext('2d');
+    ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height);
+    ctx.translate(c.width / 2, c.height / 2); ctx.rotate((turn * Math.PI) / 180);
+    ctx.drawImage(img, -w / 2, -h / 2, w, h);
+    out = await new Promise((r) => c.toBlob(r, 'image/jpeg', q));
+    if (!out) throw new Error('could not export this image');
+    if (!kb || out.size <= kb * 1024) break;
+    if (q > 0.55) q -= 0.1; else scale *= 0.8;
+  }
+  img.close();
+  return out;
+}
+
+/* ---------- Batch ---------- */
+async function batch(files) {
+  await job('Processing files...', async () => {
+    let failed = 0, n = 0;
+    for (const f of files) {
+      check();
+      V.setProgress(true, (n++ / files.length) * 100, `File ${n} of ${files.length}`);
+      try {
+        const image = f.type.startsWith('image/');
+        const out = image ? await shrink(f, Number($('proKb').value) || 200) : await toMp3(f, 128, false);
+        V.downloadBlob(out, `${V.cleanName(f.name)}.${image ? 'jpg' : 'mp3'}`);
+      } catch (e) { if (cancelled) throw e; failed++; }
+    }
+    if (failed) V.showToast(`${failed} file(s) could not be processed.`, 'warning');
+  });
+}
+
+/* ---------- Wiring ---------- */
+function syncSliders() {
+  const d = st.duration || 0;
+  for (const [slider, input, lbl, fallback] of [['proStart', 'trimStartInput', 'proStartLbl', 0], ['proEnd', 'trimEndInput', 'proEndLbl', d]]) {
+    $(slider).max = d;
+    $(slider).value = Number($(input).value) || fallback;
+    $(lbl).textContent = `${Number($(slider).value).toFixed(1)}s`;
+  }
+}
+function setTrim(which) {
+  let a = Number($('proStart').value), b = Number($('proEnd').value);
+  if (a > b - 0.1) { if (which === 'start') a = Math.max(0, b - 0.1); else b = a + 0.1; }
+  $('trimStartInput').value = a.toFixed(1);
+  $('trimEndInput').value = b.toFixed(1);
+  syncSliders();
+  const player = $(st.kind === 'video' ? 'previewVideo' : 'previewAudio');
+  player.currentTime = which === 'start' ? a : b;
+}
+$('proStart').addEventListener('input', () => setTrim('start'));
+$('proEnd').addEventListener('input', () => setTrim('end'));
+['previewVideo', 'previewAudio'].forEach((id) => $(id).addEventListener('loadedmetadata', () => setTimeout(syncSliders, 0)));
+['markStartBtn', 'markEndBtn'].forEach((id) => $(id).addEventListener('click', () => setTimeout(syncSliders, 0)));
+['trimStartInput', 'trimEndInput'].forEach((id) => $(id).addEventListener('change', syncSliders));
+
+window.addEventListener('vq:ready', () => {
+  const k = st.kind, av = k === 'video' || k === 'audio';
+  $('proPanel').classList.toggle('hidden', k === 'oembed');
+  $('proTimeline').classList.toggle('hidden', !av);
+  $('proAudio').classList.toggle('hidden', !av);
+  $('proSubs').classList.toggle('hidden', !av);
+  $('proVideo').classList.toggle('hidden', k !== 'video');
+  $('proImage').classList.toggle('hidden', k !== 'image');
+  $('proWarn').classList.toggle('hidden', st.sizeBytes < 200 * 1024 * 1024);
+  syncSliders();
+});
+window.addEventListener('vq:reset', () => { cancelled = true; conversion?.cancel(); });
+
+document.querySelectorAll('[data-mp3]').forEach((b) => b.addEventListener('click', () =>
+  job('Reading audio...', async () => V.downloadBlob(await toMp3(await source(), Number(b.dataset.mp3), true), `${baseName()}.mp3`))));
+$('proConvertBtn').addEventListener('click', () => convert({
+  sizeMB: Number($('proSize').value), maxHeight: Number($('proRes').value),
+  rotate: Number($('proRot').value), ratio: Number($('proCrop').value), mute: $('proMute').checked,
+}));
+$('proGifBtn').addEventListener('click', gif);
+$('proSubBtn').addEventListener('click', subtitles);
+$('proImgBtn').addEventListener('click', () => job('Compressing...', async () =>
+  V.downloadBlob(await shrink(await source(), Number($('proKb').value) || 200), `${baseName()}_compressed.jpg`)));
+$('proRotImgBtn').addEventListener('click', () => job('Rotating...', async () =>
+  V.downloadBlob(await shrink(await source(), 0, 90), `${baseName()}_rotated.jpg`)));
+$('proBatch').addEventListener('change', (e) => { batch([...e.target.files]); e.target.value = ''; });
+$('proCancel').addEventListener('click', () => { cancelled = true; conversion?.cancel(); V.showToast('Cancelling...', 'info'); });
+
+window.VQPro = { convert };
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('/link-downloader-sw.js', { scope: '/link-downloader' }).catch(() => {});
   </script>
 </body>
 </html>
