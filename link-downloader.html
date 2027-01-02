@@ -477,6 +477,20 @@
       .vq-stroke { stroke-dashoffset: 0 !important; stroke-opacity: 0 !important; }
       .vq-fill, .vq-core { opacity: 1 !important; }
     }
+    /* Phone layout */
+    @media (max-width: 639px) {
+      #entryModeTabs { display: grid; grid-template-columns: 1fr 1fr; width: 100%; gap: 4px; }
+      #entryModeTabs .seg-tab { justify-content: center; white-space: normal; text-align: center; padding: 9px 8px; font-size: 12px; line-height: 1.3; min-width: 0; }
+      #step1View h1 { font-size: 1.55rem; line-height: 1.2; }
+      #proAudio > button, #proVideo button, #proImage > button { flex: 1 1 100%; }
+      #quickPrimaryDlBtn { width: 100%; justify-content: center; }
+      #step2View > .glass-panel:first-child > div:first-child { flex-direction: column; align-items: flex-start; width: 100%; }
+      #step2View > .glass-panel:first-child > div:first-child > div { width: 100%; }
+      #resultSpecsText, #resultHeadingTitle { white-space: normal; overflow-wrap: anywhere; }
+      .flame-input { font-size: 16px; }
+      #mediaUrlInput { font-size: 13px; }
+    }
+    .glass-panel, .flame-frame, #step2View .grid > * { min-width: 0; }
   </style>
   <link rel="manifest" href="/link-downloader.webmanifest" />
 </head>
